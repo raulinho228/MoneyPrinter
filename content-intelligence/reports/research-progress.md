@@ -25,7 +25,7 @@
 | 14 | TODO, decisions log, documented approvals | Done |
 | 15 | `develop` pipeline (15 steps, offline + Ollama + prompt pack), `analyze`, `export-moneyprinter`, Claude skill | Done |
 | — | [case studies](../databases/case-studies.md) (17), [viral patterns](../databases/viral-patterns.md) (28) | Done |
-| — | Test suite: 56 pytest tests (incl. `kb check`), all passing | Done |
+| — | Test suite: 47 pytest tests (incl. `kb check`), all passing; MoneyPrinter's own 30 tests unaffected (run under Python 3.11: pinned pillow 9.5.0 does not build on 3.13) | Done |
 
 ### Corrections made during review
 

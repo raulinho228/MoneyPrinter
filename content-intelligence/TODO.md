@@ -33,5 +33,5 @@
 - [x] 17 research files + 7 databases (incl. 248-entry hook library)
 - [x] 7 frameworks, 7 templates, experiments and reports
 - [x] Toolkit: score, retention, hooks, platform, analytics, analyze, develop, export-moneyprinter, kb
-- [x] 56 tests passing; `kb check` clean
+- [x] 47 tests passing (incl. `kb check`); MoneyPrinter's own 30 tests still pass
 - [x] MASTER_KNOWLEDGE, README, Claude skill, MoneyPrinter docs
