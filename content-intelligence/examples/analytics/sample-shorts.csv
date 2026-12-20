@@ -1,0 +1,10 @@
+id,title,platform,length_s,views,reach,avg_watch_s,opening_pct,completion_pct,likes,comments,shares,saves,follows,profile_visits,search_pct,views_day1,views_day7
+v01,Why bridges hum,youtube-shorts,32,41000,,24,78,52,1900,85,310,240,95,600,4,30000,4100
+v02,Rust vs rot: the 3-coat rule,youtube-shorts,41,12500,,22,71,38,520,44,40,180,30,210,6,9000,1500
+v03,The fastest elevator in the world,youtube-shorts,28,230000,,19,80,47,8100,520,900,300,110,2600,2,150000,30000
+v04,Concrete that heals itself,youtube-shorts,45,9800,,33,62,58,640,30,95,210,48,240,35,4000,2900
+v05,Why train tracks have stones,youtube-shorts,30,15600,,21,74,49,700,610,60,90,25,300,8,11000,2100
+v06,The bridge that danced,youtube-shorts,38,18200,,27,76,54,900,60,70,150,52,330,5,12000,3300
+v07,How skyscrapers sway,youtube-shorts,35,16900,,25,73,50,820,55,110,160,40,280,7,10000,3600
+v08,Tunnels under rivers,youtube-shorts,52,8800,,22,75,29,380,25,20,60,15,120,9,6000,1900
+v09,The ancient concrete secret,youtube-shorts,33,21000,,29,77,61,1300,70,48,140,60,380,6,14000,4800

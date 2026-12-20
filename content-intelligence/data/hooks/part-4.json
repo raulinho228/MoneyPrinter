@@ -1,0 +1,3133 @@
+[
+  {
+    "id": "AUD-001",
+    "name": "Silence Then Impact",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "text"
+    ],
+    "structure": "Total silence on [A STILL FRAME] for half a second → one loud, sharp sound synced to [A VISIBLE ACTION] → on-screen [CLAIM OR PREMISE] by 2 s",
+    "explanation": "The video opens in complete silence, then lands a single abrupt sound (a crack, slam, clap or impact) exactly on a visible action. An abrupt sound onset after silence is a textbook trigger of the orienting response, so attention snaps to the screen before the viewer has decided to watch, and the visual sync tells them the sound mattered. The silent beat sets a low baseline, so the hit reads as loud even after platform loudness normalisation.",
+    "mechanisms": [
+      "audio-salience",
+      "pattern-interrupt",
+      "contrast"
+    ],
+    "example": "Silence on a coconut with a cleaver held above it, then a sharp THWACK as it splits clean in one hit. Text: 'How to open a coconut in one hit. No drill, no hammer.'",
+    "first_frame": "Tight shot of a brown coconut on a wooden board with a cleaver held motionless above it. Nothing is heard for the first half-second, then a sharp crack lands inside the first second as the blade comes down.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "sports",
+      "experiments",
+      "entertainment"
+    ],
+    "strengths": [
+      "Works in the first second without the viewer reading or understanding anything",
+      "The silent beat gives real dynamic contrast, so the impact sounds big without clipping",
+      "Fits content that already contains a physical hit (chops, slams, kicks, breaks), so no extra footage is needed"
+    ],
+    "weaknesses": [
+      "Lost entirely on muted viewing: the silent still frame then looks like a frozen or broken upload",
+      "The orienting response habituates, so the same trick on every video of an account weakens fast",
+      "Feels aggressive in calm niches (sleep, wellness, ASMR audiences)"
+    ],
+    "common_mistakes": [
+      "Holding the silence longer than about a second, so the frame reads as stalled and people scroll",
+      "Dropping in a stock 'boom' that matches no visible action, which feels like cheap bait",
+      "Letting music or room noise bleed into the silent beat and killing the contrast",
+      "Clipping or distorting the impact so it sounds broken on phone speakers"
+    ],
+    "variations": [
+      "Silence → whispered line → impact (three-step build)",
+      "Silence over a black frame, and the impact cuts in the picture (sound brings the image)",
+      "Quiet room tone instead of true silence, for a more natural feel",
+      "Impact first, then silence while the viewer takes in the aftermath"
+    ],
+    "payoff_requirement": "The impact must start the actual content (the result of the hit, the technique, the break) and the on-screen claim must be demonstrated by the video's midpoint; the sound cannot be a decoy in front of unrelated talking.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Abrupt sound onsets reliably elicit the orienting response, which habituates with repetition (Sokolov 1963). Lab evidence supports the attention capture; the effect on feed scrolling has not been tested directly.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUD-002",
+    "name": "Sound Before Source",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "text"
+    ],
+    "structure": "Unusual sound plays while its source stays hidden ([DISTINCTIVE SOUND]) + text teasing [WHAT MAKES IT] → source revealed in sync with the sound by 3–8 s",
+    "explanation": "The viewer hears a strange, specific sound but cannot see what is making it. People automatically try to identify sound sources, so hearing without seeing opens an information gap, and the delay between sound and source keeps them watching to confirm their guess. The sound itself is the question; no wordy setup is needed.",
+    "mechanisms": [
+      "audio-salience",
+      "information-gap",
+      "novelty"
+    ],
+    "example": "A low, rhythmic metallic thrum over a dark shot of a house at night. Text: 'This noise kept my neighbour awake for a week. It's not an animal.' Reveal at 5 s: a loose gutter bracket vibrating in the wind.",
+    "first_frame": "A dark, out-of-focus shot of a house wall at night with only a porch light visible. In the first second a low, rhythmic metallic humming-thrum is heard with no visible source.",
+    "categories": [
+      "science",
+      "facts-trivia",
+      "documentary",
+      "entertainment",
+      "technology"
+    ],
+    "strengths": [
+      "The sound carries the mystery, so the opening needs almost no words",
+      "Guess comments ('it's a pipe', 'it's an owl') come naturally",
+      "Works across nature, machines, instruments, cooking and DIY diagnostics"
+    ],
+    "weaknesses": [
+      "Useless on muted viewing unless the text carries the mystery on its own",
+      "Phone speakers drop low frequencies, so bass-heavy sounds may be unrecognisable",
+      "An ordinary sound opens no gap; it has to be genuinely unusual"
+    ],
+    "common_mistakes": [
+      "Showing the source in the cover image, thumbnail or first frame",
+      "Holding the reveal too long without adding clues, so guessing turns into frustration",
+      "Laying music over the sound and masking the detail people need to guess"
+    ],
+    "variations": [
+      "Guessing game: 'Comment what you think this is before the reveal'",
+      "Slowed-down or sped-up version first, then real speed with the source",
+      "Two candidate sources on screen, the sound plays, then which one it was",
+      "Diagnostic version: 'If your car makes this sound, stop driving'"
+    ],
+    "payoff_requirement": "Show the actual source clearly with the sound synced to it within about 3–8 seconds, then add at least one explanation of why it sounds that way.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Builds on information-gap theory of curiosity (Loewenstein 1994); not tested as a short-form hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUD-003",
+    "name": "Build And Drop Reveal",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "movement"
+    ],
+    "structure": "Rising musical build over a shot that withholds [THE SUBJECT] for 1–3 s → the beat drop lands on the cut that reveals it",
+    "explanation": "A short build (rising pitch, accelerating snare, synth riser) creates musical anticipation, and the visual reveal lands exactly on the drop. Listeners know the build-drop grammar, so they wait for the release, and research on musical pleasure links both the anticipation and the peak to reward. The audio turns an ordinary reveal into an event.",
+    "mechanisms": [
+      "anticipation",
+      "audio-salience",
+      "motion-salience"
+    ],
+    "example": "A riser plays over a slow push-in on a dented garage door. On the drop the door flies up to reveal a restored 1970s motorbike under work lights. Text: '14 months. One bike.'",
+    "first_frame": "A closed, dented garage door filmed at dusk with the camera slowly pushing in. In the first second a rising synth sweep and a quickening snare roll are heard.",
+    "categories": [
+      "entertainment",
+      "product-demo",
+      "sports",
+      "gaming",
+      "motivation"
+    ],
+    "strengths": [
+      "Universal grammar: viewers recognise a build and stay for the drop",
+      "Makes simple reveals (a room, a plate, a car, an outfit) feel like an occasion",
+      "Easy to cut to any track with a clear drop"
+    ],
+    "weaknesses": [
+      "Commercial tracks can be muted or restricted, and business accounts may be limited to a commercial music library",
+      "A build longer than about 3 seconds pushes the hook past the point where many viewers decide",
+      "Muted viewers get only the picture, so the reveal must also work visually"
+    ],
+    "common_mistakes": [
+      "Cutting the reveal a few frames off the drop, which feels wrong even if viewers can't say why",
+      "A huge build followed by an underwhelming reveal",
+      "Using the same overused trending drop as thousands of other videos"
+    ],
+    "variations": [
+      "Ticking clock or heartbeat as the build instead of music",
+      "False drop: build, a beat of silence, then the real drop",
+      "Several micro-drops, one per reveal, for a list",
+      "Build over the 'before' state, drop on the 'after'"
+    ],
+    "payoff_requirement": "The subject revealed on the drop must be the main subject and clearly visible within the first 3 seconds; after the drop the video must explain or expand on it rather than repeat the trick.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Dopamine release is linked to both anticipation and peak moments in music (Salimpoor et al. 2011); expectation theory of music (Huron 2006). The hook use itself is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "AUD-004",
+    "name": "Trending Sound Recontext",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "text"
+    ],
+    "structure": "First second of a recognisable trending sound ([SOUND AND ITS SHARED MEANING]) + picture or text applying that meaning to [NEW SITUATION IN YOUR NICHE]",
+    "explanation": "A sound that viewers have heard many times carries a shared meaning (triumph, awkwardness, dread, irony). Opening on it lets them recognise the template in under a second, and the new picture adds novelty by fitting or twisting that meaning. Familiarity lowers the effort to understand; the recontext is the reward.",
+    "mechanisms": [
+      "novelty",
+      "expectation-violation",
+      "identity",
+      "audio-salience"
+    ],
+    "example": "A well-known 'dramatic reveal' meme sound plays over text: 'My sourdough starter after I skipped feeding it for two weeks.' Cut to a jar that has overflowed across the counter.",
+    "first_frame": "A glass jar of sourdough starter on a kitchen counter, slightly out of focus, with text across the top. In the first second the opening notes of a widely used meme sound are heard.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "gaming",
+      "commentary",
+      "sports"
+    ],
+    "strengths": [
+      "Near-instant recognition for viewers who know the sound",
+      "On TikTok and Reels a used sound links the video to that sound's page, an extra discovery route",
+      "Low production cost: the audio supplies the emotional framing"
+    ],
+    "weaknesses": [
+      "Trend sounds fade fast, and a dated one signals stale content",
+      "Licensing: many trending songs are cleared for personal accounts only; brand accounts may be restricted and reposts can be muted",
+      "Viewers who don't know the sound miss the point, and muted viewers get nothing"
+    ],
+    "common_mistakes": [
+      "Using a sound without matching its implied meaning, so the video feels random",
+      "Joining a trend after it has clearly peaked",
+      "Copying the exact visual everyone else uses instead of transferring it to your niche"
+    ],
+    "variations": [
+      "A famous melody played on an unexpected instrument (the composition's licence still applies)",
+      "Sped-up or slowed version of the trending sound",
+      "Play the sound straight, then subvert it with a cut halfway",
+      "Original audio designed so others can reuse it as a sound"
+    ],
+    "payoff_requirement": "The new situation must land the sound's meaning within its first phrase (usually 2–5 seconds); anything longer needs a second beat, because the viewer has already got the joke.",
+    "ethics_risk": "low",
+    "ethics_note": "Check the sound's licence for your account type, and do not strip credit from original audio made by other creators.",
+    "evidence": "O",
+    "evidence_note": "Relies on familiarity and processing fluency (mere-exposure effect, Zajonc 1968) plus novelty from the new context; untested as a hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "AUD-005",
+    "name": "Close-Mic ASMR Texture",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual"
+    ],
+    "structure": "Extreme close-up of [TACTILE ACTION] with close-mic, high-detail sound of it, no music and little or no text",
+    "explanation": "The microphone is a few centimetres from a crisp, soft or crunchy action (slicing, brushing, peeling, tapping) and every detail is audible. For people who experience ASMR these sounds produce a pleasant, relaxed tingling response; for others the hyper-detailed sound still reads as unusually intimate next to the music-heavy feed. The missing music is itself a contrast.",
+    "mechanisms": [
+      "audio-salience",
+      "novelty",
+      "emotional-arousal"
+    ],
+    "example": "Close-mic sound of a knife pressing through a frozen block of honeycomb, every cell crackling like thin glass. Text: 'Slicing frozen honeycomb.'",
+    "first_frame": "Macro shot of a blade pressing into a golden frozen honeycomb on a slate board. In the first second a crisp, glassy crackle is heard with no music.",
+    "categories": [
+      "entertainment",
+      "product-demo",
+      "tutorials",
+      "experiments",
+      "reviews"
+    ],
+    "strengths": [
+      "Stands apart from the music-led feed because there is no track",
+      "High rewatch value among viewers who seek these sounds out",
+      "Needs no language, so it travels across regions"
+    ],
+    "weaknesses": [
+      "Some viewers find chewing, tapping or mouth sounds actively unpleasant (misophonia) and swipe at once",
+      "Needs a quiet room and a decent microphone; phone-mic hiss ruins it",
+      "Muted viewers see a slow close-up with little reason to stay"
+    ],
+    "common_mistakes": [
+      "Adding music, which buries the texture",
+      "Over-boosting or compressing the audio so it hisses and pumps",
+      "Picking actions whose sound is too low or muffled to survive phone speakers"
+    ],
+    "variations": [
+      "Unboxing or unwrapping with close-mic sound",
+      "Restoration or deep-cleaning with close-mic scrubbing",
+      "Two textures back to back: crunchy vs soft",
+      "A single whispered line over the texture"
+    ],
+    "payoff_requirement": "Keep the sound clean and continuous and complete the action on screen (the slice all the way through, the peel fully off); viewers stay for the whole texture, so cutting away early breaks the promise.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "ASMR produces reliable self-reported and physiological changes in people who experience it (Poerio et al. 2018), but not everyone does; its use as a scroll-stopping hook is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUD-006",
+    "name": "Whisper Lean-In",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "spoken",
+      "visual"
+    ],
+    "structure": "Presenter leans in close to the lens and whispers '[QUIET OPENING LINE]' → switches to a normal voice once [THE POINT] lands",
+    "explanation": "A sudden whisper in a feed full of loud voices changes the timbre and the intimacy of the voice at once. Whispering carries a cultural signal of something private or not meant for everyone, so viewers lean in to catch the words, and the close framing reinforces the feeling of being let in on something.",
+    "mechanisms": [
+      "audio-salience",
+      "contrast",
+      "information-gap"
+    ],
+    "example": "Whispering between library shelves: 'This is the only copy of a 1912 cookbook in the city, and you're not allowed to take it home.' Then at normal volume outside: 'So I read it in there. Here's the strangest recipe.'",
+    "first_frame": "The presenter's face filling most of the frame, close to the lens, between tall library shelves. In the first second a soft, breathy whisper begins.",
+    "categories": [
+      "storytelling",
+      "history",
+      "entertainment",
+      "facts-trivia",
+      "comedy"
+    ],
+    "strengths": [
+      "Stands out precisely because most hooks are loud",
+      "Signals secrecy without having to say the word 'secret'",
+      "Needs no equipment beyond a decent microphone"
+    ],
+    "weaknesses": [
+      "Barely audible on phone speakers in noisy places, so on-screen text is essential",
+      "Becomes a gimmick if nothing about the content is actually private, quiet or surprising",
+      "Muted viewers see only a close-up face talking"
+    ],
+    "common_mistakes": [
+      "Whispering the whole video, which tires listeners",
+      "Boosting the whisper so loud in the mix that the intimacy disappears",
+      "Whispering filler ('hey guys') instead of the hook line itself"
+    ],
+    "variations": [
+      "Whisper where silence is expected (museum, golf green, exam hall)",
+      "Hushed commentary over a tense moment (a gaming clutch, a final putt)",
+      "Slow, low-pitched narrator voice instead of a whisper",
+      "Starts whispering, gets 'caught', switches to normal voice"
+    ],
+    "payoff_requirement": "The whispered line must point to something genuinely surprising or private, the reason for whispering should be obvious, and the promised detail must arrive within the first third of the video.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUD-007",
+    "name": "Sound-On Prompt Card",
+    "family": "audio",
+    "modalities": [
+      "text",
+      "audio",
+      "visual"
+    ],
+    "structure": "Text card says turn sound on (or volume down) because [REASON] over [PICTURE HINTING AT THE SOUND] → the promised sound plays within 2–4 s",
+    "explanation": "An explicit volume instruction tells the viewer the sound is the point and sets up an expectation of an unusual noise. It is the audio hook built for muted viewers: the text carries the hook and recruits them as listeners. A 'volume down' warning works the other way, through anticipation of something very loud.",
+    "mechanisms": [
+      "anticipation",
+      "information-gap",
+      "self-relevance"
+    ],
+    "example": "Text: 'SOUND ON. This is what a frozen lake sounds like when the ice shifts.' A wide shot of the lake, then eerie, laser-like 'pew' tones ring out across the ice.",
+    "first_frame": "A wide shot of a flat, snow-dusted frozen lake under a pale sky with bold white text 'SOUND ON' in the upper third. In the first second only faint wind is heard.",
+    "categories": [
+      "science",
+      "documentary",
+      "entertainment",
+      "facts-trivia",
+      "experiments"
+    ],
+    "strengths": [
+      "Recruits muted viewers instead of losing them",
+      "Sets a precise expectation that the sound can meet",
+      "Useful on any surface that may autoplay muted"
+    ],
+    "weaknesses": [
+      "Adds a reading step before the payoff",
+      "If the sound underwhelms, the instruction feels like bait",
+      "The phrase is common enough that some viewers ignore it"
+    ],
+    "common_mistakes": [
+      "Saying 'sound on' when the audio is just a music track",
+      "Making the sound wait more than a few seconds after the instruction",
+      "Writing the instruction so small that muted viewers never read it"
+    ],
+    "variations": [
+      "'Volume down' warning before something very loud (an engine, a jet, a jump scare)",
+      "'Headphones on' for stereo or binaural audio",
+      "'Wait for the sound' with a short visible countdown",
+      "Caption that describes the sound for viewers who can't play audio (accessibility)"
+    ],
+    "payoff_requirement": "The promised sound must play within about 2–4 seconds of the card and be genuinely unusual; captions or a text description should let deaf and muted viewers follow.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "AUD-008",
+    "name": "Genre Sting Cue",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual"
+    ],
+    "structure": "Short library sting with a shared meaning ([RECORD SCRATCH, CASH REGISTER, LEVEL-UP CHIME OR SUSPENSE HIT]) on frame 1 + a picture of [SUBJECT] that fits or contradicts it",
+    "explanation": "Some short sounds are shared shorthand: a record scratch means 'it went wrong', a cash register means money, a game chime means success, a low sting means a reveal. Opening on one tells the viewer the genre and emotional direction in under a second without words, and contradicting the sound's meaning adds surprise. Unlike a trending sound, it doesn't depend on a meme cycle.",
+    "mechanisms": [
+      "audio-salience",
+      "expectation-violation",
+      "concreteness"
+    ],
+    "example": "An 8-bit 'level up' chime plays as a 74-year-old woman pulls her chin over a doorway bar for the first time. Text: 'Grandma unlocked a new skill.'",
+    "first_frame": "An older woman gripping a pull-up bar in a home doorway, chin just clearing the bar. In the first second a bright 8-bit 'level up' chime plays.",
+    "categories": [
+      "sports",
+      "gaming",
+      "comedy",
+      "business",
+      "motivation",
+      "entertainment"
+    ],
+    "strengths": [
+      "No trend dependence, and no licensing problems when the effect comes from a properly licensed library",
+      "Communicates tone to viewers of any language",
+      "Can become a signature: the same sting opening every episode builds recognition"
+    ],
+    "weaknesses": [
+      "Clichéd stings (record scratch, 'dun dun dun') can feel dated or cheesy",
+      "Muted viewers miss the framing entirely",
+      "Meanings are culture-dependent; some stings don't travel"
+    ],
+    "common_mistakes": [
+      "Stacking several stings in the first seconds until it's just noise",
+      "Choosing a sting whose meaning accidentally clashes with the content",
+      "Mixing it too quietly under music"
+    ],
+    "variations": [
+      "Signature series sting: the same one-second sound opens every episode",
+      "Ironic sting: a triumphant fanfare over a minor fail",
+      "Sting plus freeze-frame and a text label",
+      "Notification ping or ringtone implying an incoming message"
+    ],
+    "payoff_requirement": "The content must deliver the genre the sting announced (a success chime needs a real success, a suspense sting needs a reveal) within the first few seconds.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUD-009",
+    "name": "Beat-Synced Cut Opening",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "movement"
+    ],
+    "structure": "Three to eight rapid shots of [SUBJECT], each cut landing on a beat, in the first 2 s → hold on [KEY SHOT] as the premise text appears",
+    "explanation": "The first two seconds are a burst of short shots cut exactly on the beat. Every cut is a fresh visual onset, the steady beat lets viewers predict the next change, and rhythm-matched editing reads as deliberate and polished. It previews the best moments of the video before the premise is stated.",
+    "mechanisms": [
+      "motion-salience",
+      "audio-salience",
+      "anticipation"
+    ],
+    "example": "Eight shots on eight beats: passport stamp, train doors, a wok flaring at a street stall, temple steps, night-market lights, then a hold on a rooftop at dawn. Text: 'Seven days in Taipei on a student budget.'",
+    "first_frame": "A close-up of a hand pressing a rubber stamp onto a passport page, the cut landing on the first kick drum within the first quarter-second.",
+    "categories": [
+      "entertainment",
+      "sports",
+      "documentary",
+      "gaming",
+      "motivation"
+    ],
+    "strengths": [
+      "Energy and polish read as quality in the first second",
+      "Shows viewers what's coming, so they know the video has payoffs",
+      "Each cut renews attention with a new visual onset"
+    ],
+    "weaknesses": [
+      "Heavily music-dependent: licensing limits and muted viewing both hurt",
+      "Montage openers look like generic travel or sports reels unless a premise follows",
+      "Precise beat editing takes time"
+    ],
+    "common_mistakes": [
+      "No premise after the montage, so viewers don't know why to keep watching",
+      "Cuts drifting a few frames off the beat",
+      "Spending the best shot in the montage and having nothing better later"
+    ],
+    "variations": [
+      "Cut rate speeds up into the hold",
+      "Beat-synced single words instead of shots",
+      "Cuts synced to natural rhythmic sounds (footsteps, chopping, dribbling) instead of music",
+      "Montage of failed attempts, then one success on the hold"
+    ],
+    "payoff_requirement": "The text on the hold must state a clear premise by about 3 seconds, and the rest of the video must contain more than the montage previewed.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUD-010",
+    "name": "Audio Dropout Freeze",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "movement"
+    ],
+    "structure": "Full sound bed of [MUSIC OR LIVE AUDIO] → all audio cuts to silence at [THE DECISIVE INSTANT], often with slow motion → sound crashes back with the outcome",
+    "explanation": "The video opens loud and busy, then every sound disappears at the decisive instant: the ball in the air, the knife over the cake, the rider at the top of the jump. A sudden change in an ongoing sound, including its removal, marks the moment as important, and the silence stretches it so the viewer waits for the outcome. It is the reverse of Silence Then Impact: attention is drawn by taking sound away.",
+    "mechanisms": [
+      "pattern-interrupt",
+      "anticipation",
+      "contrast",
+      "audio-salience"
+    ],
+    "example": "Crowd noise and a whistle as an under-12s striker steps up for the final penalty; at the kick, total silence and slow motion as the ball curls; the roar crashes back as it clips the post. Text: 'Cup final. Last kick.'",
+    "first_frame": "Wide shot of a youth football goal with the keeper bouncing on the line and a striker placing the ball. In the first second loud parent cheering and a referee's whistle are heard.",
+    "categories": [
+      "sports",
+      "gaming",
+      "entertainment",
+      "experiments",
+      "challenges"
+    ],
+    "strengths": [
+      "Turns a single moment into suspense with no extra footage",
+      "Silence stands out in a loud feed",
+      "Works with any clip that has one clear decisive instant"
+    ],
+    "weaknesses": [
+      "Needs the decisive moment early; slow build-ups delay the hook",
+      "Muted viewers lose the contrast, so the slow motion or freeze must carry it",
+      "Heavily used in sports edits, so it can feel familiar"
+    ],
+    "common_mistakes": [
+      "Dropping the audio at a moment that isn't actually decisive",
+      "Holding silence so long it feels like a glitch",
+      "An anticlimactic outcome after a dramatic dropout"
+    ],
+    "variations": [
+      "Drop to a single heartbeat or breath instead of silence",
+      "Drop to a muffled 'underwater' filter",
+      "Freeze-frame with a text question during the silence",
+      "Repeat the dropout at a second key moment later in the video"
+    ],
+    "payoff_requirement": "The outcome must arrive within a few seconds of the dropout and be clearly visible; if the build-up runs past about 3 seconds, open with a flash-forward of the peak instead.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Inferred from orienting-response research, in which a change from an established stimulus pattern is treated as novel (Sokolov 1963); applying it to sound removal in video is a hypothesis.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUD-011",
+    "name": "Raw Location Soundscape",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "text"
+    ],
+    "structure": "Untreated ambient sound of [SPECIFIC PLACE], no music, under a wide or point-of-view shot of it + text naming [WHERE AND WHEN]",
+    "explanation": "Instead of music, the first second is the real sound of a place: a station departure melody, monsoon rain on a tin roof, an auctioneer at a fish market, cicadas at dusk. Distinctive real-world sound is immediately transporting and signals authenticity in a feed where many videos share the same tracks, and the specificity makes the viewer feel present.",
+    "mechanisms": [
+      "narrative-transportation",
+      "novelty",
+      "concreteness",
+      "audio-salience"
+    ],
+    "example": "A short platform departure melody and hundreds of shuffling footsteps. Text: '6:12 a.m., Shinjuku Station, Tokyo. Just listen for a second.'",
+    "first_frame": "A point-of-view shot down a crowded train platform with commuters in dark coats walking past. In the first second a short melodic platform chime and the shuffle of many footsteps are heard.",
+    "categories": [
+      "documentary",
+      "entertainment",
+      "storytelling",
+      "history",
+      "science"
+    ],
+    "strengths": [
+      "Feels authentic and immersive; hard to fake convincingly with stock audio",
+      "Avoids music licensing entirely",
+      "Transports viewers in travel, nature and history content"
+    ],
+    "weaknesses": [
+      "Wind noise and clipping ruin it; needs a windscreen or a decent mic",
+      "Ambience is subtle, so on phone speakers it can sound like nothing is happening",
+      "Muted viewers lose the immersion"
+    ],
+    "common_mistakes": [
+      "Choosing generic ambience (traffic, chatter) that could be anywhere",
+      "Laying music on top of it",
+      "No text to anchor where it is and why it matters"
+    ],
+    "variations": [
+      "Same place, two soundscapes: empty at dawn vs festival night",
+      "Historic site with the sounds of its era, clearly labelled as a recreation",
+      "Binaural recording with a 'headphones on' card",
+      "Workplace soundscape (a restaurant kitchen at rush, a factory line)"
+    ],
+    "payoff_requirement": "The video must stay in that place and deliver what the location promised (the scene, the story, the facts) within the first third; keep the ambient sound under the content rather than switching to a generic track.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUD-012",
+    "name": "Two-Sound Comparison",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual",
+      "text"
+    ],
+    "structure": "Two look-alike versions of [THING] make two sounds back to back + text says one is good and one is [FAULTY OR FAKE] → reveal which is which and why they differ",
+    "explanation": "Two short sounds play back to back from things that look identical: two mugs tapped, two bike wheels spun, two coins dropped. The viewer instinctively compares them and tries to hear the difference, which turns passive listening into an active test, and the answer is immediately useful knowledge.",
+    "mechanisms": [
+      "utility",
+      "contrast",
+      "information-gap",
+      "audio-salience"
+    ],
+    "example": "Two identical thrift-store mugs, two taps with a spoon: one rings like a bell, one clunks. Text: 'One of these has a hidden crack. Listen.'",
+    "first_frame": "Two identical white mugs side by side on a thrift-store shelf with a spoon raised beside the left one. In the first second a clear, bell-like ring is heard as the spoon taps it.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "reviews",
+      "science",
+      "technology"
+    ],
+    "strengths": [
+      "Delivers practical value through the ear, which is rare and memorable",
+      "Viewers rewatch to hear the difference again",
+      "Prompts comments from people trying it at home"
+    ],
+    "weaknesses": [
+      "Subtle differences vanish on phone speakers; only obvious contrasts work",
+      "Fails muted unless a waveform or meter shows the difference",
+      "Limited to topics where sound genuinely diagnoses something"
+    ],
+    "common_mistakes": [
+      "Choosing two sounds that aren't clearly different on phone audio",
+      "Never labelling which sound was which",
+      "Overstating how reliable the sound test is"
+    ],
+    "variations": [
+      "Waveform or decibel meter on screen so muted viewers can see the difference",
+      "Three sounds, one odd one out",
+      "Expensive vs cheap version of a product (guitar strings, headphones)",
+      "Diagnostic pair: a healthy machine vs a failing part"
+    ],
+    "payoff_requirement": "Reveal which sound is which within a few seconds, explain the physical reason they differ, and say plainly how reliable the test is.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUD-013",
+    "name": "Voicemail Playback Opening",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "text",
+      "visual"
+    ],
+    "structure": "Phone-quality playback of a real [VOICEMAIL, VOICE NOTE OR CALL] with an on-screen transcript, over a shot of the phone or the listener → [WHAT HAPPENED NEXT]",
+    "explanation": "The tinny, compressed sound of a voicemail or voice note signals private, unscripted communication. That texture makes viewers feel they are overhearing something real, and the message usually sets up a situation that needs resolving. The caller's tone of voice delivers emotion before any context is given.",
+    "mechanisms": [
+      "narrative-transportation",
+      "novelty",
+      "information-gap"
+    ],
+    "example": "A crackly voice note: 'Hi, it's the vet. The X-ray's back and, um, you'll want to call me. It's a sock. A whole sock.' Text: 'The day Biscuit ate the laundry.'",
+    "first_frame": "A phone lying on a kitchen table with a voice-note waveform on its screen and a guilty-looking beagle out of focus behind it. In the first second a tinny, compressed voice says 'Hi, it's the vet—'.",
+    "categories": [
+      "storytelling",
+      "comedy",
+      "entertainment",
+      "documentary"
+    ],
+    "strengths": [
+      "Lo-fi texture reads as authentic and personal",
+      "The caller's tone carries emotion instantly",
+      "The transcript keeps it working for muted viewers"
+    ],
+    "weaknesses": [
+      "Needs consent from the person whose voice is used; privacy and recording laws apply",
+      "Staged voicemails are easy to spot and damage trust",
+      "Compressed audio can be hard to understand"
+    ],
+    "common_mistakes": [
+      "Posting someone's private message without permission",
+      "Presenting a re-enactment as the real recording",
+      "No transcript, so phone-quality audio is unintelligible"
+    ],
+    "variations": [
+      "Answering-machine tape from decades ago for family history",
+      "A customer's voicemail to a small business (with permission)",
+      "A voice memo the creator recorded years ago to their future self",
+      "A recorded support call (with consent and disclosure)"
+    ],
+    "payoff_requirement": "Resolve the situation the message set up within the video, and make clear whether the audio is a real recording or a re-enactment.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use real messages only with the speaker's consent and within local call-recording laws; label re-enactments; never fake a message from a real organisation or person.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUD-014",
+    "name": "Warning Sound Foreshadow",
+    "family": "audio",
+    "modalities": [
+      "audio",
+      "visual"
+    ],
+    "structure": "[OBJECT UNDER STRAIN] makes its own warning sound ([CREAK, HISS, CRACKLE OR BEEP]) while clearly in shot → viewer waits → [THE EVENT THE SOUND PREDICTED]",
+    "explanation": "A sound that predicts an event (a shelf creaking under weight, a pressure valve hissing, ice cracking, a low-battery chirp) makes the viewer anticipate what comes next. Unlike Sound Before Source, the source is visible; the tension comes from knowing something is about to give and waiting to see when and how.",
+    "mechanisms": [
+      "anticipation",
+      "stakes",
+      "audio-salience"
+    ],
+    "example": "A long creak as a homemade floating shelf loaded with three cast-iron pans dips slightly. Text: 'I used plastic drywall anchors. Let's see.'",
+    "first_frame": "A wooden floating shelf on a white wall stacked with three cast-iron pans, filmed straight on. In the first second a long, low wooden creak is heard.",
+    "categories": [
+      "experiments",
+      "tutorials",
+      "entertainment",
+      "science",
+      "challenges"
+    ],
+    "strengths": [
+      "Builds suspense from the real object's own sound",
+      "Stakes are clear without explanation",
+      "The moment of failure (or survival) gets rewatched"
+    ],
+    "weaknesses": [
+      "If nothing happens, viewers feel cheated",
+      "Dubbed-in creaks are noticeable and cost trust",
+      "Muted viewers lose the foreshadowing, so visible strain or a text cue is needed"
+    ],
+    "common_mistakes": [
+      "Adding a fake creak to an object that isn't under stress",
+      "Leaving too long between the warning sound and the event",
+      "Cutting away at the moment of failure"
+    ],
+    "variations": [
+      "An appliance's beeping countdown (oven, timer, microwave)",
+      "Low-battery chirp just before a device dies mid-task",
+      "A bridge or ladder creak before a load test, filmed safely",
+      "The warning sound, a cut to 'what I did wrong', then the event"
+    ],
+    "payoff_requirement": "The predicted event must happen on camera, ideally within 5 seconds of the warning; for DIY failures, explain the cause and the correct fix.",
+    "ethics_risk": "low",
+    "ethics_note": "Don't stage dangerous failures or encourage unsafe imitation (hot oil, thin ice, overloaded ladders).",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-001",
+    "name": "Direct-Gaze Face Lock",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "spoken"
+    ],
+    "structure": "Tight close-up of a face, eyes on the lens, already mid-expression at 0.0 s + first words on frame 1 naming [THE SUBJECT]",
+    "explanation": "Frame 1 is a face filling much of the vertical frame, looking straight down the lens with a readable expression (disbelief, urgency, amusement), already talking. Faces and direct eye contact are among the most reliable attention-capturing stimuli in visual research, and starting mid-expression removes the dead 'hi guys' beat. The expression sets the emotional tone before the words do.",
+    "mechanisms": [
+      "visual-salience",
+      "emotional-arousal",
+      "self-relevance"
+    ],
+    "example": "Eyebrows up, straight into the lens, mid-sentence: '—and my grandad's medal is from a battle that isn't in a single one of my school textbooks.'",
+    "first_frame": "A young man's face filling the top two-thirds of the frame, eyes on the lens, eyebrows raised, mouth mid-word, holding a tarnished military medal just below his chin.",
+    "categories": [
+      "storytelling",
+      "commentary",
+      "education",
+      "history",
+      "motivation",
+      "news"
+    ],
+    "strengths": [
+      "Faces and eye contact capture and hold attention in lab research",
+      "The expression signals the tone before any words land",
+      "Needs only a phone and decent light"
+    ],
+    "weaknesses": [
+      "Talking heads are everywhere, so a face alone doesn't differentiate",
+      "A neutral expression or a filler first line wastes the advantage",
+      "In some niches (gaming, cooking, DIY) leading with the subject beats leading with a face"
+    ],
+    "common_mistakes": [
+      "Starting with a breath, a smile and a greeting",
+      "Framing so wide the face is small on a phone screen",
+      "Looking at the screen preview instead of the lens, which breaks eye contact"
+    ],
+    "variations": [
+      "Face plus the story's key object held in frame",
+      "Face reacting to something off-screen, so the gaze pulls the viewer to it",
+      "Two faces, both to the lens",
+      "Face lit by one hard, dramatic light"
+    ],
+    "payoff_requirement": "The first spoken line must name or tease the subject by about 1.5 seconds, and the expression must match what follows; a shocked face on a mundane topic reads as bait.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Faces capture visual attention (Theeuwes & Van der Stigchel 2006; Cerf et al. 2008) and direct gaze has an attention-holding 'eye contact effect' (Senju & Johnson 2009). Lab findings; the effect in a scrolling feed is untested.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "VIS-002",
+    "name": "Gaze-And-Point Cue",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken"
+    ],
+    "structure": "[PRESENTER IN ONE SIDE OF THE FRAME] turns, looks and points at [THE KEY OBJECT OR DETAIL ON THE OTHER SIDE] on frame 1 + [LINE NAMING WHAT IS ODD ABOUT IT]",
+    "explanation": "The presenter's eyes and finger send the viewer straight to the one thing that matters in the frame. People reflexively follow another person's gaze and pointing, so the face captures attention and then hands it over to the subject, which cuts the time needed to find the hook in a busy shot.",
+    "mechanisms": [
+      "visual-salience",
+      "information-gap",
+      "concreteness"
+    ],
+    "example": "Creator in a supermarket aisle turns and points at two shelf labels: 'Look at the price per kilo on the big bag versus the small one.'",
+    "first_frame": "A woman on the left of the frame in a supermarket aisle, head turned and finger pointing at two shelf price labels in sharp focus on the right.",
+    "categories": [
+      "tutorials",
+      "education",
+      "business",
+      "reviews",
+      "facts-trivia",
+      "product-demo"
+    ],
+    "strengths": [
+      "Directs attention without any graphics",
+      "Combines the pull of a face with a concrete subject",
+      "Works in busy real-world locations"
+    ],
+    "weaknesses": [
+      "The target must be legible on a small phone screen",
+      "Exaggerated pointing looks staged",
+      "Overused, it reads as a stock thumbnail pose"
+    ],
+    "common_mistakes": [
+      "Pointing at something too small or out of focus to read",
+      "Looking at the lens while pointing, which splits attention",
+      "Pointing at a spot the platform's buttons or caption cover"
+    ],
+    "variations": [
+      "Gaze only, no pointing, for subtler content",
+      "A hand enters from the frame edge and taps the object",
+      "Two presenters looking at the same object",
+      "Presenter on a green screen pointing at part of a background image"
+    ],
+    "payoff_requirement": "Explain what is significant about the indicated object within 3–5 seconds, then go deeper; that object must actually be the subject of the video.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Seeing another person's gaze triggers reflexive shifts of attention toward where they look (Friesen & Kingstone 1998). Lab finding; its scroll-stopping effect is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-003",
+    "name": "Toward-Lens Looming Entry",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement"
+    ],
+    "structure": "[OBJECT OR PERSON] moves fast toward the lens or into an empty frame in the first 0.5 s → stops close, filling the frame + line naming [WHAT IT IS]",
+    "explanation": "Something moves fast toward the camera or bursts into the frame in the first half-second: a plate slid toward the lens, a skateboarder rolling straight at it, a hand thrusting a gadget into shot. In visual-search studies new motion and looming objects capture attention automatically, and looming in particular reads as 'coming at me'. The movement ends on a clear, large view of the subject.",
+    "mechanisms": [
+      "motion-salience",
+      "visual-salience",
+      "pattern-interrupt"
+    ],
+    "example": "A chef slides a sizzling cast-iron plate of birria tacos across a steel counter until it fills the frame. Text: 'The taco I spent a year getting right.'",
+    "first_frame": "A cast-iron plate of tacos already in motion, sliding across a steel counter toward the lens with steam trailing behind it, slightly motion-blurred.",
+    "categories": [
+      "product-demo",
+      "sports",
+      "tutorials",
+      "reviews",
+      "entertainment"
+    ],
+    "strengths": [
+      "Captures attention in the first frames with no context needed",
+      "Easy on a phone: move the object, not the camera",
+      "Makes the subject of the video obvious immediately"
+    ],
+    "weaknesses": [
+      "Gimmicky if every video opens the same way",
+      "Fast motion blurs in low-light phone footage",
+      "Objects very close to the lens can fall out of focus"
+    ],
+    "common_mistakes": [
+      "Starting the motion after a still beat instead of on frame 1",
+      "Ending with the subject soft or partly hidden behind platform buttons",
+      "Showing the subject but never naming it"
+    ],
+    "variations": [
+      "Object tossed toward the lens and caught just in front of it",
+      "Person walks into an empty frame and stops in close-up",
+      "Fast push-in of the camera toward a still subject",
+      "Item dropped into frame from above"
+    ],
+    "payoff_requirement": "Name the subject within a second of the motion stopping, and make the rest of the video about that object or person.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Motion onset (Abrams & Christ 2003) and looming motion (Franconeri & Simons 2003) capture attention in visual-search experiments. Lab findings; untested in feeds.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-004",
+    "name": "Snap Zoom Punch-In",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken"
+    ],
+    "structure": "Medium shot of [SUBJECT] → instant digital zoom onto [ONE DETAIL] timed to the key word → hold on the detail with a text label",
+    "explanation": "A sudden zoom onto a detail, timed to the key word, creates a jolt of motion and tells the viewer exactly where to look. The abrupt change of scale works like underlining a word, and it breaks the visual monotony of a static shot in the first second.",
+    "mechanisms": [
+      "motion-salience",
+      "pattern-interrupt",
+      "specificity"
+    ],
+    "example": "Medium shot of a used car's engine bay; on 'look at THIS bolt', a snap zoom to a wing bolt with fresh wrench marks in the paint. Text: 'How to spot a hidden crash repair.'",
+    "first_frame": "A medium shot of an open car bonnet, engine bay visible, with a hand hovering near the bolts along the front wing a split second before the zoom.",
+    "categories": [
+      "tutorials",
+      "reviews",
+      "product-demo",
+      "education",
+      "commentary"
+    ],
+    "strengths": [
+      "Takes seconds in any editor",
+      "Points attention at small details precisely",
+      "Adds energy to static talking or product shots"
+    ],
+    "weaknesses": [
+      "Zooming into low-resolution footage looks soft",
+      "Overused, it becomes visual noise",
+      "Feels frantic in calm niches"
+    ],
+    "common_mistakes": [
+      "Zooming on every sentence, so emphasis means nothing",
+      "Zooming onto a detail that isn't the point",
+      "Shooting at too low a resolution to zoom cleanly"
+    ],
+    "variations": [
+      "Zoom paired with a whoosh or impact effect",
+      "Two-step zoom: medium, close, extreme close",
+      "Snap zoom out to reveal context",
+      "Zoom synced to a highlighted word in the on-screen text"
+    ],
+    "payoff_requirement": "Explain the zoomed detail straight after the zoom, within a couple of seconds; it should be the visual evidence for the video's main point.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-005",
+    "name": "Whip Pan Reveal",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken"
+    ],
+    "structure": "Opening shot of [SETUP, QUESTION OR PRESENTER] → fast whip pan with motion blur → lands on [SUBJECT OR NEW LOCATION] within 1.5 s",
+    "explanation": "The camera whips sideways in a blur and lands on the subject. The blur hides any cut and the sudden motion makes the landing feel like a reveal, so a creator can pose a setup and show the answer in the same breath.",
+    "mechanisms": [
+      "motion-salience",
+      "anticipation",
+      "expectation-violation"
+    ],
+    "example": "Holding up a note at a Lisbon market: 'Twenty euros here gets you—' whip pan to a crate piled with sardines, figs, cheese and a loaf of bread.",
+    "first_frame": "A woman in a sunlit market aisle holding a twenty-euro note up to the lens, the camera already starting to swing to the right.",
+    "categories": [
+      "entertainment",
+      "documentary",
+      "reviews",
+      "sports",
+      "comedy"
+    ],
+    "strengths": [
+      "Builds a setup and reveal into the first two seconds",
+      "Hides cuts between places or times",
+      "Feels dynamic without special equipment"
+    ],
+    "weaknesses": [
+      "Heavy motion blur can cause discomfort for some viewers if used often",
+      "Matching two separately shot whip pans takes practice",
+      "The reveal has to be impressive enough to justify the move"
+    ],
+    "common_mistakes": [
+      "Mismatched whip speed or direction between the two halves",
+      "Landing off-centre or out of focus",
+      "A long setup before the whip"
+    ],
+    "variations": [
+      "Hand covers the lens, then pulls away to reveal (hand-wipe)",
+      "Whip to a different city or season for travel transitions",
+      "Whip back and forth between two options",
+      "A full spin instead of a pan"
+    ],
+    "payoff_requirement": "What the whip lands on must be the main subject, shown or explained in detail immediately; don't reveal and then cut away to unrelated talking.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-006",
+    "name": "Macro Pull-Back Reveal",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement",
+      "text"
+    ],
+    "structure": "[EXTREME CLOSE-UP THAT IS HARD TO IDENTIFY] (1–2 s, optional text inviting a guess) → [PULL BACK OR CUT WIDE TO SHOW WHAT IT IS AND HOW BIG IT IS]",
+    "explanation": "Frame 1 is an ambiguous texture (a pattern, a surface, a field of colour) that the viewer can't place. The brain tries to recognise it, which opens a perceptual information gap, and the pull-back closes it with a satisfying 'oh!' when the context and scale appear.",
+    "mechanisms": [
+      "information-gap",
+      "visual-salience",
+      "expectation-violation"
+    ],
+    "example": "Macro shot of rows of shimmering blue-green tiles. Text: 'Guess what this is before I zoom out.' Pull back: a butterfly's wing, then the whole butterfly resting on a child's finger.",
+    "first_frame": "A macro image filling the frame with rows of overlapping iridescent blue-green scales, like roof tiles, with no recognisable outline.",
+    "categories": [
+      "science",
+      "facts-trivia",
+      "entertainment",
+      "documentary",
+      "experiments"
+    ],
+    "strengths": [
+      "Ambiguity opens a strong information gap with no words",
+      "Invites guess comments",
+      "Ideal for nature, science, food texture and craft detail"
+    ],
+    "weaknesses": [
+      "Too abstract, and viewers don't bother guessing",
+      "Needs a macro lens or high-resolution footage",
+      "Obvious objects fall flat; the answer must surprise"
+    ],
+    "common_mistakes": [
+      "The cover image or thumbnail shows the whole object",
+      "Pulling back too slowly",
+      "Picking a close-up that is easy to guess"
+    ],
+    "variations": [
+      "Reverse: start wide and punch into a hidden detail",
+      "Microscope footage pulling back to the everyday object",
+      "Aerial view of a pattern that turns out to be fields, crowds or traffic",
+      "Food texture (bread crumb, marbling) before the finished dish"
+    ],
+    "payoff_requirement": "Reveal within 2–4 seconds, then explain something interesting about what was seen up close, such as why it looks that way.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-007",
+    "name": "Scale Reference Pairing",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "[UNUSUALLY LARGE OR SMALL SUBJECT] beside a familiar reference ([HAND, COIN, PERSON OR CAR]) in frame 1 + text giving the exact [SIZE OR WEIGHT]",
+    "explanation": "Size only becomes striking when there is something familiar to compare it with. Putting an extreme object next to a known reference makes the scale readable at a glance on a small screen, and the mismatch with what viewers expect ('pumpkins aren't that big') violates a familiar pattern.",
+    "mechanisms": [
+      "expectation-violation",
+      "concreteness",
+      "contrast",
+      "visual-salience"
+    ],
+    "example": "A lumpy orange pumpkin wider than the hatchback parked next to it at a county fair. Text: 'Grown in my back garden. It needed a forklift.'",
+    "first_frame": "A huge orange pumpkin on fairground grass, wider than the small hatchback parked beside it, with a man standing next to it for scale.",
+    "categories": [
+      "facts-trivia",
+      "entertainment",
+      "science",
+      "documentary",
+      "product-demo"
+    ],
+    "strengths": [
+      "Makes size impressive in one glance, even small on a phone",
+      "Works fully muted",
+      "Needs no translation"
+    ],
+    "weaknesses": [
+      "Only works when the size is genuinely surprising",
+      "Viewers suspect forced perspective",
+      "The wide shot needed for scale can make the subject small on screen"
+    ],
+    "common_mistakes": [
+      "Choosing a reference object viewers don't know",
+      "Bringing the reference in late, so the first frame has no scale",
+      "Using forced perspective or digital enlargement without saying so"
+    ],
+    "variations": [
+      "Tiny object on a fingertip",
+      "Size by stacking: 'how many bananas tall'",
+      "A person walking up to a huge object so the scale grows gradually",
+      "The same reference object across a growth timeline"
+    ],
+    "payoff_requirement": "Explain how the extreme size came about (made, grown, found) within the video, and keep any measurements real and checkable.",
+    "ethics_risk": "low",
+    "ethics_note": "Disclose forced perspective, compositing or AI enlargement.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-008",
+    "name": "Vertical Tilt Reveal",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement"
+    ],
+    "structure": "Frame 1 on the base or bottom detail of [TALL SUBJECT] → brisk continuous tilt or rise up the vertical frame → the top reveals [FULL HEIGHT OR SURPRISE]",
+    "explanation": "The 9:16 frame is tall, so a tilt or rise from the bottom of a subject to its top uses the shape of the format instead of fighting it. Starting low withholds the full picture and the upward move builds anticipation until the height, or the surprise at the top, appears.",
+    "mechanisms": [
+      "anticipation",
+      "motion-salience",
+      "visual-salience"
+    ],
+    "example": "Starts on a climber's chalky shoes on a ledge, tilts up the rock face to her hand clipping the final bolt high above. Text: 'Six months ago I couldn't do one pull-up.'",
+    "first_frame": "A close-up of a climber's chalk-dusted shoes on a narrow rock ledge with a rope trailing below, the camera already beginning to tilt upward.",
+    "categories": [
+      "sports",
+      "entertainment",
+      "documentary",
+      "motivation",
+      "product-demo"
+    ],
+    "strengths": [
+      "Fits the vertical frame naturally",
+      "The climb of the camera builds anticipation by itself",
+      "Strong for architecture, nature, stacks, builds and outfits"
+    ],
+    "weaknesses": [
+      "A slow tilt loses viewers; the move must be brisk",
+      "Needs a genuinely tall or surprising subject",
+      "Handheld tilts can look shaky"
+    ],
+    "common_mistakes": [
+      "Showing the top in the cover image",
+      "Tilting for longer than about 3 seconds",
+      "Nothing interesting at the top"
+    ],
+    "variations": [
+      "Drone rise from ground level to above the subject",
+      "Top-down: start at the top and drop to a surprising base",
+      "Feet-to-face outfit or costume reveal",
+      "Stacked items counted on screen as the camera rises"
+    ],
+    "payoff_requirement": "The reveal at the top must happen within about 3 seconds and be the point of the video; then explain or celebrate what was revealed.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-009",
+    "name": "Isolated Colour Pop",
+    "family": "visual",
+    "modalities": [
+      "visual"
+    ],
+    "structure": "Muted or black-and-white frame where only [ONE VIVIDLY COLOURED SUBJECT] keeps its colour on frame 1 → that element drives [THE STORY]",
+    "explanation": "Everything in the frame is grey or muted except the subject, which is vivid. A single unique colour is a classic pop-out feature in visual search, so the eye lands on the subject immediately, and the stylised look stands apart from naturally graded footage in the feed.",
+    "mechanisms": [
+      "visual-salience",
+      "contrast",
+      "pattern-interrupt"
+    ],
+    "example": "A black-and-white kitchen with one glossy red chilli on the chopping board. Text: 'This one pepper ruined dinner for six people.'",
+    "first_frame": "A fully black-and-white shot of a kitchen counter and chopping board with one glossy, vividly red chilli in the centre.",
+    "categories": [
+      "storytelling",
+      "entertainment",
+      "documentary",
+      "history",
+      "product-demo"
+    ],
+    "strengths": [
+      "Focuses attention on the subject without graphics",
+      "Distinctive enough to become a recognisable creator style",
+      "Works muted and in any language"
+    ],
+    "weaknesses": [
+      "Needs colour grading or a controlled set",
+      "Can look dated or clichéd if overdone",
+      "The effect weakens at small cover-image sizes"
+    ],
+    "common_mistakes": [
+      "Leaving other saturated objects in the frame",
+      "Choosing a pop colour that clashes with captions or interface colours",
+      "Popping an element that isn't central to the story"
+    ],
+    "variations": [
+      "Whole frame in one bold colour (an all-yellow room) to stand out in the feed",
+      "Colour gradually returns as the story progresses",
+      "One colourised element in an archive photo, disclosed as colourised",
+      "Colour marks the one wrong item in a set"
+    ],
+    "payoff_requirement": "The coloured element must be the centre of the story, and why it matters must be clear within the first few seconds.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "A unique colour 'pops out' in visual search (feature-integration theory, Treisman & Gelade 1980; saliency model, Itti, Koch & Niebur 1998). Supports where the eye lands in the frame; the scroll-stopping effect is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-010",
+    "name": "Giant Single-Word Text",
+    "family": "visual",
+    "modalities": [
+      "text",
+      "visual"
+    ],
+    "structure": "One [WORD OR NUMBER] fills most of frame 1 over a plain or blurred background → it shrinks away or cuts to [CONTENT THAT EXPLAINS IT]",
+    "explanation": "One enormous word or number is the whole first frame. It reads in a fraction of a second, faster than any sentence, and the missing context raises a question ('why £3.12?') that keeps the viewer watching to find out what it refers to.",
+    "mechanisms": [
+      "visual-salience",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "'£3.12' fills the frame in white block type over a blurred supermarket shelf, then shrinks to a corner: 'That's what this whole dinner for four cost me. Here's how.'",
+    "first_frame": "Huge white block text '£3.12' covering most of a vertical frame over a blurred, colourful supermarket shelf.",
+    "categories": [
+      "business",
+      "tutorials",
+      "facts-trivia",
+      "education",
+      "motivation",
+      "sports"
+    ],
+    "strengths": [
+      "Readable in well under a second, even at cover-image size",
+      "Works muted",
+      "A precise number or word makes the topic concrete at once"
+    ],
+    "weaknesses": [
+      "Without a striking word or number the frame just looks empty",
+      "Large text can collide with platform buttons and captions",
+      "A static text frame gives up the motion advantage of video"
+    ],
+    "common_mistakes": [
+      "Using a vague word ('INSANE', 'WOW') that raises no specific question",
+      "Placing text in the bottom or right-hand zones that platform controls cover",
+      "Leaving the word up so long the video feels like a slideshow"
+    ],
+    "variations": [
+      "Black card with one word, then a hard cut to footage",
+      "Number counting up or down to its final value",
+      "Short sentence typed out letter by letter",
+      "Word spelled with physical objects (flour, chalk, snow)"
+    ],
+    "payoff_requirement": "Explain the word or number within about 2 seconds and make it the backbone of the video; any figure must be accurate and either sourced or clearly personal.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-011",
+    "name": "Interface Mockup Text",
+    "family": "visual",
+    "modalities": [
+      "text",
+      "visual"
+    ],
+    "structure": "Generic interface element ([SEARCH BAR, CHAT BUBBLE, NOTIFICATION OR MAP PIN]) on frame 1 showing a typed [QUESTION OR MESSAGE] → content that answers it",
+    "explanation": "The hook text appears inside a familiar piece of interface: a search bar being typed into, a chat bubble, a map pin dropping. People read interfaces automatically because they handle them all day, and a typed search query mirrors the exact question the viewer may have had, which makes it feel personally relevant.",
+    "mechanisms": [
+      "self-relevance",
+      "information-gap",
+      "concreteness",
+      "visual-salience"
+    ],
+    "example": "A plain search bar types out 'can you eat a potato with green bits'; cut to a farmer holding a greened potato: 'Short answer: peel the green away. Here's why it turns green.'",
+    "first_frame": "A plain white search bar centred over a blurred kitchen background, a blinking cursor, and the first words 'can you eat a pot' being typed.",
+    "categories": [
+      "education",
+      "tutorials",
+      "technology",
+      "facts-trivia",
+      "business",
+      "commentary"
+    ],
+    "strengths": [
+      "Mirrors a question viewers may actually have searched",
+      "The typing animation holds the eye as each word appears",
+      "Works muted"
+    ],
+    "weaknesses": [
+      "Copying a specific brand's interface can mislead and infringe trademarks",
+      "Made-up messages or notifications presented as real erode trust",
+      "A common format; generic queries feel templated"
+    ],
+    "common_mistakes": [
+      "Recreating a real app's exact interface or logo",
+      "Showing an invented message as if a real person sent it",
+      "Typing so slowly that the hook takes four seconds or more to read"
+    ],
+    "variations": [
+      "Chat bubble from a 'friend' asking the question, clearly a dramatisation",
+      "Map pin dropping on a location, then a cut to footage there",
+      "Autocomplete suggestions as a list of questions to answer",
+      "Alarm or calendar screen that sets up a time-based story"
+    ],
+    "payoff_requirement": "Answer the typed question directly within the first third of the video, and make any message shown either real or clearly labelled as a dramatisation.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use generic, unbranded interface designs; never fake messages, notifications, reviews or DMs from real people or companies and present them as genuine.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-012",
+    "name": "Red Circle Annotation",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "Paused frame of [REAL FOOTAGE OR PHOTO] with a hand-drawn circle or arrow around [ONE SMALL DETAIL] + text saying what is odd → zoom into the detail",
+    "explanation": "A bright circle or arrow drawn over a detail tells the viewer there is something to find. The instinct to inspect it opens an information gap that the zoom closes, and the annotation turns a single still into a small puzzle.",
+    "mechanisms": [
+      "visual-salience",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "A paused frame from a ranked match with a red circle around a faint shimmer in a bush. Text: 'Look in the bush. That's why I lost.'",
+    "first_frame": "A paused gameplay screenshot of a forest map with a bright red hand-drawn circle around a faint shimmer in a bush in the lower-left quarter of the frame.",
+    "categories": [
+      "gaming",
+      "sports",
+      "history",
+      "commentary",
+      "facts-trivia",
+      "documentary"
+    ],
+    "strengths": [
+      "A clear 'look here' instruction that works muted",
+      "Turns one still image into a puzzle",
+      "Cheap to make from existing footage"
+    ],
+    "weaknesses": [
+      "Strongly associated with clickbait thumbnails, which can cost trust",
+      "Details too small for a phone screen frustrate viewers",
+      "A paused frame has no motion, so the zoom must follow fast"
+    ],
+    "common_mistakes": [
+      "Circling something irrelevant, or nothing at all",
+      "Placing the circle where captions or buttons cover it",
+      "Holding the still too long before zooming"
+    ],
+    "variations": [
+      "Arrow that draws itself onto the frame",
+      "Spotlight: everything darkens except the detail",
+      "Several numbered circles for a list",
+      "Sports-replay telestration lines and arrows"
+    ],
+    "payoff_requirement": "Zoom in and explain the circled detail within about 3 seconds; the detail must genuinely justify the attention.",
+    "ethics_risk": "medium",
+    "ethics_note": "Circle only what is really there; never alter the detail, and don't imply wrongdoing from ambiguous pixels in photos of real people.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-013",
+    "name": "Dual-Feed Split Screen",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement"
+    ],
+    "structure": "Split frame from frame 1: top half carries [PRIMARY CONTENT], bottom half runs continuous moving footage of [CRAFT PROCESS OR GAMEPLAY]",
+    "explanation": "The frame is split: the main content sits on top while continuously moving secondary footage (frosting a cake, a marble run, gameplay) runs underneath. The constant secondary motion keeps the eye busy during slower, voice-led content, which is why the layout is often used for narrated stories.",
+    "mechanisms": [
+      "motion-salience",
+      "visual-salience",
+      "novelty"
+    ],
+    "example": "Top: a creator in a hotel corridor telling the story of the worst booking of her life. Bottom: one continuous take of a cake on a turntable being smoothly frosted.",
+    "first_frame": "A vertical frame split in two: on top, a woman talking to camera in a hotel corridor; underneath, a cake on a turntable being frosted in white buttercream.",
+    "categories": [
+      "storytelling",
+      "gaming",
+      "entertainment",
+      "commentary",
+      "education"
+    ],
+    "strengths": [
+      "Keeps motion on screen during voice-led content",
+      "Can rescue slower narration",
+      "The secondary footage can be reused across many videos"
+    ],
+    "weaknesses": [
+      "Often read as low-effort styling, which can cost credibility",
+      "Halves the size of the main content",
+      "Frequently paired with reposted clips; platforms may limit reach for unoriginal content"
+    ],
+    "common_mistakes": [
+      "Using other creators' footage or gameplay without permission or transformation",
+      "A bottom clip more interesting than the top, so viewers ignore the actual content",
+      "Captions sitting on the split line, hard to read"
+    ],
+    "variations": [
+      "Bottom half shows the process the narrator is describing, not unrelated footage",
+      "Picture-in-picture instead of a hard split",
+      "Reaction face in the bottom half",
+      "Left-right split for a side-by-side comparison"
+    ],
+    "payoff_requirement": "The primary content must carry the value: the hook comes from the top line or story within 2 seconds, and the bottom footage supports it rather than being the reason to watch.",
+    "ethics_risk": "low",
+    "ethics_note": "Use footage you own or have licensed; don't repost other people's videos as the primary half.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "VIS-014",
+    "name": "Green-Screen Backdrop Commentary",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "spoken"
+    ],
+    "structure": "Creator cut out in a lower corner in front of a full-frame background image of [SCREENSHOT, PHOTO, MAP OR ARTICLE] + line reacting to [ONE PART OF IT]",
+    "explanation": "The creator stands in front of a full-screen image that is itself the subject: a photo, a satellite map, a product listing, a headline. The background does the hooking in frame 1 while the creator's face and gestures add personality and direct attention to the part that matters.",
+    "mechanisms": [
+      "concreteness",
+      "visual-salience",
+      "information-gap"
+    ],
+    "example": "In front of a satellite image of a village built as a perfect ring with fields radiating outward: 'Why is this whole village built in a circle?'",
+    "first_frame": "A satellite view of a ring-shaped village with fields fanning out around it fills the frame; the creator, cut out at chest height, stands in the lower-left corner looking up at it.",
+    "categories": [
+      "commentary",
+      "history",
+      "news",
+      "education",
+      "facts-trivia",
+      "technology"
+    ],
+    "strengths": [
+      "Fast to produce and puts the evidence on screen",
+      "The image hooks while the creator adds personality",
+      "Suits maps, documents, photos and products"
+    ],
+    "weaknesses": [
+      "Rough cut-out edges look cheap",
+      "Headline screenshots can be out of context or out of date",
+      "Busy backgrounds compete with captions"
+    ],
+    "common_mistakes": [
+      "A background image too detailed to read at phone size",
+      "The creator's body covering the key part of the image",
+      "Using copyrighted photos without permission or transformation"
+    ],
+    "variations": [
+      "The background changes with each point",
+      "Creator points to parts of the image (combine with Gaze-And-Point Cue)",
+      "Video background instead of a still",
+      "Image on top, creator underneath, in a split layout"
+    ],
+    "payoff_requirement": "Explain what is in the image within the first few seconds and stay on its subject; when the image is a headline or claim, the commentary must check it, not only react to it.",
+    "ethics_risk": "medium",
+    "ethics_note": "Background screenshots must be current and in context; show the source and date of any headline or post, and blur private individuals' details.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "VIS-015",
+    "name": "Out-Of-Place Object Frame",
+    "family": "visual",
+    "modalities": [
+      "visual"
+    ],
+    "structure": "Familiar setting ([PLACE]) containing one object or person that clearly does not belong ([MISPLACED THING]) in frame 1 → the reason it is there",
+    "explanation": "The frame shows an ordinary place with one wildly wrong element: a grand piano on a beach, a rowing boat in a living room, a drum kit on a frozen lake. The scene violates expectations about what belongs where, which captures attention and raises an immediate 'why?' that only the video can answer.",
+    "mechanisms": [
+      "expectation-violation",
+      "visual-salience",
+      "information-gap"
+    ],
+    "example": "A full drum kit standing in the middle of a frozen lake at dawn. Text: 'Testing whether drums sound different on ice.'",
+    "first_frame": "Wide shot of a white frozen lake at dawn with one complete red drum kit in the centre and a person in a parka walking toward it.",
+    "categories": [
+      "entertainment",
+      "experiments",
+      "comedy",
+      "challenges",
+      "science"
+    ],
+    "strengths": [
+      "Readable at a glance, muted",
+      "Raises a strong, specific 'why?'",
+      "Memorable and easy to describe when sharing"
+    ],
+    "weaknesses": [
+      "Logistically demanding to set up",
+      "A weak reason makes it feel like a pointless stunt",
+      "Can tip into absurd comedy when the content is meant to be serious"
+    ],
+    "common_mistakes": [
+      "The object is too small in frame to read as out of place",
+      "Never explaining why it's there",
+      "Damaging or littering a natural site for the shot"
+    ],
+    "variations": [
+      "Person in formal wear doing a messy job",
+      "Frame starts rotated or upside down and rights itself",
+      "Everyday object in an extreme place (a toaster on a summit)",
+      "Digitally placed object, disclosed as an edit"
+    ],
+    "payoff_requirement": "Give the reason for the object within the first 3–5 seconds, and make the video about that reason (an experiment, a story, a test).",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "VIS-016",
+    "name": "Speed Ramp Impact",
+    "family": "visual",
+    "modalities": [
+      "visual",
+      "movement"
+    ],
+    "structure": "[ACTION] at normal or fast speed → ramp down to slow motion at the decisive instant → ramp back to speed after impact, all inside the first 2 s",
+    "explanation": "The footage runs fast, then slams into slow motion at the key instant (a splash, a catch, a crack) before snapping back to speed. The change of speed is a visual pattern interrupt that marks 'this instant matters', and the slow section shows detail the eye normally misses.",
+    "mechanisms": [
+      "motion-salience",
+      "pattern-interrupt",
+      "anticipation"
+    ],
+    "example": "A rider bunny-hops a kerb at full speed; slow motion as both wheels clear a puddle and water sheets out beneath; back to speed on landing. Text: 'Bunny hop on flat pedals: the one move that makes it work.'",
+    "first_frame": "A low, side-on shot of a mountain-bike rider mid pedal stroke approaching a kerb with a puddle in front of it, already moving fast.",
+    "categories": [
+      "sports",
+      "tutorials",
+      "entertainment",
+      "gaming",
+      "experiments"
+    ],
+    "strengths": [
+      "Makes a short action feel cinematic",
+      "Reveals technique too fast to see at normal speed",
+      "Pairs naturally with an impact sound"
+    ],
+    "weaknesses": [
+      "Needs high-frame-rate footage for smooth slow motion",
+      "Very common in sports edits",
+      "Speed changes can misrepresent difficulty or pace in skill and fitness claims"
+    ],
+    "common_mistakes": [
+      "Ramping just before or after the key instant",
+      "Slowing low-frame-rate footage so it stutters",
+      "Ramping repeatedly with no purpose"
+    ],
+    "variations": [
+      "Freeze-frame at the peak with a label",
+      "Reverse ramp: slow into fast",
+      "Ramp timed to a beat drop",
+      "Ramp on a pour, splash or crack in cooking"
+    ],
+    "payoff_requirement": "The ramped instant must be the moment the video explains or celebrates, shown clearly within 2 seconds; say when footage is sped up or slowed in any claim about skill or performance.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "SOC-001",
+    "name": "Comment Reply Sticker",
+    "family": "social",
+    "modalities": [
+      "text",
+      "visual",
+      "spoken"
+    ],
+    "structure": "Real viewer comment shown on screen as a reply sticker: '[COMMENT]' + first line that answers, proves or pushes back → [THE ANSWER OR DEMONSTRATION]",
+    "explanation": "The video opens with a real viewer comment, often through the platform's reply-to-comment feature, and the creator answers it. The comment frames the video as part of an ongoing conversation, signals that other people want this answer, and carries built-in tension when the comment is a doubt or a challenge.",
+    "mechanisms": [
+      "social-proof",
+      "conflict",
+      "self-relevance"
+    ],
+    "example": "Comment sticker: 'No way that knife gets through a frozen squash.' Creator, squash in hand: 'Let's find out on camera.'",
+    "first_frame": "A white comment bubble at the top of the frame reading 'No way that knife gets through a frozen squash', above a person holding a rock-hard butternut squash and a chef's knife over a board.",
+    "categories": [
+      "commentary",
+      "tutorials",
+      "reviews",
+      "product-demo",
+      "education",
+      "entertainment"
+    ],
+    "strengths": [
+      "Shows that real people want the answer",
+      "Built-in conflict when replying to a doubter",
+      "Endless topic source: comments become videos"
+    ],
+    "weaknesses": [
+      "New viewers lack the original video's context",
+      "Replying to hostile comments can amplify negativity or invite harassment",
+      "Too many reply videos make an account feel insular"
+    ],
+    "common_mistakes": [
+      "Inventing comments nobody wrote",
+      "Showing a commenter's username while mocking them",
+      "Answering vaguely, or only after a long preamble"
+    ],
+    "variations": [
+      "Calm reply to a critic that proves the point",
+      "Reply to a question many people asked, with several comments shown",
+      "Reply to a request with the finished result",
+      "Resurfaced old comment: 'You asked this a year ago'"
+    ],
+    "payoff_requirement": "Answer or demonstrate exactly what the comment asked or doubted within the first third, so the video stands on its own for viewers who never saw the original.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use only real comments; never invent doubters or questions. Hide usernames when a reply could invite a pile-on, and don't punch down at ordinary viewers.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "SOC-002",
+    "name": "Named Group Callout",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "text"
+    ],
+    "structure": "'[SPECIFIC GROUP OF PEOPLE], this one is for you' + a problem or moment only that group will recognise: [SPECIFIC MOMENT]",
+    "explanation": "The opening names a specific group (left-handed guitarists, night-shift nurses, people who drive a 15-year-old car) so its members recognise themselves instantly. Self-relevant information gets processed preferentially and being singled out as a member activates identity; non-members can tell quickly it isn't for them, which keeps the audience focused.",
+    "mechanisms": [
+      "self-relevance",
+      "identity",
+      "specificity"
+    ],
+    "example": "'Left-handed guitarists: you can borrow a right-handed guitar without restringing it. Here's how.'",
+    "first_frame": "A left-handed person holding a right-handed acoustic guitar flipped upside down, looking at the lens, with text 'LEFT-HANDED GUITARISTS' across the top of the frame.",
+    "categories": [
+      "tutorials",
+      "education",
+      "motivation",
+      "sports",
+      "technology",
+      "business"
+    ],
+    "strengths": [
+      "Strongly self-relevant for the named group",
+      "Tells both the viewer and the platform who the video is for",
+      "Prompts members to share with others in the group"
+    ],
+    "weaknesses": [
+      "Narrow groups limit reach outside them",
+      "Broad groups ('guys', 'everyone') lose the effect",
+      "Groups defined by sensitive traits can feel stereotyping or exclusionary"
+    ],
+    "common_mistakes": [
+      "Naming a group too vague to feel personal",
+      "A specific callout followed by generic advice",
+      "Using demographics (age, gender) when a situation or interest would be sharper"
+    ],
+    "variations": [
+      "Situation callout: 'If you just signed your first lease…'",
+      "Local callout: '[CITY] people, settle this'",
+      "Past-self callout: 'If you're where I was a year ago…'",
+      "Callout plus a warning specific to that group"
+    ],
+    "payoff_requirement": "Deliver advice, a story or a moment that is specific to that group within the first third; generic content after a specific callout breaks the promise.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Builds on the self-reference effect in memory (Rogers, Kuiper & Kirker 1977; meta-analysis Symons & Johnson 1997) and social identity theory (Tajfel & Turner 1979); applying them to group callouts in feeds is an inference.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "SOC-003",
+    "name": "Numbered Series Episode",
+    "family": "social",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "[SERIES NAME], episode or day [NUMBER] on screen + one-line recap of where things stand → this episode's new step: [NEW STEP]",
+    "explanation": "A consistent series label ('Restoring a 1962 tractor with zero experience, day 14') tells new viewers there is an ongoing story with more to watch and tells returning viewers the next instalment has arrived. Series build habit: people who watched earlier parts want to see it through, and new viewers often go back to the start.",
+    "mechanisms": [
+      "anticipation",
+      "narrative-transportation",
+      "social-proof"
+    ],
+    "example": "Text: 'Restoring a 1962 tractor with zero experience. Day 14.' Creator: 'Last time the engine turned over. Today: brakes.'",
+    "first_frame": "A rusted red tractor in a barn, the creator in overalls holding up a brake drum, with large text 'DAY 14' at the top of the frame.",
+    "categories": [
+      "storytelling",
+      "tutorials",
+      "challenges",
+      "entertainment",
+      "documentary",
+      "education"
+    ],
+    "strengths": [
+      "Builds returning viewers and binge-watching",
+      "Each episode suggests the next, which lowers ideation cost",
+      "The number itself shows sustained commitment"
+    ],
+    "weaknesses": [
+      "Later parts confuse new viewers without a recap",
+      "Viewers may skip if they feel they've missed too much",
+      "'Part 2' bait with no Part 2 damages trust"
+    ],
+    "common_mistakes": [
+      "No recap, so newcomers are lost",
+      "Inconsistent naming that makes the series hard to find",
+      "Promising future parts and never posting them"
+    ],
+    "variations": [
+      "Countdown series: 'Ten days until the marathon'",
+      "Fixed weekly slot: 'Every Friday I rebuild one viewer's budget'",
+      "Season format with a planned finale",
+      "Episode number plus a pointer to where part 1 is"
+    ],
+    "payoff_requirement": "Each episode must deliver its own visible progress or payoff while advancing the series; link or point to earlier parts where the platform allows (playlists, linked videos, pinned comments).",
+    "ethics_risk": "medium",
+    "ethics_note": "Label something 'Part 1' only if the next part is genuinely planned, and don't split a short answer across parts just to farm views.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "SOC-004",
+    "name": "Previous Video Callback",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "Inset clip from an earlier video + 'Remember [EARLIER SITUATION]?' + [UPDATE OR CONSEQUENCE] → what has happened since",
+    "explanation": "The creator returns to unfinished business from an earlier video: the plant everyone said was dead, the bet, the prediction, the dog's surgery. For returning viewers it closes a loop they remember; for new viewers the inset clip supplies context in a second and the update carries the hook. Unlike a numbered series, it follows up a one-off that the audience cared about.",
+    "mechanisms": [
+      "narrative-transportation",
+      "anticipation",
+      "information-gap"
+    ],
+    "example": "Inset clip of a bare, leafless fig tree from three months ago. 'Remember the fig tree you all told me to bin? I didn't.' Cut to the same tree covered in leaves.",
+    "first_frame": "A small inset video in the top corner showing a bare potted fig tree, over a full-frame shot of the creator on a patio standing beside a plant pot covered by a sheet.",
+    "categories": [
+      "storytelling",
+      "documentary",
+      "experiments",
+      "challenges",
+      "entertainment"
+    ],
+    "strengths": [
+      "Rewards loyal viewers and builds continuity",
+      "'What happened next' updates are naturally compelling",
+      "Reuses earlier footage efficiently"
+    ],
+    "weaknesses": [
+      "Works best when many viewers saw the original",
+      "An update with no real change is a letdown",
+      "Too many callbacks make an account hard for newcomers to enter"
+    ],
+    "common_mistakes": [
+      "Assuming everyone remembers the original",
+      "Burying the update after a long recap",
+      "Following up on things nobody cared about"
+    ],
+    "variations": [
+      "Promise kept: 'I said if this happened I'd do that. Here it is.'",
+      "Prediction check: 'Six months ago I predicted X. Was I right?'",
+      "Running-joke callback for long-time followers",
+      "Return visit to a person or place from an old video"
+    ],
+    "payoff_requirement": "Show the update clearly within the first third and keep the video understandable without the original; link the earlier video where possible.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "SOC-005",
+    "name": "Viewer Vote Execution",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'You voted [WINNING OPTION] over [LOSING OPTION], so [I'M DOING IT]' + [SHOT OF THE COMMITMENT BEGINNING] → [HOW IT TURNED OUT]",
+    "explanation": "The creator ran a poll (in an earlier video, a story or the comments) and now carries out the winning option. Voters have a personal stake in the result, other viewers see a community that steers the content, and the public choice commits the creator, which adds stakes.",
+    "mechanisms": [
+      "social-proof",
+      "stakes",
+      "anticipation",
+      "identity"
+    ],
+    "example": "'You voted bright green over grey for my kitchen cabinets. I already regret asking. Here we go.'",
+    "first_frame": "A person holding a paint roller dripping bright green paint in front of grey kitchen cabinets, with a poll-result graphic reading 'GREEN' at the top of the frame.",
+    "categories": [
+      "entertainment",
+      "challenges",
+      "gaming",
+      "comedy",
+      "product-demo"
+    ],
+    "strengths": [
+      "Gives voters a personal stake",
+      "Built-in suspense about how the choice turns out",
+      "Natural continuation from an earlier video"
+    ],
+    "weaknesses": [
+      "Needs an engaged audience to run meaningful polls",
+      "Low-stakes options make it dull",
+      "Viewers who didn't vote may not care"
+    ],
+    "common_mistakes": [
+      "Faking or rigging the result",
+      "Offering two options that are both boring",
+      "Never showing the final outcome clearly"
+    ],
+    "variations": [
+      "Most-liked comment picks the next move",
+      "Vote on a game strategy or character build",
+      "Running votes across a series, best of three",
+      "Two recipes put to a vote, then cook the winner"
+    ],
+    "payoff_requirement": "Show the consequence of the vote, good or bad, by the end, and reference the actual poll so voters know it was real.",
+    "ethics_risk": "medium",
+    "ethics_note": "Report results honestly; don't say viewers 'chose' something decided in advance, and don't invent vote counts.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "SOC-006",
+    "name": "Stitch Response Opener",
+    "family": "social",
+    "modalities": [
+      "visual",
+      "spoken"
+    ],
+    "structure": "A few seconds of another creator's credited video stating [CLAIM OR QUESTION] → creator cuts in with an answer, test, correction or addition: [RESPONSE]",
+    "explanation": "The video opens on a short clip from another creator, through the platform's stitch or remix tool, and then the creator responds. The borrowed clip supplies a ready-made hook (a claim, a question, a cliffhanger), and the cut promises a second perspective, often with disagreement or added expertise.",
+    "mechanisms": [
+      "conflict",
+      "social-proof",
+      "information-gap"
+    ],
+    "example": "Clip: a creator asking 'Why are plane windows always round?' Cut to a creator holding a model fuselage: 'Former aircraft mechanic. Square corners crack. Let me show you why.'",
+    "first_frame": "A stitched clip of a young man in a parked car asking a question to camera, with the platform's credit label naming the original creator at the top of the frame.",
+    "categories": [
+      "commentary",
+      "education",
+      "facts-trivia",
+      "science",
+      "entertainment",
+      "reviews"
+    ],
+    "strengths": [
+      "Joins a conversation that is already happening",
+      "The original clip is an instant hook",
+      "Adds value by answering, testing or correcting"
+    ],
+    "weaknesses": [
+      "Depends on the other creator's content and permission settings",
+      "Easily slides into dunking or harassment",
+      "Clipping can misrepresent the original's context"
+    ],
+    "common_mistakes": [
+      "Clipping the original so it says something it didn't mean",
+      "Using too long a section of someone else's video",
+      "Responding with nothing new"
+    ],
+    "variations": [
+      "Side-by-side duet reaction instead of a stitch",
+      "Stitching your own older video",
+      "Stitching a question and answering with a demonstration",
+      "Stitching a viral claim and fact-checking it with sources"
+    ],
+    "payoff_requirement": "Deliver a substantive response within a few seconds of the clip and credit the original fairly.",
+    "ethics_risk": "medium",
+    "ethics_note": "Represent the original creator's point fairly, keep the platform's attribution, and don't steer pile-ons toward small or private accounts.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "SOC-007",
+    "name": "Viewer Submission Rating",
+    "family": "social",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "'You sent me your [SUBMISSIONS]. I'm rating them.' + [FIRST SUBMISSION ON SCREEN, CREDITED WITH PERMISSION] → [RATING AND SPECIFIC FEEDBACK]",
+    "explanation": "Viewers send in their own work (desk setups, sourdough crumb shots, golf swings, room layouts) and the creator reviews them one by one. Submitters watch to see if they made it, other viewers compare their own work to what's on screen, and every episode reminds the audience they can take part.",
+    "mechanisms": [
+      "identity",
+      "social-proof",
+      "self-relevance",
+      "anticipation"
+    ],
+    "example": "'You sent me photos of your sourdough crumb. Rating them as a baker. First up, Leah: that's not an open crumb, Leah, that's a tunnel.'",
+    "first_frame": "A full-screen photo of a sliced sourdough loaf with one huge hole through the middle, the creator's face in a small circle in the bottom corner, wincing.",
+    "categories": [
+      "reviews",
+      "commentary",
+      "entertainment",
+      "education",
+      "sports",
+      "gaming"
+    ],
+    "strengths": [
+      "Steady supply of content from the audience",
+      "Rewards participation and builds community",
+      "Viewers learn by comparing real examples"
+    ],
+    "weaknesses": [
+      "Needs an audience large enough to submit",
+      "Harsh ratings can humiliate people",
+      "Repetitive if every episode runs identically"
+    ],
+    "common_mistakes": [
+      "Featuring submissions without explicit permission",
+      "Mocking amateurs for laughs",
+      "Giving a score without saying why, which teaches nothing"
+    ],
+    "variations": [
+      "Fixing one submission on camera (redesign, retouch, correction)",
+      "Tier list of submissions",
+      "One submission chosen for a deep dive",
+      "Ranked from worst to best"
+    ],
+    "payoff_requirement": "Give each submission specific, useful feedback and a clear verdict; the first submission must be on screen within 2 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Get explicit consent to feature submissions and names, keep criticism constructive, and never fabricate submissions.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "SOC-008",
+    "name": "Send-To-Someone Opener",
+    "family": "social",
+    "modalities": [
+      "text",
+      "visual"
+    ],
+    "structure": "'Send this to the [FRIEND, PARTNER OR HOUSEMATE] who [DOES A SPECIFIC THING]' + that behaviour shown on screen",
+    "explanation": "The hook addresses the viewer as someone who knows a person with a specific habit, which brings a real person to mind at once. Thinking of someone specific makes the video relevant through a relationship and turns it into a social token to pass along.",
+    "mechanisms": [
+      "self-relevance",
+      "identity",
+      "humor"
+    ],
+    "example": "Text: 'Send this to whoever in your house loads the dishwasher like this.' Top-down shot of plates jammed face to face and a frying pan blocking the spray arm.",
+    "first_frame": "A top-down shot of an open dishwasher with plates jammed face to face and a frying pan blocking the spray arm, text across the top: 'Send this to whoever loads it like this.'",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "tutorials",
+      "education",
+      "commentary"
+    ],
+    "strengths": [
+      "Builds the reason to share into the opening",
+      "Highly relatable when the behaviour is specific",
+      "Works for comedy and practical tips alike"
+    ],
+    "weaknesses": [
+      "Explicit share requests can count as engagement bait (Facebook announced demotions for it in 2017; check each platform's current guidance)",
+      "The phrase is common enough that some viewers tune it out",
+      "Can tip into mocking partners or friends"
+    ],
+    "common_mistakes": [
+      "Naming a behaviour so common it identifies no one",
+      "Asking for shares without giving anything worth sharing",
+      "Targeting a trait that is cruel to point out"
+    ],
+    "variations": [
+      "Send it to your past self",
+      "Send it to the group chat that needs this plan",
+      "Send it to someone who needs to hear this (supportive)",
+      "Tag-a-friend version, where the platform allows it"
+    ],
+    "payoff_requirement": "Deliver the relatable or useful moment that makes the video worth sending (the fix, the joke) within a few seconds.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "SOC-009",
+    "name": "Two Camps Divide",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'There are two kinds of [GROUP]: [CAMP A] and [CAMP B].' + [SPLIT VISUAL OF BOTH CAMPS] → [VERDICT, TEST OR INSIGHT ABOUT EACH]",
+    "explanation": "The opening splits the audience into two recognisable camps (map people vs app people, rinse-the-rice vs don't). Viewers instantly sort themselves into one, which activates identity, and the implied rivalry invites them to defend their side in the comments.",
+    "mechanisms": [
+      "identity",
+      "conflict",
+      "self-relevance"
+    ],
+    "example": "'There are two kinds of hikers: map people and app people.' Split frame: one unfolding a paper map, one holding a phone up looking for signal.",
+    "first_frame": "A vertical split frame on a mountain trail: top half, a hiker unfolding a paper map; bottom half, a hiker holding a phone in the air searching for signal.",
+    "categories": [
+      "comedy",
+      "commentary",
+      "entertainment",
+      "sports",
+      "gaming",
+      "education"
+    ],
+    "strengths": [
+      "Instant self-sorting creates identity engagement",
+      "Comments come naturally as people defend their side",
+      "Cheap to produce"
+    ],
+    "weaknesses": [
+      "Can produce hostile comment sections",
+      "Trivial divides feel recycled",
+      "Viewers in neither camp feel left out"
+    ],
+    "common_mistakes": [
+      "Choosing divides based on sensitive identities (religion, politics, ethnicity)",
+      "Strawmanning one camp to provoke anger",
+      "Never adding anything beyond the split itself"
+    ],
+    "variations": [
+      "A surprise third camp",
+      "Reveal that both camps are wrong",
+      "Test both approaches and show the results",
+      "Creator confesses which camp they're in"
+    ],
+    "payoff_requirement": "Go beyond the split with a test, a verdict or a real insight about each camp; the division alone is not a payoff.",
+    "ethics_risk": "medium",
+    "ethics_note": "Keep divides playful and about behaviours, not identities; don't manufacture outrage or caricature a group to farm angry comments.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "SOC-010",
+    "name": "Show Me Yours Prompt",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'Show me your [OBJECT, PLACE OR STORY]. I'll go first.' + [CREATOR'S OWN EXAMPLE] → [INVITATION TO RESPOND BY DUET, STITCH OR COMMENT]",
+    "explanation": "The creator sets a simple prompt for viewers to share their own version (the oldest thing in their kitchen, their first car, their worst haircut) and goes first. Modelling the response lowers the bar to take part, and viewers instinctively compare their own example with the creator's.",
+    "mechanisms": [
+      "identity",
+      "self-relevance",
+      "social-proof"
+    ],
+    "example": "'Show me the oldest thing in your kitchen that still works. I'll go first: my nan's 1974 hand mixer.' Close-up of the mixer whirring.",
+    "first_frame": "Close-up of a cream-and-chrome vintage hand mixer whirring in a glass bowl of batter, held by an older hand, with text 'Show me yours' across the top.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "history",
+      "commentary",
+      "technology"
+    ],
+    "strengths": [
+      "Generates audience responses that extend the conversation",
+      "The creator's example gives the video standalone value",
+      "Responses supply material for follow-up videos"
+    ],
+    "weaknesses": [
+      "The creator's example must be interesting enough to carry the video alone",
+      "Small audiences or demanding prompts get few responses",
+      "Responses can expose private details (addresses, children's faces)"
+    ],
+    "common_mistakes": [
+      "A prompt too broad to answer quickly",
+      "Not going first",
+      "Never acknowledging the responses"
+    ],
+    "variations": [
+      "Prompt that asks specifically for duets or stitches",
+      "Seasonal or date-based prompt",
+      "Photo replies in the comments where supported",
+      "Follow-up video showcasing the best responses"
+    ],
+    "payoff_requirement": "The creator's own example must be worth watching on its own within the first few seconds, and responses should be acknowledged in the comments or a follow-up.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "SOC-011",
+    "name": "Crowd Identification Request",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "'Can anyone identify this [MYSTERY OBJECT, PLANT, SONG OR PLACE]?' + clear shot showing every clue + what is already known: [KNOWN FACTS]",
+    "explanation": "The creator asks the audience to solve a real puzzle: an object found inside a wall, a bird at the feeder, a half-remembered song. Being asked for help taps the collective expertise of viewers, many of whom enjoy showing what they know, and the unsolved puzzle holds attention while people look for clues.",
+    "mechanisms": [
+      "information-gap",
+      "social-proof",
+      "identity"
+    ],
+    "example": "'Found this inside the wall of my 1920s house during renovation. Can anyone tell me what it is?' A small brass device with a hand crank and a tiny glass window.",
+    "first_frame": "A palm holding a small tarnished brass device with a hand crank and a round glass window, against exposed wooden lath and crumbling plaster.",
+    "categories": [
+      "history",
+      "documentary",
+      "science",
+      "entertainment",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Comment sections fill with genuine answers and expertise",
+      "A built-in follow-up once the mystery is solved",
+      "Authentic help-seeking builds goodwill"
+    ],
+    "weaknesses": [
+      "The answer may never come, leaving the loop open",
+      "Easily identifiable objects make it look staged",
+      "Viewers resent fake helplessness when the creator clearly knows"
+    ],
+    "common_mistakes": [
+      "Pretending not to know in order to bait comments",
+      "Filming the object so poorly that nobody can identify it",
+      "Never posting the solution"
+    ],
+    "variations": [
+      "Name a song from a hummed tune",
+      "Identify the location of an old family photo",
+      "Translate a mysterious note or inscription",
+      "Diagnose a strange noise from a car or appliance"
+    ],
+    "payoff_requirement": "Show the object clearly with all useful clues in the first few seconds, and post a follow-up or pinned comment with the answer once it's found.",
+    "ethics_risk": "low",
+    "ethics_note": "Ask only when you genuinely don't know, and credit the person who solves it.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "SOC-012",
+    "name": "Do-It-With-Me Invite",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "'[ACTIVITY] with me for [DURATION OR COUNT]. Start now.' + [CREATOR ALREADY DOING THE ACTIVITY] + [VISIBLE TIMER OR PROGRESS MARKER]",
+    "explanation": "The creator invites the viewer to do something alongside them in real time: a 60-second neck stretch, one chord practised ten times, one drawer tidied. Seeing someone else already started makes it easier to begin, and the invitation turns passive viewing into shared participation with a clear, visible end point.",
+    "mechanisms": [
+      "self-relevance",
+      "utility",
+      "identity"
+    ],
+    "example": "'Sixty-second neck stretch with me. Start now.' Creator at a desk tilting her head to one side, a countdown timer in the corner.",
+    "first_frame": "A person at a desk facing the lens with her head tilted to one side in a stretch and a large countdown timer reading 60 in the top corner.",
+    "categories": [
+      "motivation",
+      "tutorials",
+      "sports",
+      "education",
+      "entertainment"
+    ],
+    "strengths": [
+      "Immediate, practical participation",
+      "Repeatable daily format that builds a habit",
+      "Real-time pacing makes the length feel purposeful"
+    ],
+    "weaknesses": [
+      "Many viewers watch without joining in",
+      "Long real-time sessions don't fit short-form lengths",
+      "Generic activities offer little novelty"
+    ],
+    "common_mistakes": [
+      "An intro before the activity starts",
+      "No timer, so viewers don't know the commitment",
+      "Picking an activity too long for the format"
+    ],
+    "variations": [
+      "Streak series: 'Day 12 of stretching with me'",
+      "Cook-along for one step in real time",
+      "Short study-with-me focus sprint",
+      "Play-along for musicians: one chord, ten times, with me"
+    ],
+    "payoff_requirement": "Finish the activity on screen within the stated time and end on a clear completion moment ('done', a before/after of the drawer).",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "'Body doubling' (working alongside someone to start a task) is a practitioner and community concept with little formal research; treat as opinion.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "SOC-013",
+    "name": "Community Correction Update",
+    "family": "social",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'A lot of you corrected me about [CLAIM FROM AN EARLIER VIDEO], and you were right.' + [WHAT I GOT WRONG] → [THE CORRECT VERSION AND HOW I CHECKED IT]",
+    "explanation": "The creator publicly acknowledges that viewers caught a mistake and walks through the fix. Admitting error is unusual in a feed full of certainty, it validates the commenters' expertise, and it signals honesty, which builds trust with the existing community.",
+    "mechanisms": [
+      "expectation-violation",
+      "social-proof",
+      "identity"
+    ],
+    "example": "'Loads of you told me I wired that light switch wrong in last week's video. You were right, and here's why it matters for safety.' Close-up of the switch with its cover off.",
+    "first_frame": "Close-up of a wall light switch with the faceplate removed and two wires visible, the creator's finger pointing at one terminal, with text 'YOU WERE RIGHT' at the top.",
+    "categories": [
+      "tutorials",
+      "education",
+      "commentary",
+      "science",
+      "technology"
+    ],
+    "strengths": [
+      "Builds trust and credibility",
+      "Rewards the community's expertise and keeps experts engaged",
+      "Corrects misinformation that may have spread"
+    ],
+    "weaknesses": [
+      "Advertises a mistake to new viewers, who may discount the account",
+      "Can't be repeated often without eroding authority",
+      "Only worth it if the original reached enough people"
+    ],
+    "common_mistakes": [
+      "Burying the correction under excuses",
+      "Performing corrections of trivial nitpicks as theatre",
+      "Leaving the original video unlabelled"
+    ],
+    "variations": [
+      "'I tested what you told me in the comments, and…'",
+      "Correction delivered with an expert commenter, with their permission",
+      "Pinned correction on the original plus the update video",
+      "Rating the corrections viewers sent, best to worst"
+    ],
+    "payoff_requirement": "State the correct information clearly within the first third, show how it was verified, and label the original video with the correction.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-001",
+    "name": "Credential-First Advice",
+    "family": "authority",
+    "modalities": [
+      "spoken",
+      "text"
+    ],
+    "structure": "'I'm a [VERIFIABLE ROLE] with [EXPERIENCE], and [SPECIFIC ADVICE OR WARNING].' + text label showing the credential",
+    "explanation": "Leading with a credential gives viewers a reason to trust the advice before they've judged it. Source credibility is one of the most studied factors in persuasion, and a specific, relevant credential signals this isn't just another opinion. Specificity matters: 'ER nurse' says more than 'healthcare worker'.",
+    "mechanisms": [
+      "authority",
+      "specificity",
+      "utility"
+    ],
+    "example": "'I've been a commercial pilot for 12 years, and this is the row I book when I fly with my own kids.'",
+    "first_frame": "A woman in a white pilot's shirt with epaulettes sitting at an airport gate, looking at the lens, with text 'Commercial pilot, 12 years' at the top of the frame.",
+    "categories": [
+      "education",
+      "tutorials",
+      "commentary",
+      "business",
+      "science",
+      "news"
+    ],
+    "strengths": [
+      "A fast trust signal that also tells the viewer what the video is about",
+      "Differentiates advice in crowded topics",
+      "Works as speech or as a text label"
+    ],
+    "weaknesses": [
+      "Credentials viewers can't check invite scepticism and are easy to fake",
+      "A credential followed by thin content feels like posturing",
+      "Some viewers react against perceived condescension"
+    ],
+    "common_mistakes": [
+      "Claiming or inflating credentials",
+      "A credential irrelevant to the topic (a dentist giving investment tips)",
+      "Spending seconds on a résumé instead of getting to the advice"
+    ],
+    "variations": [
+      "Experience count instead of a title: 'I've repaired over [NUMBER] [ITEMS]'",
+      "Credential plus a recent case: 'As a vet, here's what came into the clinic this week'",
+      "Credential shown by the setting rather than stated (see Workplace Uniform Signal)",
+      "Two credentials in tension: 'I'm a chef and a dietitian'"
+    ],
+    "payoff_requirement": "Deliver advice that reflects the credential's real expertise within the first few seconds, keep it accurate, and state its limits where relevant (e.g. general information, not advice for your specific case).",
+    "ethics_risk": "high",
+    "ethics_note": "State only credentials you hold and can verify, stay within your field, and disclose conflicts of interest (sponsors, employers). Health, legal and financial advice needs particular care.",
+    "evidence": "M",
+    "evidence_note": "Source credibility increases persuasion (Hovland & Weiss 1951; review by Pornpitakpan 2004) and authority is a core influence principle (Cialdini 1984). Supports trust and persuasion, not attention capture; untested as a scroll-stopper.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-002",
+    "name": "Insider Backstage Reveal",
+    "family": "authority",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'I spent [TIME] working [ROLE] inside [INDUSTRY OR WORKPLACE]. Here's [WHAT CUSTOMERS NEVER SEE].' → [ONE SPECIFIC INSIDER DETAIL]",
+    "explanation": "The creator speaks from inside a workplace rather than as a formal expert: a former hotel night manager, a supermarket stocker, a game tester. Insider knowledge combines authority with exclusivity, giving viewers access to how something works behind the counter, which feels scarce and useful.",
+    "mechanisms": [
+      "authority",
+      "information-gap",
+      "novelty"
+    ],
+    "example": "'I did five years on a cruise ship's night crew. Here's what happens to the buffet at 2 a.m.'",
+    "first_frame": "A man in a plain navy work polo at the rail of a ship's deck at night, the lit superstructure behind him, with text 'Ex-cruise night crew' at the top of the frame.",
+    "categories": [
+      "business",
+      "documentary",
+      "storytelling",
+      "commentary",
+      "entertainment"
+    ],
+    "strengths": [
+      "Combines curiosity with credibility",
+      "Workplace specifics are hard to find anywhere else",
+      "Personal and story-rich"
+    ],
+    "weaknesses": [
+      "May breach employment or confidentiality agreements",
+      "Unverifiable insider claims can spread misinformation",
+      "One workplace is easily sensationalised into a whole industry"
+    ],
+    "common_mistakes": [
+      "Generalising one employer's practices to an entire industry",
+      "Revealing confidential or personally identifying information",
+      "Exaggerating to keep the 'secret' feeling alive"
+    ],
+    "variations": [
+      "Former employee ranks customer habits",
+      "A day in a role most people never see",
+      "Insider explains a staff code or sign (where it's not confidential)",
+      "What customers assume vs what actually happens"
+    ],
+    "payoff_requirement": "Reveal the specific insider detail within the first third and frame it honestly (one workplace, not the whole industry); vague 'secrets' that never arrive break the promise.",
+    "ethics_risk": "high",
+    "ethics_note": "Respect confidentiality agreements and privacy, say how far the experience generalises, and don't present one workplace's practices as industry-wide fact.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-003",
+    "name": "Restricted Access Shot",
+    "family": "authority",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "Frame 1 is already inside a place most people can't enter ([RESTRICTED PLACE]) + line saying how access was granted → close look at [THE RAREST DETAIL]",
+    "explanation": "Frame 1 is already inside somewhere off-limits: a museum storage basement, a stadium tunnel before kick-off, an air-traffic control tower. The image itself proves access and scarcity, which creates curiosity, and saying how access was granted adds credibility. Here the picture, not a spoken credential, carries the authority.",
+    "mechanisms": [
+      "novelty",
+      "authority",
+      "visual-salience"
+    ],
+    "example": "Text: 'The museum let me into the storage rooms the public never sees.' A curator slides open a drawer of pinned beetles.",
+    "first_frame": "A long, dim corridor of floor-to-ceiling metal cabinets with one drawer pulled open to show rows of pinned beetles under glass, a staff lanyard visible at the bottom of the frame.",
+    "categories": [
+      "documentary",
+      "history",
+      "science",
+      "sports",
+      "education",
+      "entertainment"
+    ],
+    "strengths": [
+      "Visual proof of access convinces instantly",
+      "Images rarely seen in the feed",
+      "Builds relationships with institutions for future videos"
+    ],
+    "weaknesses": [
+      "Needs permission and logistics",
+      "Filming restrictions may limit what can be shown",
+      "Can feel like PR when the tour is arranged by the institution"
+    ],
+    "common_mistakes": [
+      "Not disclosing sponsored or institution-arranged access",
+      "Implying trespass is fine (urban exploration without permission)",
+      "Spending the rare access on generic shots instead of the specific detail"
+    ],
+    "variations": [
+      "Before-opening access: 'The stadium at 5 a.m.'",
+      "The off-limits part of a familiar place (behind a theme-park ride)",
+      "Archive access: handling a historical document with gloves",
+      "A staff guide showing the space"
+    ],
+    "payoff_requirement": "Show the promised rare detail within a few seconds and explain why the space is restricted and what it's for; disclose any partnership.",
+    "ethics_risk": "medium",
+    "ethics_note": "Film only with permission, disclose partnerships or arranged access, never present trespassing as acceptable, and never fake a 'restricted' location.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-004",
+    "name": "Breaking News Brief",
+    "family": "authority",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'[VERIFIED EVENT] just [HAPPENED OR WAS ANNOUNCED]. Here's what it means for [SPECIFIC AUDIENCE].' + [SOURCE AND TIMESTAMP ON SCREEN]",
+    "explanation": "Timeliness makes information valuable: viewers want to know what changed today and whether it affects them. Pairing a fresh, verified event with 'what it means for you' adds self-relevance, and an on-screen source and time signal that the checking has been done.",
+    "mechanisms": [
+      "novelty",
+      "self-relevance",
+      "utility",
+      "authority"
+    ],
+    "example": "'Tonight's patch notes just dropped, and two maps are leaving ranked. Here's what that means for your rank this season.' Text: 'Source: developer patch notes, 20 Dec, 18:00.'",
+    "first_frame": "A creator at a gaming desk holding up a phone showing the developer's patch-notes page, with on-screen text 'Source: developer patch notes, 20 Dec, 18:00' under a 'JUST ANNOUNCED' label.",
+    "categories": [
+      "news",
+      "gaming",
+      "technology",
+      "business",
+      "sports",
+      "commentary"
+    ],
+    "strengths": [
+      "Clear reason to watch now",
+      "Practical relevance when the implication is spelled out",
+      "Being early and accurate builds a reputation as a go-to source"
+    ],
+    "weaknesses": [
+      "Short shelf life: the video dates fast",
+      "Pressure to be first causes errors",
+      "Facts may change after posting"
+    ],
+    "common_mistakes": [
+      "Posting rumours as breaking news",
+      "No source or timestamp",
+      "Not correcting or updating when facts change"
+    ],
+    "variations": [
+      "'Developing' label separating confirmed from unconfirmed",
+      "Rule or policy change explained for one audience",
+      "Sports result or transfer with its knock-on effects",
+      "Price or release-date announcement"
+    ],
+    "payoff_requirement": "State the verified facts and the practical implication within the first 10 seconds, separate confirmed from unconfirmed, and pin or post corrections when facts change.",
+    "ethics_risk": "high",
+    "ethics_note": "Verify with a primary source or several reliable ones before posting, label what is unconfirmed, never fabricate 'breaking' events or use alarm to drive views, and correct publicly if wrong.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-005",
+    "name": "Fine Print Receipt",
+    "family": "authority",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[PRIMARY DOCUMENT ON SCREEN, E.G. CONTRACT, TERMS, WARRANTY, POLICY, BILL] + [HIGHLIGHT ON ONE LINE] + 'This is [DOCUMENT]. Read [CLAUSE].' → [WHAT IT MEANS AND WHAT TO DO]",
+    "explanation": "The creator shows the actual document and highlights the one clause that matters. A document on screen works as evidence ('receipts'), which persuades more than an assertion, and the highlighted line raises a concrete question about its meaning and consequences.",
+    "mechanisms": [
+      "concreteness",
+      "authority",
+      "information-gap",
+      "loss-aversion"
+    ],
+    "example": "'This is the warranty card that came with my blender. Third paragraph: void if used to crush ice. The box has ice cubes on the front.'",
+    "first_frame": "A creased warranty card on a kitchen counter beside a blender box printed with ice cubes, one sentence on the card highlighted in bright yellow.",
+    "categories": [
+      "business",
+      "commentary",
+      "news",
+      "reviews",
+      "education",
+      "product-demo"
+    ],
+    "strengths": [
+      "Evidence on screen is persuasive and checkable",
+      "One concrete clause is memorable",
+      "Real consumer-protection value"
+    ],
+    "weaknesses": [
+      "Cropping can strip the context that changes a clause's meaning",
+      "Legal language is easy to misread",
+      "Wrong claims about a company carry legal risk"
+    ],
+    "common_mistakes": [
+      "Highlighting a clause without its surrounding exceptions",
+      "Misinterpreting legal terms",
+      "Leaving personal details (account numbers, addresses) visible"
+    ],
+    "variations": [
+      "Marketing claim vs fine print, side by side",
+      "Old vs new version of the same terms",
+      "An itemised bill with the hidden fee highlighted",
+      "A public record or official document explained"
+    ],
+    "payoff_requirement": "Explain accurately what the clause means and what viewers can do about it, showing enough context that the reading is fair.",
+    "ethics_risk": "high",
+    "ethics_note": "Show the clause in context, don't crop selectively or misread, redact personal data, and check interpretations (ideally with a qualified person) before accusing a company.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-006",
+    "name": "Single Chart Lead",
+    "family": "authority",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[ONE CLEAN FULL-FRAME CHART WITH A STRIKING SHAPE, E.G. SPIKE, CLIFF, CROSSOVER] + 'This is [WHAT IS MEASURED] since [START]. Look at [POINT].' → [WHAT CAUSED IT]",
+    "explanation": "A single chart with a dramatic shape (a sudden spike, a cliff, two lines crossing) shows a pattern in one glance and raises the question of what caused it. Data framing signals rigour, and the visible anomaly is a concrete information gap.",
+    "mechanisms": [
+      "information-gap",
+      "authority",
+      "visual-salience",
+      "concreteness"
+    ],
+    "example": "'This is how many hours my watch says I slept every night this year. Look at March.' A deep dip in the line. 'That's the month we got the puppy.'",
+    "first_frame": "A full-frame line chart, flat across most months with a sharp dip in March, the March point circled and the vertical axis labelled 'hours slept'.",
+    "categories": [
+      "education",
+      "business",
+      "science",
+      "news",
+      "sports",
+      "technology"
+    ],
+    "strengths": [
+      "Shows a pattern instantly",
+      "Signals evidence and rigour",
+      "An anomaly creates natural curiosity"
+    ],
+    "weaknesses": [
+      "Cluttered charts are unreadable on a phone",
+      "Truncated axes and cherry-picked ranges mislead easily",
+      "Data can feel dry without a story attached"
+    ],
+    "common_mistakes": [
+      "Too many lines or labels for a phone screen",
+      "Unlabelled or truncated axes",
+      "No source for the data"
+    ],
+    "variations": [
+      "Animated line drawing itself up to the anomaly",
+      "Two lines crossing: 'the year X overtook Y'",
+      "Personal data: own spending, steps, sleep",
+      "Map heat chart instead of a line"
+    ],
+    "payoff_requirement": "Explain the anomaly with evidence within the video, show axes and source, and avoid implying causation the data can't support.",
+    "ethics_risk": "medium",
+    "ethics_note": "Label axes, show the source and date range, avoid axis tricks that exaggerate change, and don't claim causation from correlation.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-007",
+    "name": "Expert Rates Format",
+    "family": "authority",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "'[EXPERT ROLE] rates [SET OF ITEMS, CLIPS OR CLAIMS]' + first item on screen with an immediate verdict and one reason",
+    "explanation": "An expert works through a set of items (cheap padlocks, film sword fights, viral cleaning hacks) and gives a verdict on each. The format pairs authority with a list, so every item is a small payoff, and viewers enjoy checking their own judgement against an expert's.",
+    "mechanisms": [
+      "authority",
+      "anticipation",
+      "contrast"
+    ],
+    "example": "'Locksmith rates the five cheapest padlocks I could buy online. Number one: open in eight seconds.'",
+    "first_frame": "A locksmith at a workbench holding a cheap brass padlock in one hand and a pick in the other, five padlocks lined up in front of him, '#1' in the corner of the frame.",
+    "categories": [
+      "reviews",
+      "commentary",
+      "education",
+      "entertainment",
+      "product-demo",
+      "sports"
+    ],
+    "strengths": [
+      "Credibility plus a list that paces itself",
+      "Every item is a mini payoff",
+      "Works in any field with a clear expert"
+    ],
+    "weaknesses": [
+      "Rating other people's clips raises copyright and fairness issues",
+      "Verdicts without reasons feel arbitrary",
+      "Only works if the expertise is real"
+    ],
+    "common_mistakes": [
+      "Using third-party clips with no transformative commentary",
+      "Rating things outside the expert's competence",
+      "A slow first item"
+    ],
+    "variations": [
+      "The same question put to several experts, answers compared",
+      "Expert reacts to how films or games depict their job",
+      "Viral tips ranked worst to best by an expert",
+      "Blind test by the expert"
+    ],
+    "payoff_requirement": "Give every item a clear verdict with a specific reason; the first verdict lands within a few seconds and the best or worst is revealed by the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Credentials must be real and relevant; disclose sponsorship of any rated product; use third-party clips only with permission or genuinely transformative commentary.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "AUT-008",
+    "name": "Expert Pratfall Admission",
+    "family": "authority",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "'I've been a [EXPERT ROLE] for [TIME], and I was [DOING A BASIC THING] wrong until [MOMENT].' → [WHAT CHANGED AND THE RIGHT WAY]",
+    "explanation": "An established expert admits a basic, relatable mistake. A small blunder can make a competent person more likeable (the pratfall effect), the honesty makes the advice feel trustworthy, and the gap between expertise and a beginner's error is surprising.",
+    "mechanisms": [
+      "authority",
+      "expectation-violation",
+      "identity"
+    ],
+    "example": "'I've been a professional baker for nine years and I was measuring flour wrong until last month.' A measuring cup scooped straight into the flour bag.",
+    "first_frame": "A baker in an apron scooping a metal measuring cup straight into a paper flour bag, a puff of flour in the air, with text 'Baker, 9 years' at the top of the frame.",
+    "categories": [
+      "tutorials",
+      "education",
+      "motivation",
+      "commentary",
+      "sports"
+    ],
+    "strengths": [
+      "Humanises experts and builds trust",
+      "Surprise makes the advice stick",
+      "Viewers likely make the same mistake"
+    ],
+    "weaknesses": [
+      "Depends on established competence; for an unknown creator it can lower credibility",
+      "Staged humility is easy to spot",
+      "'I was doing it wrong' is a worn phrase"
+    ],
+    "common_mistakes": [
+      "Inventing a mistake for engagement",
+      "A mistake too obscure for viewers to share",
+      "Long backstory before the fix"
+    ],
+    "variations": [
+      "'My students taught me this'",
+      "Expert compares the old method with the new one",
+      "Expert tries a viewer's method and admits it's better",
+      "Early-career mistake with real consequences"
+    ],
+    "payoff_requirement": "Show the correct method and why it matters within the first half, and be truthful about the original mistake.",
+    "ethics_risk": "medium",
+    "ethics_note": "The mistake must be real; staged humility misleads viewers about the expert and the advice.",
+    "evidence": "O",
+    "evidence_note": "Pratfall effect (Aronson, Willerman & Floyd 1966): a blunder increased liking for a highly competent person; later work shows it depends on perceived competence and context (contested).",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUT-009",
+    "name": "Trend Context Explainer",
+    "family": "authority",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "'You've seen [VIRAL TREND OR TOPIC] everywhere this week. Here's [CONTEXT FROM RELEVANT EXPERTISE].' + [CLIP OR IMAGE OF THE TREND, VERIFIED]",
+    "explanation": "When a topic is everywhere, viewers already know part of it and feel a need to understand the rest. An explainer that adds missing context (mechanics, history, risks) from a credible angle gets the trend's timeliness without racing to be first, and it fills a gap the viewer has already noticed. Unlike a breaking brief, depth beats speed.",
+    "mechanisms": [
+      "novelty",
+      "information-gap",
+      "authority",
+      "utility"
+    ],
+    "example": "'You've seen that hailstone the size of a tennis ball all over your feed. I'm a meteorologist: here's how hail grows that big.'",
+    "first_frame": "A creator in front of a green-screen still of a tennis-ball-sized hailstone resting in a palm, with text 'Meteorologist explains' at the top of the frame.",
+    "categories": [
+      "news",
+      "education",
+      "science",
+      "commentary",
+      "technology",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Rides trend interest without needing to be first",
+      "Adds real value to a crowded conversation",
+      "Usually outlives a breaking-news clip"
+    ],
+    "weaknesses": [
+      "Loses force as the trend fades",
+      "Many creators explain the same trend",
+      "Viral clips may be fake or miscaptioned"
+    ],
+    "common_mistakes": [
+      "Explaining a viral clip that turns out to be fake",
+      "Restating what everyone already knows",
+      "Using the trend's footage without permission"
+    ],
+    "variations": [
+      "Context behind a viral historical photo",
+      "The science of a viral hack and whether it works",
+      "Rules context for a controversial sports moment",
+      "The origin of a meme format"
+    ],
+    "payoff_requirement": "Deliver new context, not a recap, within the first third, and verify the viral clip before building on it.",
+    "ethics_risk": "medium",
+    "ethics_note": "Check viral clips (original source, reverse image or video search) before explaining them, and say so when authenticity is uncertain.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-010",
+    "name": "On This Day Anniversary",
+    "family": "authority",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "'[NUMBER] years ago this week, [VERIFIED HISTORICAL EVENT].' + archive image or related object → why it still matters now",
+    "explanation": "An anniversary gives history a reason to be watched today. The exact date and number add concreteness and authority, and the 'still matters' link connects the past to the viewer's present.",
+    "mechanisms": [
+      "novelty",
+      "concreteness",
+      "specificity",
+      "authority"
+    ],
+    "example": "'123 years ago this week, the first powered aeroplane flight lasted 12 seconds. That's about how long you've been watching this.'",
+    "first_frame": "A black-and-white archive photo of an early biplane just lifting off a sandy field, with large text '17 DEC 1903' across the top of the frame.",
+    "categories": [
+      "history",
+      "education",
+      "facts-trivia",
+      "documentary",
+      "science",
+      "sports"
+    ],
+    "strengths": [
+      "Gives history content a 'why now'",
+      "The exact date adds credibility",
+      "An evergreen calendar of ideas"
+    ],
+    "weaknesses": [
+      "Fixed date: posting late weakens the hook",
+      "Archive image rights can be complicated",
+      "Dates and details need careful fact-checking"
+    ],
+    "common_mistakes": [
+      "Getting the date, number or details wrong",
+      "Listing facts with no link to the present",
+      "Using archive images without checking rights"
+    ],
+    "variations": [
+      "Anniversary of a product launch or game release",
+      "Countdown to an upcoming anniversary",
+      "'This week in [YEAR]' recurring series",
+      "Then-and-now photo of the same place on the anniversary"
+    ],
+    "payoff_requirement": "Give accurate details of the event and a clear link to the present within the video, and cite sources for dates and figures.",
+    "ethics_risk": "low",
+    "ethics_note": "Check dates against reliable sources; don't invent or round anniversaries to make a hook fit.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "AUT-011",
+    "name": "Study On Screen",
+    "family": "authority",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[TITLE PAGE OF A REAL PAPER, WITH JOURNAL, YEAR AND AUTHORS VISIBLE] + 'In this [YEAR] study, researchers [WHAT THEY DID]. Here's what they found, and what it doesn't show.'",
+    "explanation": "The creator opens with the actual research paper on screen and describes what the researchers did. The visible paper is a strong authority signal, and the method setup ('they scanned people's brains while…') raises a question that the result answers. Naming method and limits separates it from vague 'studies show' claims.",
+    "mechanisms": [
+      "authority",
+      "information-gap",
+      "concreteness"
+    ],
+    "example": "'In this 2011 study, researchers measured dopamine release while people listened to their favourite music. They found it not only at the peak moment but in the build-up just before it.'",
+    "first_frame": "The title page of a 2011 Nature Neuroscience paper on music and dopamine shown on a tablet held up to the lens, with the journal name and year highlighted.",
+    "categories": [
+      "science",
+      "education",
+      "facts-trivia",
+      "commentary",
+      "technology"
+    ],
+    "strengths": [
+      "Strong credibility when the source is real and visible",
+      "Teaches viewers how research works",
+      "Stands apart from vague 'science says' claims"
+    ],
+    "weaknesses": [
+      "Findings, especially from single small studies, are easy to overstate",
+      "Academic framing can feel dry",
+      "Paywalled papers are hard for viewers to check"
+    ],
+    "common_mistakes": [
+      "Saying 'proves' or 'cures' about one study",
+      "Showing the paper but working from a press-release summary",
+      "Ignoring sample size, animal models or stated limitations"
+    ],
+    "variations": [
+      "Old study vs the newer replication",
+      "Two studies that disagree",
+      "A study set against a viral claim",
+      "Paper plus a clip of one of its authors explaining it"
+    ],
+    "payoff_requirement": "State the finding accurately with its limits (sample, design, replication) within the video and give the full citation so viewers can check it.",
+    "ethics_risk": "high",
+    "ethics_note": "Read the paper, not just the headline; don't overstate single studies; mention limitations and conflicts of interest; never invent or misattribute research.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "AUT-012",
+    "name": "Instrument Readout Proof",
+    "family": "authority",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[CLAIM ON A LABEL OR BOX] + measuring instrument ([STOPWATCH, SCALE, THERMOMETER OR METER]) in frame with its reading visible → reading confirms or contradicts the claim",
+    "explanation": "A visible measurement replaces opinion with a number the viewer can see for themselves: a stopwatch against a kettle's 'three-minute boil', a kitchen scale under a 'family size' bag, a thermometer in an 'even-heat' oven. The readout is on-screen evidence, and the claim-versus-reading setup creates a question that the number answers.",
+    "mechanisms": [
+      "concreteness",
+      "authority",
+      "contrast",
+      "specificity"
+    ],
+    "example": "'This kettle's box says it boils a full litre in three minutes. Stopwatch is running.' The kettle clicks off as the stopwatch reads 4:41.",
+    "first_frame": "A glass kettle filled to the one-litre line beside a phone stopwatch reading 0:00, the kettle's box behind them printed with '3 MIN BOIL'.",
+    "categories": [
+      "reviews",
+      "product-demo",
+      "experiments",
+      "technology",
+      "science"
+    ],
+    "strengths": [
+      "Objective-looking evidence builds trust",
+      "A satisfying confirm-or-contradict moment",
+      "Works muted"
+    ],
+    "weaknesses": [
+      "Instruments can be uncalibrated or misused",
+      "One measurement under one set of conditions can mislead",
+      "Accusing a product on the back of a flawed test carries legal risk"
+    ],
+    "common_mistakes": [
+      "Unfair test conditions (wrong setting, starting temperature, cable or load)",
+      "Not showing how the instrument was set up",
+      "Presenting one reading as definitive"
+    ],
+    "variations": [
+      "Before/after reading of a fix (temperature after cleaning a fan)",
+      "Several products measured side by side with the same instrument",
+      "Stopwatch against a recipe's claimed time",
+      "Measurement requested by viewers"
+    ],
+    "payoff_requirement": "Show the setup and conditions, repeat or explain the measurement, and say what the reading does and doesn't prove, all within the video.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use calibrated instruments and fair conditions, repeat measurements, disclose limits and any sponsorship, and don't condemn a product on a single test.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "AUT-013",
+    "name": "Workplace Uniform Signal",
+    "family": "authority",
+    "modalities": [
+      "visual",
+      "spoken"
+    ],
+    "structure": "Creator in real work gear and setting ([SCRUBS, HARD HAT, CHEF WHITES OR COCKPIT]) on frame 1, no credential spoken + line about [A PROBLEM THEY KEEP SEEING]",
+    "explanation": "Expertise is shown rather than stated: the uniform, tools and workplace in frame 1 signal the creator's role before a word is spoken. Visible authority cues, uniforms in particular, have been shown to increase compliance, and real work settings add authenticity and novelty.",
+    "mechanisms": [
+      "authority",
+      "visual-salience",
+      "novelty"
+    ],
+    "example": "An electrician through a ceiling hatch: 'I pull this out of houses built in the seventies almost every week.' He holds up a brittle, cloth-covered cable.",
+    "first_frame": "An electrician in a hard hat and tool belt on a ladder, head and shoulders through an open ceiling hatch, holding a frayed cloth-covered cable up to the lens.",
+    "categories": [
+      "education",
+      "documentary",
+      "tutorials",
+      "business",
+      "storytelling"
+    ],
+    "strengths": [
+      "Credibility in a glance, even muted",
+      "Real workplaces are visually interesting",
+      "Skips the résumé-style intro"
+    ],
+    "weaknesses": [
+      "Costume authority (lab coats, scrubs) is easy to fake",
+      "Filming at work may breach employer policy or privacy",
+      "The setting can distract from the point"
+    ],
+    "common_mistakes": [
+      "Wearing the gear of a job you don't do",
+      "Filming patients, customers or colleagues without consent",
+      "Letting the uniform do all the work while giving generic advice"
+    ],
+    "variations": [
+      "Tools of the trade laid out in frame 1",
+      "Mid-task shot with the creator turning to the lens",
+      "Uniform plus a text credential label",
+      "Workplace at an unusual hour (an empty hospital corridor at 4 a.m.)"
+    ],
+    "payoff_requirement": "Deliver an insight only someone in that role would know within the first few seconds, accurately and within the role's actual expertise.",
+    "ethics_risk": "high",
+    "ethics_note": "Wear only the uniform of a job you actually do; follow employer and privacy rules (no identifiable patients, customers or confidential information); costumes in fiction must be clearly fiction.",
+    "evidence": "M",
+    "evidence_note": "Uniforms increased compliance with requests in a field experiment (Bickman 1974), consistent with authority research (Milgram 1963; Cialdini 1984). Supports trust and compliance, not attention capture; untested in feeds.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  }
+]

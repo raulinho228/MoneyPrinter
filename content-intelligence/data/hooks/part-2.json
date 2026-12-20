@@ -1,0 +1,3068 @@
+[
+  {
+    "id": "RES-001",
+    "name": "Finished Result Cold Open",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[FINISHED RESULT IN FRAME]. [TIME OR EFFORT] ago this was [HUMBLE STARTING MATERIAL]. Here's how it got from there to here.",
+    "explanation": "Frame 1 shows the end state of a process, then one line names an unlikely starting point. The distance between the impressive result and the humble origin opens a 'how?' question that only the process can close, so the viewer stays for the steps rather than for a reveal. It front-loads proof that the video is worth watching instead of asking for trust.",
+    "mechanisms": [
+      "information-gap",
+      "contrast",
+      "concreteness"
+    ],
+    "example": "This end-grain cutting board was six offcuts in a furniture shop's scrap bin on Saturday morning. Here's every step.",
+    "first_frame": "Close-up of a finished checkerboard end-grain cutting board, freshly oiled and glossy, on a workbench under a low side light.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "education",
+      "entertainment"
+    ],
+    "strengths": [
+      "Proves the payoff exists in the first second, so there is no risk of a disappointing reveal",
+      "Works without speech: the result plus a one-line text overlay carries it",
+      "Turns an ordinary process into a story about distance travelled from start to finish"
+    ],
+    "weaknesses": [
+      "Spends the biggest visual moment up front, so the middle must earn attention through process craft",
+      "Weak when the starting material isn't surprising (a kit that becomes the thing on the box)",
+      "Viewers who only wanted to see the result can leave once they have it"
+    ],
+    "common_mistakes": [
+      "Naming the starting point vaguely ('some old wood') so there is no contrast",
+      "Showing the result too small or too dimly lit to read on a phone",
+      "Never returning to the finished result at the end, which leaves the arc open",
+      "Skipping the hardest step, the one viewers most wanted to see"
+    ],
+    "variations": [
+      "Origin first, then a hard cut to the result: '[RAW MATERIAL]. [TIME] later:'",
+      "Result held beside a leftover piece of the original material in one shot",
+      "Silent version with a text counter of build hours",
+      "Third-person version: 'My [RELATIVE] made this from [ORIGIN]'"
+    ],
+    "payoff_requirement": "Show the starting material clearly within the first 5 seconds, cover every step that changes its form, and return to the finished result in the final 3 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Show the real finished piece, not a reshoot or a better unit; if steps were skipped, outsourced or redone, say so on screen.",
+    "evidence": "O",
+    "evidence_note": "Telling an outcome before its causes produces curiosity in structural-affect theory of stories (Brewer & Lichtenstein 1982); spoiler studies (Leavitt & Christenfeld 2011) found knowing an ending did not reduce enjoyment, but later studies disagree (contested). None tested short-form hooks.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "RES-002",
+    "name": "Simultaneous Split-Screen Before-After",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "Same [SUBJECT], [TIME] apart: [BEFORE STATE] and [AFTER STATE] in one frame, both visible from the first moment. It came down to [NUMBER] [CHANGES OR DECISIONS].",
+    "explanation": "Both states share the frame from frame 1, so the eye makes the comparison instantly and the size of the change registers before any words. Because the result is already given, the open question shifts to the cause, and the stated number of changes makes that cause feel concrete and finite.",
+    "mechanisms": [
+      "contrast",
+      "visual-salience",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "Same 4 m² balcony, five months apart: bare concrete on top, 30 pots of herbs and tomatoes below. It came down to three decisions.",
+    "first_frame": "Stacked split screen: the top half shows a bare grey concrete balcony with one plastic chair; the bottom half shows the same balcony from the same corner, crowded with green pots and a tomato vine on a trellis.",
+    "categories": [
+      "tutorials",
+      "education",
+      "motivation",
+      "product-demo"
+    ],
+    "strengths": [
+      "The size of the change is understood in under a second, even with sound off",
+      "The stated number of changes promises a finite, digestible explanation",
+      "One image carries the hook, so it doubles as the cover frame"
+    ],
+    "weaknesses": [
+      "Halves the screen, so detail is lost on small phones",
+      "No reveal moment is left, so the video relies entirely on the 'how'",
+      "Subtle changes (posture, skin, small repairs) look unconvincing at half size"
+    ],
+    "common_mistakes": [
+      "Different angles, lenses or lighting in each half, which makes the comparison look rigged",
+      "Putting the after where viewers expect the before (top or left)",
+      "Claiming 'one change' when several were made"
+    ],
+    "variations": [
+      "Wipe that sweeps across the frame from the before to the after over 2 seconds",
+      "Three panels: before, halfway, after",
+      "Picture-in-picture: the before as a small inset in the corner of a full-frame after",
+      "Same split with the cost of each change printed under the after"
+    ],
+    "payoff_requirement": "Name and show each of the stated changes in order, each with its visible effect, and end on a full-frame after shot in the final 3 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Match angle, lens, lighting and season in both halves; disclose filters, staging or paid help, and don't present a best-case result as typical.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-003",
+    "name": "Matched-Angle Snap Reveal",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "audio",
+      "text"
+    ],
+    "structure": "[BEFORE SHOT, ONE SECOND] then a hard cut on the beat to [AFTER SHOT FROM THE IDENTICAL ANGLE], with text: '[TIME OR ACTION] later'.",
+    "explanation": "The before is held just long enough to register, then a cut from the same tripod position swaps it for the after, so only the changed elements jump while everything else stays still. The matched framing turns the change into sudden visual movement the eye can't ignore, and the early payoff invites a rewatch to compare the two frames.",
+    "mechanisms": [
+      "contrast",
+      "pattern-interrupt",
+      "visual-salience"
+    ],
+    "example": "My 1998 hatchback's yellowed, foggy headlight; cut; the same headlight from the same angle, clear. Text: '20 minutes, sandpaper and UV sealant.'",
+    "first_frame": "Tight shot of a car headlight lens clouded yellow with oxidation, red paint and a garage wall visible at the edges.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "entertainment",
+      "education"
+    ],
+    "strengths": [
+      "Delivers a satisfying payoff within two seconds, which suits loops and replays",
+      "Identical framing reads as honest because nothing else in the shot changes",
+      "Pairs naturally with a music beat or a sound effect on the cut"
+    ],
+    "weaknesses": [
+      "The transformation is spent by second 2, so the rest of the video needs a tutorial or a second reveal",
+      "The shot must be planned before work starts; it can't be made afterwards",
+      "Small changes disappear if the camera shifts even slightly"
+    ],
+    "common_mistakes": [
+      "Moving the camera between shots so the whole frame jumps and the change is lost",
+      "Holding the before for longer than about 2 seconds",
+      "Cutting off the beat, so the swap feels accidental"
+    ],
+    "variations": [
+      "Several matched snaps in a row, one per stage of the work",
+      "Reverse snap: the after first, then a cut back to the shocking before",
+      "Hand swipe across the lens that hides the cut",
+      "Snap, then 'Here's how' and the full tutorial"
+    ],
+    "payoff_requirement": "Land the after shot by second 2; if the video continues, show the method that produced it and return to the matched after at the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "The after must be the same object after the stated work: don't swap in a new part, a stock image or a filtered shot, and state the true time taken.",
+    "evidence": "O",
+    "evidence_note": "Abrupt visual onsets capture attention in lab visual-search tasks (Yantis & Jonides 1984); not tested on feeds.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "RES-004",
+    "name": "Before-Only Transformation Promise",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This [SUBJECT IN BAD STATE] is going to be [TARGET STATE] by the end of this video. [BUDGET, TOOL OR TIME CONSTRAINT].",
+    "explanation": "Only the starting state is shown and the after is explicitly held back until the end, which turns the whole video into anticipation of one reveal. The worse the starting point and the tighter the constraint, the more doubt the viewer feels, and that doubt is what keeps them watching to see whether it works.",
+    "mechanisms": [
+      "anticipation",
+      "contrast",
+      "stakes",
+      "information-gap"
+    ],
+    "example": "This €5 flea-market armchair with a cat-shredded seat is going to look showroom-new by the end of this video. Budget: €40.",
+    "first_frame": "A worn wooden armchair on a pavement, its seat fabric clawed into strips with yellow foam showing, a handwritten '€5' tag tied to one arm.",
+    "categories": [
+      "tutorials",
+      "entertainment",
+      "challenges",
+      "product-demo"
+    ],
+    "strengths": [
+      "Holds the strongest image until the end, which protects completion",
+      "The constraint adds a second question (can it be done for that?) on top of the reveal",
+      "Process footage feels purposeful because every step moves toward a promised image"
+    ],
+    "weaknesses": [
+      "If the reveal underwhelms, the whole video feels like bait",
+      "Tension is hard to hold through a long middle; it needs visible progress every few seconds",
+      "Viewers who leave early never see the best image"
+    ],
+    "common_mistakes": [
+      "Making the before look worse than it was with added mess or harsh lighting",
+      "A vague target ('better') instead of an end state the viewer can picture",
+      "Teasing the after in a corner of the frame, which kills the anticipation"
+    ],
+    "variations": [
+      "Checkpoint cards ('halfway') that show partial change without the final look",
+      "Doubter framing: '[PERSON] said this was scrap. Watch.'",
+      "Timer version: the target plus a countdown clock in the corner",
+      "Inspiration image shown as the target, then the attempt to match it"
+    ],
+    "payoff_requirement": "Show visible progress at least every 5-8 seconds and reveal the full after, framed like the opening before shot, in the last 3-5 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't stage the before as worse than it was; state the real budget including tools and materials, and show the real final piece without beauty filters.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "RES-005",
+    "name": "Day-Counter Progression Montage",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "[SUBJECT OR SKILL]: day 1 to day [N], one [CLIP OR PHOTO] every [INTERVAL], with an on-screen day counter.",
+    "explanation": "A ticking counter and a series of snapshots turn slow change into visible movement, and each new frame invites comparison with the last. The viewer is pulled forward by wanting to see the final day, and the counter acts as a progress bar that shows how far away the payoff is.",
+    "mechanisms": [
+      "anticipation",
+      "contrast",
+      "specificity"
+    ],
+    "example": "Learning a freestanding handstand: day 1 to day 90, one clip every 10 days. Day 1 lasts 0.4 seconds.",
+    "first_frame": "A person in a park kicking up toward a handstand and falling sideways onto the grass, with a large 'DAY 1' counter in the top third of the frame.",
+    "categories": [
+      "motivation",
+      "sports",
+      "challenges",
+      "education"
+    ],
+    "strengths": [
+      "Makes gradual change visible and satisfying",
+      "The counter tells viewers how long until the payoff",
+      "Honest early failures build credibility for the final result"
+    ],
+    "weaknesses": [
+      "Requires months of consistent documentation before posting",
+      "Gaps in the series break the sense of steady progress",
+      "If change between steps is small, the middle feels repetitive"
+    ],
+    "common_mistakes": [
+      "Inconsistent framing and lighting, so frames can't be compared",
+      "Opening on the final day, which removes the pull of the counter",
+      "Clips that run too long per step; about a second each is usually enough"
+    ],
+    "variations": [
+      "Attempt counter instead of days: 'attempt 1 to attempt 400'",
+      "Age counter for pets or plants: 'week 8 to week 52'",
+      "Countdown version: start at the final day and count back to day 1",
+      "Twin counters: two people or two methods progressing side by side"
+    ],
+    "payoff_requirement": "Reach the final day in the last 3-5 seconds and hold it for at least 2 seconds; every intermediate step must show real change.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use footage from the dates shown in the same angle and conditions, and disclose missing days, coaching, or anything else (supplements, editing) that affected the result.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-006",
+    "name": "From-A-To-B Metric Headline",
+    "family": "results",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "My [METRIC] went from [NUMBER A] to [NUMBER B] in [TIMEFRAME]. It took [SMALL, SPECIFIC INPUT].",
+    "explanation": "Two precise numbers for the same measure make the change concrete and checkable, and the small stated input creates a mismatch between effort and outcome that the viewer wants explained. Exact figures sound measured rather than estimated, and viewers instantly compare them with their own number.",
+    "mechanisms": [
+      "specificity",
+      "contrast",
+      "information-gap",
+      "self-relevance"
+    ],
+    "example": "My 2017 laptop went from a 94-second boot to 19 seconds this afternoon. It took one screwdriver and one part.",
+    "first_frame": "A laptop on a desk with an on-screen stopwatch overlay reading 1:34, the operating system's loading spinner still turning.",
+    "categories": [
+      "technology",
+      "tutorials",
+      "education",
+      "business"
+    ],
+    "strengths": [
+      "Numbers stand out as on-screen text and survive sound-off viewing",
+      "Viewers can apply it at once, because they know their own figure for the metric",
+      "Sets a clear, verifiable payoff the video can prove on camera"
+    ],
+    "weaknesses": [
+      "A delta without proof footage invites distrust in the comments",
+      "Only works for outcomes that are measurable and meaningful to the audience",
+      "Tempts creators to pick the most flattering start and end points"
+    ],
+    "common_mistakes": [
+      "Rounding to suspiciously neat numbers",
+      "Hiding the real cost of the input (the 'one part' was an expensive upgrade) until the end",
+      "Measuring A and B under different conditions"
+    ],
+    "variations": [
+      "Delta read off a physical instrument in frame: scale, stopwatch, thermometer",
+      "Loss version: 'My [METRIC] dropped from [A] to [B]; here's what I did wrong'",
+      "Effort ratio: '[CHANGE] for every [MINUTE OR EURO] spent'",
+      "Bare numbers only: the two figures as text with no adjectives"
+    ],
+    "payoff_requirement": "Show both measurements being taken on camera (or the raw records) and explain the input step by step before the final 5 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use real measurements taken the same way both times and show how they were taken; don't use this structure for health or income claims you can't show are typical.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-007",
+    "name": "Result With Input Ledger",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[FINISHED RESULT IN FRAME]. Total cost: [AMOUNT]. Total time: [DURATION]. The usual price: [COMPARISON].",
+    "explanation": "The viewer sees a desirable outcome and its bill at the same time, and the gap between what it looks worth and what it cost is the hook. Money and time are measures everyone carries, so viewers compare against their own spending, which pulls in people who weren't looking for the topic.",
+    "mechanisms": [
+      "contrast",
+      "specificity",
+      "self-relevance",
+      "utility"
+    ],
+    "example": "Five days of lunches for two, all in these glass boxes: $23.40 at the store and 70 minutes of prep on Sunday. Our usual weekday lunch spend was about $90.",
+    "first_frame": "Ten glass meal-prep containers in two rows on a counter, filled with rice, roasted chicken thighs and green beans, a printed grocery receipt lying across the front row.",
+    "categories": [
+      "business",
+      "tutorials",
+      "education",
+      "motivation"
+    ],
+    "strengths": [
+      "Combines visual proof with a number, so it works with sound on or off",
+      "Money and time travel beyond any one niche",
+      "The ledger sets up an itemised breakdown for the body"
+    ],
+    "weaknesses": [
+      "Prices date quickly and differ by country, inviting 'not where I live' replies",
+      "Cheapness framing can undervalue skilled or premium work",
+      "Viewers fixate on omitted costs (tools already owned, labour)"
+    ],
+    "common_mistakes": [
+      "Leaving out pantry staples, tools or shipping to shrink the total",
+      "No date or location for the prices",
+      "A comparison price that is an inflated worst case"
+    ],
+    "variations": [
+      "Time-only ledger: '[RESULT]: 14 minutes, start to finish'",
+      "Per-unit ledger: '[RESULT] at [COST] per [SERVING OR USE]'",
+      "Two ledgers side by side: bought vs made",
+      "Running total that climbs on screen as each item is added"
+    ],
+    "payoff_requirement": "Itemise every cost and block of time on screen by the end, with receipts or prices visible, and show the full result again in the final seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Include all costs (staples, tools, shipping), state the date and country of the prices, and say if anything was gifted or sponsored.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "RES-008",
+    "name": "Disaster Result First",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This is [RUINED OUTCOME]. It happened because of [ONE COMMON ACTION], and [WHO ELSE] probably does it too.",
+    "explanation": "Opening on a failure engages loss aversion: viewers who own the same thing or do the same task want to learn how to avoid the damage. A ruined object breaks how it should look, which is visually arresting, and naming a common cause makes it self-relevant straight away.",
+    "mechanisms": [
+      "loss-aversion",
+      "self-relevance",
+      "expectation-violation",
+      "concreteness"
+    ],
+    "example": "This is my grandmother's cast-iron skillet after one dishwasher cycle: orange rust, edge to edge. If you own one, here's what not to do and how I saved it.",
+    "first_frame": "A cast-iron skillet held up to the camera, its cooking surface covered in patchy orange rust, an open dishwasher behind it.",
+    "categories": [
+      "education",
+      "tutorials",
+      "reviews",
+      "storytelling"
+    ],
+    "strengths": [
+      "Failure footage is rarer and more arresting than polished results",
+      "Built-in utility: viewers learn what to avoid without paying for the mistake",
+      "Showing your own error builds trust"
+    ],
+    "weaknesses": [
+      "Can attract comments mocking the mistake",
+      "Without a recovery or lesson it reads as misery bait",
+      "Staged disasters are easy to spot and damage credibility"
+    ],
+    "common_mistakes": [
+      "Causing damage deliberately and presenting it as an accident",
+      "Revealing the cause only in the last second, so most viewers miss the useful part",
+      "Exaggerating how common the mistake is"
+    ],
+    "variations": [
+      "Disaster then fix: the recovery becomes the second half",
+      "Slow-burn disaster: 'This is what [TIME] of [IGNORED SIGN] did to [OBJECT]'",
+      "Near miss: the result that almost happened and the habit that prevented it",
+      "A professional's own failed result and the diagnosis"
+    ],
+    "payoff_requirement": "Name the exact cause by seconds 5-8, explain how to prevent it, and show the fix or recovery before the end where possible.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't stage accidents or exaggerate damage; if the failure was recreated for the camera, say so, and don't show unsafe recovery methods without warnings.",
+    "evidence": "O",
+    "evidence_note": "Loss aversion is well established for decisions (prospect theory, Kahneman & Tversky 1979); its effect on whether people keep watching is untested.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-009",
+    "name": "Promised Versus Delivered",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[PROMISED OR ADVERTISED VERSION]: [IMAGE OR CLAIM]. What I actually got: [REAL OUTCOME].",
+    "explanation": "A target image and the real outcome are put side by side, and the size and direction of the mismatch is the hook: viewers want to see how far reality fell short or, rarely, beat the promise. It taps the shared experience of listing photos and recipe pictures that don't match life, so it is both relatable and useful as a warning.",
+    "mechanisms": [
+      "contrast",
+      "expectation-violation",
+      "humor",
+      "self-relevance"
+    ],
+    "example": "Booking photo: 'sea view.' My actual sea view: a 10-centimetre sliver of blue between two parking garages.",
+    "first_frame": "A phone in the foreground showing a hotel listing photo of an open turquoise bay; behind it, slightly out of focus, a window facing a concrete wall.",
+    "categories": [
+      "reviews",
+      "comedy",
+      "entertainment",
+      "commentary",
+      "product-demo"
+    ],
+    "strengths": [
+      "Instantly legible: everyone knows what the advertised version is supposed to look like",
+      "The same skeleton works for comedy and for consumer warnings",
+      "The real outcome is cheap to film and needs no skill"
+    ],
+    "weaknesses": [
+      "Can turn into unfair pile-ons against small businesses",
+      "A crowded format; it needs a specific, surprising gap to stand out",
+      "Only works if the gap is large"
+    ],
+    "common_mistakes": [
+      "Comparing a deliberately bad attempt with a professional photo and implying the product failed",
+      "Not showing the source of the promise (listing, box, recipe card) on screen",
+      "Ending without a takeaway (refund, fix, what to check next time)"
+    ],
+    "variations": [
+      "Beat the promise: the rare case where reality is better than the photo",
+      "Recipe photo vs my attempt vs my second attempt",
+      "Spec sheet vs measured value (claimed battery capacity vs what I measured)",
+      "Listing to arrival in one continuous walk-in take"
+    ],
+    "payoff_requirement": "Show the source of the promise and the real outcome clearly in the first 3 seconds, then explain why it happened or what to check before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Compare like with like, show the original listing or claim accurately, and keep complaints about named businesses factual.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-010",
+    "name": "Reaction Before Reveal",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "audio",
+      "spoken"
+    ],
+    "structure": "[PERSON'S FACE REACTING TO SOMETHING OFF-CAMERA] for [1-3 SECONDS], then a cut to what they are seeing: [RESULT].",
+    "explanation": "A face in the first frame reacting strongly to something out of shot opens an immediate gap: what are they looking at? The hidden result borrows the intensity of the reaction, so it arrives already framed as remarkable.",
+    "mechanisms": [
+      "information-gap",
+      "emotional-arousal",
+      "anticipation"
+    ],
+    "example": "My 88-year-old grandfather watching the 8 mm film of his 1961 wedding, which nobody had been able to play for 40 years; then the screen: the scanned, colour-corrected footage.",
+    "first_frame": "Close-up of an elderly man in a cardigan on a sofa, lit by the glow of a TV, his hand rising to his mouth and his eyes filling up.",
+    "categories": [
+      "storytelling",
+      "technology",
+      "entertainment",
+      "documentary"
+    ],
+    "strengths": [
+      "Faces read instantly on small screens and carry emotion without sound",
+      "The reaction pre-sells the result, so modest results feel bigger",
+      "Works for client reveals, gifts, restorations, tastings and pets"
+    ],
+    "weaknesses": [
+      "Depends on a genuine reaction that can't be planned",
+      "Faked and exaggerated reactions are common, so audiences are sceptical",
+      "Raises privacy and consent questions with family and clients"
+    ],
+    "common_mistakes": [
+      "Coaching or re-staging the reaction",
+      "Holding the reaction so long that viewers leave before the reveal",
+      "A result that doesn't justify the reaction, which reads as bait"
+    ],
+    "variations": [
+      "Pet reaction: a dog seeing a new yard or toy for the first time",
+      "Expert reaction: a professional inspecting the result in silence, then a verdict",
+      "Grid of several faces reacting before the reveal",
+      "Self-reaction: the creator's own face reading a test result for the first time"
+    ],
+    "payoff_requirement": "Cut to the result within 3 seconds, show it long enough to be understood, and keep the reaction and the result from the same moment and person.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use only genuine, unprompted reactions from people who agreed to be filmed and posted, and never splice a reaction onto a different moment.",
+    "evidence": "O",
+    "evidence_note": "Faces capture attention in lab studies (e.g. Theeuwes & Van der Stigchel 2006); not tested as a short-form hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-011",
+    "name": "Achievement Moment Cold Open",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "audio",
+      "movement",
+      "text"
+    ],
+    "structure": "[LIVE FOOTAGE OF THE MOMENT OF SUCCESS] with text 'Attempt [NUMBER]'. Then: '[TIME] ago I couldn't [STARTING ABILITY].'",
+    "explanation": "The video opens on an event rather than a finished object: the instant a long-pursued goal finally happens, with real motion and real emotion. The attempt count turns a few seconds of success into evidence of a long struggle, which raises the question of how the person got there and makes the journey worth watching.",
+    "mechanisms": [
+      "emotional-arousal",
+      "specificity",
+      "narrative-transportation",
+      "motion-salience"
+    ],
+    "example": "Attempt 312: the first kickflip I've ever landed, at 38, in an empty supermarket car park. Eight months ago I couldn't stand on the board without holding a fence.",
+    "first_frame": "Low-angle shot of a skateboard flipping beneath a man's feet in mid-air in a car park at dusk, his arms flung out.",
+    "categories": [
+      "sports",
+      "motivation",
+      "storytelling",
+      "challenges"
+    ],
+    "strengths": [
+      "Authentic emotion and movement in frame 1",
+      "The number turns a single clip into a story of persistence",
+      "Gives the body a natural shape: the failures, then the moment again"
+    ],
+    "weaknesses": [
+      "Only possible if the moment was actually filmed",
+      "The success can look small to outsiders unless the struggle is shown",
+      "Repeats poorly: a second 'first time' video has far less pull"
+    ],
+    "common_mistakes": [
+      "Inflating the attempt count",
+      "Cutting away before the moment is clearly visible",
+      "Leaving out the failures, which are what make the success meaningful"
+    ],
+    "variations": [
+      "Gaming: the first clear of a boss after [N] deaths, with the death counter on screen",
+      "Music: the first clean run of a passage after [N] weeks",
+      "First attempt and the successful attempt played back to back"
+    ],
+    "payoff_requirement": "After showing the journey (failures, practice, turning point), replay the success in full so the final seconds land the same moment with context.",
+    "ethics_risk": "low",
+    "ethics_note": "Keep the attempt count and timeline honest, and don't splice partial attempts into one 'success'.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "RES-012",
+    "name": "Third-Party Case Result",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[PERSON, PET OR CLIENT] came to [ME OR US] [SPECIFIC STARTING PROBLEM]. This is [THEM] [TIME] later: [OBSERVABLE NEW STATE].",
+    "explanation": "The result belongs to someone other than the creator, which shifts the hook from self-promotion to a case study showing that a method worked on a real subject. Viewers with the same problem see themselves in the 'came to me' state, so the before is self-relevant and the after acts as social proof.",
+    "mechanisms": [
+      "social-proof",
+      "self-relevance",
+      "contrast",
+      "narrative-transportation"
+    ],
+    "example": "Biscuit came to the shelter so afraid of leashes she'd lie flat on the floor. This is Biscuit in week six, walking past a city bus on a loose lead.",
+    "first_frame": "A small brindle dog lying flat on a shelter's tiled floor, a leash clipped to her collar, refusing to move.",
+    "categories": [
+      "storytelling",
+      "education",
+      "motivation",
+      "documentary"
+    ],
+    "strengths": [
+      "A result on someone else is more persuasive than a self-reported one",
+      "The subject's story supplies emotion and stakes",
+      "Suits trainers, coaches, repair shops and other service work"
+    ],
+    "weaknesses": [
+      "Needs consent and often a signed release from the subject",
+      "One case can be atypical and misleading if presented as standard",
+      "Health, finance and legal claims carry regulatory risk"
+    ],
+    "common_mistakes": [
+      "Presenting the best case ever as the normal outcome",
+      "Leaving out how long it really took or what other help the subject had",
+      "Using a person's struggle without their full informed consent"
+    ],
+    "variations": [
+      "The subject narrates their own before and after",
+      "Return visit: the subject a year later",
+      "Two cases with different starting points and the same method"
+    ],
+    "payoff_requirement": "Show real footage of the before (not just narration) and the after, and explain the key steps that produced the change before the last 5 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Get consent, show typical outcomes or label exceptional ones, disclose payment or relationships, and avoid medical or financial outcome claims you can't support.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "RES-013",
+    "name": "One-Variable Twin Comparison",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "These two [ITEMS] had identical [CONDITIONS] except one thing: [SINGLE VARIABLE]. [BOTH OUTCOMES SIDE BY SIDE].",
+    "explanation": "Two outcomes produced at the same time under the same conditions, differing in one variable, make cause and effect visible in one image. The viewer sees a difference at once and wants to know why the variable caused it, and the setup makes the claim feel tested rather than asserted.",
+    "mechanisms": [
+      "contrast",
+      "information-gap",
+      "concreteness",
+      "utility"
+    ],
+    "example": "Two tomato seedlings, same soil, same window, same water. The only difference: the one on the right got 10 minutes in front of a desk fan every day for three weeks.",
+    "first_frame": "Two potted tomato seedlings side by side on a windowsill, the left one tall and spindly, the right one shorter with a visibly thicker stem.",
+    "categories": [
+      "science",
+      "experiments",
+      "education",
+      "tutorials"
+    ],
+    "strengths": [
+      "Feels like an experiment, which earns trust and shares",
+      "The single variable is a ready-made, memorable takeaway",
+      "Good for confirming or debunking common advice visually"
+    ],
+    "weaknesses": [
+      "Needs a controlled setup and time",
+      "Two samples can't establish a rule, and sceptical viewers will say so",
+      "Small differences don't read on a phone"
+    ],
+    "common_mistakes": [
+      "Changing more than one thing between the two subjects",
+      "Not disclosing that the test was rerun until a good result appeared",
+      "Presenting one comparison as proof of a general law"
+    ],
+    "variations": [
+      "Three-way version: a control and two treatments",
+      "Dose version: the same variable at none, normal and double",
+      "Variable held back: show both outcomes first and name the variable after a beat"
+    ],
+    "payoff_requirement": "State the single variable within 5 seconds, explain the likely mechanism, and say how many times it was tested and how far the result generalises.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't rig the comparison or pick the best of several runs; say how many runs you did and that two samples can't prove a general rule.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-014",
+    "name": "Long-Term Follow-Up Check",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[TIME] ago I [DID THE THING] and filmed it. Here's what it looks like after [REAL-WORLD WEAR OR USE].",
+    "explanation": "Most results are shown on day one; this structure revisits one after time and use, which answers the question viewers actually have: does it last? The outcome could be good or bad, and that genuine uncertainty is the tension, while the willingness to look back reads as honesty.",
+    "mechanisms": [
+      "information-gap",
+      "utility",
+      "anticipation",
+      "contrast"
+    ],
+    "example": "Two winters ago I epoxy-coated this garage floor and posted it. Here's how it held up after road salt, a dropped jack and one leaking pickup.",
+    "first_frame": "A grey epoxy-coated garage floor with visible scuffs, a phone in the foreground playing the original video of the same floor when it was glossy.",
+    "categories": [
+      "reviews",
+      "tutorials",
+      "education",
+      "product-demo"
+    ],
+    "strengths": [
+      "Rare compared with day-one results, so it stands out",
+      "Honest outcomes, including partial failures, build long-term trust",
+      "Reuses existing footage and points back to the original video"
+    ],
+    "weaknesses": [
+      "Needs a past video or documented baseline",
+      "Can be dull if nothing changed",
+      "Slow to make: the wait is the cost"
+    ],
+    "common_mistakes": [
+      "Only revisiting projects that held up well",
+      "Not showing the original footage for comparison",
+      "Cleaning or repairing the result before filming without saying so"
+    ],
+    "variations": [
+      "'Would I do it again?' verdict at the end",
+      "Follow-up on someone else's widely shared result, tried at home",
+      "Interval series: 1 month, 6 months, 2 years"
+    ],
+    "payoff_requirement": "Show the original state and the current state at comparable angles, point out every flaw that has appeared, and give a clear verdict before the end.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "RES-015",
+    "name": "No-Cut Proof Take",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "This looks [EDITED OR FAKE]. It isn't: [ONE CONTINUOUS TAKE WITH A VISIBLE PROOF DEVICE] while I [ACHIEVE RESULT].",
+    "explanation": "The hook names the viewer's disbelief before they voice it and promises evidence against it, turning scepticism into a reason to watch closely. A continuous shot with a running clock or unbroken camera move removes the usual explanation (it must be cut), so the viewer watches the whole take to check.",
+    "mechanisms": [
+      "expectation-violation",
+      "information-gap",
+      "concreteness"
+    ],
+    "example": "People think this is sped up. One take, phone stopwatch in frame: I solve this scrambled cube blindfolded.",
+    "first_frame": "A scrambled 3x3 puzzle cube on a table beside a phone showing a stopwatch at 0:00.00, a sleep mask resting on top of the cube.",
+    "categories": [
+      "entertainment",
+      "challenges",
+      "sports",
+      "experiments"
+    ],
+    "strengths": [
+      "Answers 'fake' comments in advance and turns them into engagement",
+      "Encourages rewatching to hunt for a hidden cut",
+      "Works for skills, rare results and surprising physical effects"
+    ],
+    "weaknesses": [
+      "Only as strong as the proof device: a clock added in editing proves nothing",
+      "One mistake ruins the take, so it can take many attempts",
+      "A false 'no edits' claim is easily exposed"
+    ],
+    "common_mistakes": [
+      "Calling it 'unedited' after speed changes or stabilisation",
+      "The proof device leaving the frame for part of the take",
+      "Dead time at the start of the take before the action begins"
+    ],
+    "variations": [
+      "Second angle: a wide shot recorded at the same time, shown afterwards",
+      "Clip from a live stream as proof of no edits",
+      "Audio proof: a song or metronome playing continuously under the take"
+    ],
+    "payoff_requirement": "Keep the proof device in frame for the whole take and deliver the result in the same shot; show long takes in full rather than trimming the middle.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only say 'no cuts' or 'not sped up' if it's literally true, and disclose any speed change, stabilisation crop or reshoot.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-016",
+    "name": "Many Results, One Method",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[RAPID MONTAGE OF N DIFFERENT RESULTS, ABOUT HALF A SECOND EACH]. Every one of these came from [ONE TOOL, TECHNIQUE OR RULE].",
+    "explanation": "A fast stack of varied results shows that something works repeatedly, not once, and the claim that a single method links them opens a specific information gap. Variety in the montage signals range, and the single named cause promises a compact lesson the viewer can learn.",
+    "mechanisms": [
+      "information-gap",
+      "utility",
+      "specificity",
+      "visual-salience"
+    ],
+    "example": "Twelve portraits of twelve different people, all lit with one $8 sheet of white foam board.",
+    "first_frame": "A warmly lit close-up portrait of a woman with soft shadow on one side of her face, which flips to the next portrait within half a second.",
+    "categories": [
+      "tutorials",
+      "education",
+      "technology",
+      "product-demo"
+    ],
+    "strengths": [
+      "Proves repeatability, which a single before/after can't",
+      "Fast cuts create momentum from the first frame",
+      "The named method is a concrete lesson people save"
+    ],
+    "weaknesses": [
+      "Needs a back catalogue of results",
+      "Too fast a montage turns into visual noise on a small screen",
+      "Viewers may doubt that the one method was the only factor"
+    ],
+    "common_mistakes": [
+      "Including results that depended on other gear or techniques",
+      "Naming the method only at the end, after most viewers have gone",
+      "Near-identical results that don't show range"
+    ],
+    "variations": [
+      "Results from viewers who used the method (with permission)",
+      "Budget montage: everything made for under [AMOUNT]",
+      "Montage of failures that share one cause"
+    ],
+    "payoff_requirement": "Name the method within 3 seconds of the montage ending and demonstrate it on at least one new example before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only include results that genuinely used the stated method, credit other people's work, and don't imply the method alone did what other gear or editing did.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-017",
+    "name": "Small Habit, Projected Total",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[SMALL DAILY ACTION] doesn't feel like much. Over [LONG PERIOD] it adds up to [PROJECTED TOTAL, SHOWN AS A PHYSICAL PILE OR A NUMBER].",
+    "explanation": "A tiny repeated input is multiplied out to a large, often physical total, and the jump from trivial to substantial reframes a habit the viewer already has. The arithmetic is simple enough to check, so the surprise feels earned rather than claimed, and viewers apply it to their own habits at once.",
+    "mechanisms": [
+      "self-relevance",
+      "contrast",
+      "concreteness",
+      "utility"
+    ],
+    "example": "Twenty pages a day sounds like nothing. Over a year it's 7,300 pages, which at 300 pages a book is this stack of 24 novels.",
+    "first_frame": "A person sitting in a café chair holding one open paperback, beside a waist-high stack of 24 paperback novels on the floor.",
+    "categories": [
+      "education",
+      "motivation",
+      "business",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Turns an abstract benefit into a visible, memorable object",
+      "Almost everyone has some small daily habit, so relevance is wide",
+      "Transparent arithmetic is credible without outside sources"
+    ],
+    "weaknesses": [
+      "Projections assume perfect consistency, which few people manage",
+      "Money versions depend on assumed returns that mislead if hidden",
+      "The surprise is a single beat; the body needs practical steps to hold attention"
+    ],
+    "common_mistakes": [
+      "Hiding the assumptions (rate, page count, days per year)",
+      "Compound-interest projections with unrealistic returns",
+      "Presenting a projection as a guaranteed result"
+    ],
+    "variations": [
+      "Cost version: a small daily spend added up over a decade",
+      "Time version: minutes a day expressed as whole days per year",
+      "Reverse: a big goal divided down into a tiny daily step"
+    ],
+    "payoff_requirement": "Show the arithmetic and every assumption on screen within the first 10 seconds, and end with a concrete way to start or track the habit.",
+    "ethics_risk": "medium",
+    "ethics_note": "State every assumption; never present investment returns as guaranteed or use an unrealistic rate, and avoid giving financial advice without the appropriate disclaimers.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "RES-018",
+    "name": "Winner Revealed First",
+    "family": "results",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Out of [NUMBER] [OPTIONS] I tested for [TEST CONDITION], this one won: [WINNER IN HAND]. Here's how the other [NUMBER MINUS ONE] failed.",
+    "explanation": "Comparison videos usually save the winner for the end; this structure hands it over at once and makes the losers the content. Viewers who only want the answer get it, which builds goodwill, while the promise of specific failures gives everyone else a reason to stay, and the winner in frame tells shoppers immediately whether the video is for them.",
+    "mechanisms": [
+      "utility",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "Out of seven budget wireless earbuds I ran in for a week, this $19 pair won. Here's how the other six failed, starting with the pair that bounced into a storm drain.",
+    "first_frame": "A runner's hand holding a small white earbud case open toward the camera, six other earbud cases lined up on a park bench behind it.",
+    "categories": [
+      "reviews",
+      "product-demo",
+      "technology",
+      "sports"
+    ],
+    "strengths": [
+      "Respects the viewer's time, which earns follows and saves",
+      "The losers' failures are often more entertaining than the winner's success",
+      "Clear relevance signal for shoppers in frame 1"
+    ],
+    "weaknesses": [
+      "Viewers who only wanted the answer leave early",
+      "Real testing of every option is expensive and slow",
+      "Rankings date as products change"
+    ],
+    "common_mistakes": [
+      "Undisclosed sponsorship of the winner",
+      "Test conditions that favour one option",
+      "Rushing the losers in one line, which wastes the second half"
+    ],
+    "variations": [
+      "Loser first: 'Don't buy this one', then the ranking",
+      "Price-tier winners: best under [A], best under [B]",
+      "Technique winner: the best of [N] methods I tried for [TASK]"
+    ],
+    "payoff_requirement": "Show each loser's specific failure on camera, explain the test method, and restate the winner with its price or source at the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Disclose sponsorships, affiliate links and free products; test every option under the same conditions, and don't leave out a competitor that would have won.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "DEM-001",
+    "name": "Mid-Action First Frame",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "audio"
+    ],
+    "structure": "[HANDS OR TOOL ALREADY MID-ACTION IN FRAME 1, NO INTRO] with text: '[WHAT IS BEING MADE OR DONE]'.",
+    "explanation": "The first frame is already in motion (a pour, a cut, a swing) with no greeting or setup. Motion onset is one of the strongest bottom-up attention cues, and an action in progress implies an outcome a few seconds away, so the viewer stays to see it complete.",
+    "mechanisms": [
+      "motion-salience",
+      "anticipation",
+      "visual-salience"
+    ],
+    "example": "Molten aluminium from 40 crushed soda cans pouring into a sand mould. Text: 'Making a bottle opener from my recycling.'",
+    "first_frame": "A glowing orange stream of molten metal pouring from a steel crucible held in tongs into a packed sand mould, sparks at the edge of the frame.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "entertainment",
+      "experiments"
+    ],
+    "strengths": [
+      "Captures attention before any words are processed",
+      "Removes the dead time of intros that viewers skip",
+      "Works on mute and in any language"
+    ],
+    "weaknesses": [
+      "Viewers may not know what they're watching without a text label",
+      "Needs a visually active process; static work such as typing or writing doesn't qualify",
+      "The opening action must be strong enough to justify skipping any explanation"
+    ],
+    "common_mistakes": [
+      "Starting a moment before the motion begins, so frame 1 is still",
+      "Opening on the least interesting part of the process",
+      "Camera shake or soft focus that turns the motion into blur"
+    ],
+    "variations": [
+      "Open mid-action at the climax, then 'let's go back to the start'",
+      "Extreme close-up of the action that pulls back to reveal the context",
+      "Freeze on the action with a sound cue, then resume"
+    ],
+    "payoff_requirement": "Complete the opening action within 5 seconds (or loop back to it), and show the finished object or outcome by the end.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Motion onset captures attention in lab visual-search tasks (Abrams & Christ 2003, Psychological Science); its effect in feeds has not been tested directly.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-002",
+    "name": "Progressive Surface Reveal",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "audio",
+      "movement"
+    ],
+    "structure": "[FIRST PASS OF A PROCESS THAT VISIBLY UNCOVERS OR COVERS A SURFACE], continued pass by pass to [FULL COVERAGE], with [NATURAL PROCESS SOUND] and no talking.",
+    "explanation": "The first stroke shows treated and untreated surface side by side, and the viewer's mind immediately extrapolates the finished state. Each further pass closes part of that predicted gap, so the satisfaction comes from steady progress toward completion, and leaving partway feels like abandoning an unfinished pattern.",
+    "mechanisms": [
+      "anticipation",
+      "contrast",
+      "visual-salience",
+      "audio-salience"
+    ],
+    "example": "A pressure washer cuts one clean stripe through a black, moss-covered brick patio, then clears the rest of it pass by pass.",
+    "first_frame": "Top-down shot of a dark green-black brick patio with one bright, clean terracotta stripe running diagonally across it, the pressure-washer nozzle spraying at its edge.",
+    "categories": [
+      "entertainment",
+      "product-demo",
+      "tutorials"
+    ],
+    "strengths": [
+      "Prediction and completion make it highly rewatchable",
+      "Needs no script, language or face",
+      "Before and after are visible in every frame, so any moment works as a cover image"
+    ],
+    "weaknesses": [
+      "Satisfying formats are crowded; the surface must be unusually dirty or the pattern unusual",
+      "Low information value, so it builds less loyalty than teaching content",
+      "Long sessions must be compressed without losing the stroke-by-stroke feel"
+    ],
+    "common_mistakes": [
+      "Starting on a half-finished surface, which removes the contrast",
+      "Music that drowns out the process sound",
+      "Speeding up so much that strokes blur and the satisfaction disappears"
+    ],
+    "variations": [
+      "Peel: protective film coming off a new screen or appliance in one pull",
+      "Fill: resin or paint poured into a pattern until it's full",
+      "Strip: old paint or tape removed layer by layer",
+      "Uncovered detail: the cleaning reveals something hidden (a date stamp, a mosaic)"
+    ],
+    "payoff_requirement": "Reach the fully treated surface by the end and hold the finished view for at least 2 seconds; show anything uncovered (text, pattern) clearly.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-003",
+    "name": "Full-Speed Then Slow Replay",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken",
+      "text"
+    ],
+    "structure": "Watch [TRICK OR FAST MOVE] at full speed. Now again at [SLOWED SPEED]: watch [BODY PART OR DETAIL]; that's [WHAT YOU MISSED].",
+    "explanation": "The first pass is too fast to decode, which sets a perceptual puzzle; the instruction to watch again slower, with a named place to look, promises the solution. The viewer sees the same footage twice with different understanding, feels clever, and often watches a third time to catch it at full speed.",
+    "mechanisms": [
+      "information-gap",
+      "expectation-violation",
+      "utility"
+    ],
+    "example": "Watch the coin vanish. Again at quarter speed: keep your eyes on my right thumb, not the hand that opens.",
+    "first_frame": "Close-up of two hands over a dark tablecloth, a silver coin held between the right thumb and fingertips.",
+    "categories": [
+      "entertainment",
+      "tutorials",
+      "sports",
+      "gaming"
+    ],
+    "strengths": [
+      "Built-in rewatch: the same footage is viewed two or three times",
+      "Works for magic, sports technique, gaming inputs and martial arts",
+      "The named detail gives viewers an active task"
+    ],
+    "weaknesses": [
+      "Needs a genuinely fast, hard-to-see move",
+      "Exposing methods can upset communities that guard them, such as magicians",
+      "Slow motion needs a high frame-rate source or it stutters"
+    ],
+    "common_mistakes": [
+      "Not saying where to look, so viewers miss the detail in slow motion too",
+      "A camera trick in the full-speed pass that the slow replay exposes",
+      "A full-speed segment so long that the replay comes too late"
+    ],
+    "variations": [
+      "Freeze on the exact moment with an arrow overlay",
+      "Three speeds: full, half, frame by frame",
+      "Gaming: the controller input display shown during the slowed replay",
+      "A pro's move slowed beside an amateur's"
+    ],
+    "payoff_requirement": "Run the slow replay within 4 seconds of the first pass, make the hidden detail clearly visible, and end with one more full-speed pass.",
+    "ethics_risk": "low",
+    "ethics_note": "If the effect relies on editing, say so; don't present a camera trick as a real skill.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "DEM-004",
+    "name": "Problem In Action, One-Move Fix",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "text",
+      "spoken"
+    ],
+    "structure": "[COMMON ANNOYANCE HAPPENING ON CAMERA, 1-2 SECONDS], then [SINGLE ACTION OR TOOL], then [PROBLEM GONE]. Text: '[PROBLEM]? [FIX IN 3-5 WORDS].'",
+    "explanation": "The viewer recognises a frustration they've had themselves, which creates self-relevance in the first second, and the fix arrives in one visible motion. The speed of the solution is the surprise: a problem people have put up with for years disappears in one move.",
+    "mechanisms": [
+      "self-relevance",
+      "utility",
+      "expectation-violation",
+      "concreteness"
+    ],
+    "example": "A hoodie zip jammed halfway. Rub a pencil tip along the teeth, one pull, and it glides up. Text: 'Stuck zip? Pencil graphite.'",
+    "first_frame": "Close-up of a grey hoodie zip stuck halfway, fingers tugging at the pull tab, fabric bunched at the slider.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "education"
+    ],
+    "strengths": [
+      "Instant recognition of the problem makes it highly self-relevant",
+      "The whole payoff can land in under 10 seconds",
+      "Practical tips are saved and shared"
+    ],
+    "weaknesses": [
+      "Only works if the fix is genuinely quick and reliable",
+      "Easy to copy, so originality fades fast",
+      "Product versions read as ads and get scrolled past if the problem isn't relatable"
+    ],
+    "common_mistakes": [
+      "Staging a problem nobody actually has",
+      "Hiding that the fix took several tries",
+      "Showing the fix before the problem is recognisable"
+    ],
+    "variations": [
+      "Product version: the tool that solves it, with price and disclosure",
+      "Wrong fix first, then the right one",
+      "Chain: three related annoyances fixed back to back"
+    ],
+    "payoff_requirement": "Show the fix working in real time within 5-8 seconds, with no hidden cut at the moment of the fix, and mention any limits.",
+    "ethics_risk": "medium",
+    "ethics_note": "The fix must work as shown, in one take if claimed; disclose sponsorships and affiliate links, and warn about any safety or damage risk.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "DEM-005",
+    "name": "Unlabelled Object In Use",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "audio"
+    ],
+    "structure": "[UNFAMILIAR OBJECT DOING ITS JOB, NOT NAMED OR EXPLAINED] for [3-5 SECONDS], then: 'This is [OBJECT NAME], and it [PURPOSE OR ORIGIN].'",
+    "explanation": "The viewer sees a strange object doing something with obvious mechanical purpose but can't name it, which opens a question about what it is and why it exists. The action gives enough clues to make guessing irresistible, and the delayed name rewards viewers who stayed.",
+    "mechanisms": [
+      "information-gap",
+      "novelty",
+      "motion-salience"
+    ],
+    "example": "A cast-iron crank clamped to a table spins an apple while a blade peels off one unbroken ribbon of skin. 'This is a 1920s apple parer, and it still beats every gadget in my drawer.'",
+    "first_frame": "A black cast-iron contraption clamped to a wooden table edge, a red apple speared on its prongs, a hand on the crank and a curl of peel starting to fall.",
+    "categories": [
+      "history",
+      "product-demo",
+      "facts-trivia",
+      "entertainment"
+    ],
+    "strengths": [
+      "Comments fill with guesses about the object",
+      "Suits antiques, specialist tools, lab equipment and unusual kitchen gadgets",
+      "The motion explains half the purpose without words"
+    ],
+    "weaknesses": [
+      "Only works for objects with a visibly interesting action",
+      "No gap if viewers already know the object",
+      "Holding back the name too long frustrates viewers"
+    ],
+    "common_mistakes": [
+      "Naming the object in the caption or title, which kills the question",
+      "An object that looks strange but does something dull",
+      "Never explaining why the object exists, which is the real payoff"
+    ],
+    "variations": [
+      "A tool from a specific trade (a farrier's, a bookbinder's) used by a practitioner",
+      "Modern and historical objects doing the same job side by side",
+      "Output first: the strange product (a perfect spiral of peel), then the device that made it"
+    ],
+    "payoff_requirement": "Name the object and explain its purpose and origin within 8-10 seconds, then show it finishing its job.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-006",
+    "name": "Components Laid Out First",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[ALL RAW COMPONENTS LAID OUT NEATLY IN ONE SHOT]. These [NUMBER] things become [TARGET OBJECT] in [TIME].",
+    "explanation": "Showing every input before the build lets viewers try to predict how these parts could become the stated object, which turns the video into a puzzle they're solving. The tidy layout is satisfying in itself, and the stated time is a concrete expectation the process has to meet.",
+    "mechanisms": [
+      "information-gap",
+      "anticipation",
+      "specificity",
+      "visual-salience"
+    ],
+    "example": "Nine parts from a hardware store, laid out on plywood: these become a self-watering planter in 25 minutes, for under €15.",
+    "first_frame": "Overhead shot of nine items in a neat grid on plywood: a bucket, a length of PVC pipe, a plastic cup, a drill bit, a roll of tape, a bag of soil, a cotton rope, a seed packet and a marker.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "education",
+      "experiments"
+    ],
+    "strengths": [
+      "Frame 1 is a shopping list, which encourages saves",
+      "The prediction puzzle keeps viewers watching to check their guess",
+      "Neat layouts read well as cover images"
+    ],
+    "weaknesses": [
+      "Less arresting than motion; the layout must be unusually tidy or surprising",
+      "No puzzle if the target object is obvious from the parts",
+      "Long builds break the promised time"
+    ],
+    "common_mistakes": [
+      "Leaving out a component that appears later (glue, tools)",
+      "A stated time that ignores drying or curing",
+      "Letting the finished object appear in the corner of the opening shot"
+    ],
+    "variations": [
+      "Cooking: '[N] ingredients, one pan'",
+      "Odd components: 'These [ODD ITEMS] become [UNEXPECTED OBJECT]'",
+      "Salvage: everything comes from one broken item"
+    ],
+    "payoff_requirement": "Use every displayed component on camera, show the finished object by the end, and meet (or honestly correct) the stated time.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "DEM-007",
+    "name": "Counterintuitive Material Behaviour",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken"
+    ],
+    "structure": "Watch what [MATERIAL OR OBJECT] does when I [ORDINARY ACTION]: [BEHAVIOUR THAT BREAKS EVERYDAY INTUITION].",
+    "explanation": "Viewers hold a strong intuitive model of how materials behave, and the demonstration breaks it in real time, which produces surprise and an urge to understand. Because the effect is shown rather than claimed, it can't be dismissed, and viewers stay for the explanation.",
+    "mechanisms": [
+      "expectation-violation",
+      "novelty",
+      "information-gap",
+      "motion-salience"
+    ],
+    "example": "This is cornstarch and water. I punch it: it's solid and my fist bounces off. I rest my hand on it: my hand sinks right in.",
+    "first_frame": "A glass baking dish filled with smooth white liquid, a fist mid-swing about to strike its surface.",
+    "categories": [
+      "science",
+      "education",
+      "experiments",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Physical proof is more convincing than any statement",
+      "Viewers rewatch to see it again knowing what happens",
+      "Easy to replicate at home, which drives comments and shares"
+    ],
+    "weaknesses": [
+      "Classic demos are well known, so they need a fresh angle or scale",
+      "Needs a correct scientific explanation or it misinforms",
+      "Some materials are hazardous to replicate"
+    ],
+    "common_mistakes": [
+      "Skipping the explanation, leaving only a 'cool' moment",
+      "Editing or effects that undercut the realness",
+      "Wrong or oversimplified science in the voiceover"
+    ],
+    "variations": [
+      "Scaled up: a whole tub of the material and someone walking across it",
+      "Control first: the same action on a normal material, then the odd one",
+      "Kitchen version: an everyday item behaving unexpectedly (a candle relighting from its own smoke)"
+    ],
+    "payoff_requirement": "Show the effect in the first 3 seconds, explain the real mechanism in plain language by the midpoint, and finish with a bigger version of the effect.",
+    "ethics_risk": "low",
+    "ethics_note": "Warn viewers about hazards before they copy it, and keep the science accurate.",
+    "evidence": "O",
+    "evidence_note": "Infants explore and learn more after seeing objects violate expectations (Stahl & Feigenson 2015, Science); adult feed behaviour has not been tested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-008",
+    "name": "Open It Up Reveal",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "audio"
+    ],
+    "structure": "Let's [CUT, CRACK, SAW OR TEAR] [OBJECT] open. [OPENING IN PROGRESS], then [INSIDE REVEALED].",
+    "explanation": "Viewers know the outside of the object but not its inside, and the act of opening it is a short physical countdown to the reveal. Watching the tool move through the object builds anticipation with a clear endpoint, and insides are often stranger than expected, which rewards the wait.",
+    "mechanisms": [
+      "anticipation",
+      "information-gap",
+      "novelty",
+      "motion-salience"
+    ],
+    "example": "Sawing a 1970s golf ball in half: under the cover, it's packed with tightly wound rubber thread.",
+    "first_frame": "A dimpled, yellowed golf ball clamped in a bench vice with a hacksaw blade resting on its seam.",
+    "categories": [
+      "science",
+      "education",
+      "product-demo",
+      "entertainment"
+    ],
+    "strengths": [
+      "The reveal is guaranteed and close, so few viewers leave before it",
+      "Works for teardowns, food cross-sections, geodes and unboxings",
+      "Insides are novel because few people have seen them"
+    ],
+    "weaknesses": [
+      "Destroys the object, which gets expensive",
+      "The payoff fails if the inside is boring",
+      "Teardowns can drift into long technical videos that lose general viewers"
+    ],
+    "common_mistakes": [
+      "Cutting off camera and showing only the two halves",
+      "A slow opening with no visible progress, which drains anticipation",
+      "Not explaining what the inside is or why it's built that way"
+    ],
+    "variations": [
+      "Unboxing: packaging opened layer by layer",
+      "Teardown: a device taken apart with every part laid out",
+      "Cheap vs expensive version cut open side by side",
+      "Pause just before the halves separate, then reveal"
+    ],
+    "payoff_requirement": "Finish the opening within 5-8 seconds, show the inside in clear close-up, and explain what it is and why it's built that way.",
+    "ethics_risk": "low",
+    "ethics_note": "Use safe cutting methods, warn about hazards (batteries, pressurised items), and never fake an inside with a swapped object.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-009",
+    "name": "Beyond-The-Eye Camera View",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "[EVERYDAY EVENT OR OBJECT] seen through [HIGH-SPEED, MACRO, THERMAL OR UV CAMERA]: [WHAT THE NAKED EYE CAN'T SEE].",
+    "explanation": "An instrument shows a familiar thing in a way the eye never can, which produces strong perceptual novelty that needs no explanation to be striking. The familiar subject makes the novelty legible: viewers know what a balloon is, so seeing the water hold the balloon's shape after the rubber has gone is instantly surprising.",
+    "mechanisms": [
+      "novelty",
+      "visual-salience",
+      "expectation-violation"
+    ],
+    "example": "A water balloon popping at 2,000 frames per second: the rubber snaps away and, for a moment, the water keeps the balloon's shape in mid-air.",
+    "first_frame": "A red water balloon hanging against a black background, a needle tip a centimetre from its side, with the text '2,000 fps'.",
+    "categories": [
+      "science",
+      "education",
+      "entertainment",
+      "technology"
+    ],
+    "strengths": [
+      "Genuine visual novelty from everyday subjects",
+      "Understood instantly without words",
+      "Loops and rewatches well"
+    ],
+    "weaknesses": [
+      "Needs special equipment (high-speed, thermal or macro gear)",
+      "Classic subjects such as balloons and droplets are well covered",
+      "Beautiful but forgettable without a short explanation"
+    ],
+    "common_mistakes": [
+      "Software-interpolated slow motion that smears frames",
+      "No label for frame rate or magnification, so the sense of scale is lost",
+      "A subject where nothing surprising happens at that speed or scale"
+    ],
+    "variations": [
+      "Macro: grains of table salt revealed as tiny cubes",
+      "Thermal: a house's heat escaping around one badly fitted window",
+      "UV camera: the patches of skin your sunscreen missed",
+      "Real-time view first, then the same moment through the special camera"
+    ],
+    "payoff_requirement": "Show the key hidden moment within 5 seconds, label the frame rate or magnification, and explain in a line or two why it happens.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "DEM-010",
+    "name": "Quantity Made Physical",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[NUMBER] [UNITS] of [THING] sounds abstract. This is what it actually looks like: [PHYSICAL QUANTITY ASSEMBLED ON CAMERA].",
+    "explanation": "Large numbers are hard to grasp, but a physical pile of the actual stuff is understood at a glance, so the demonstration turns an abstract figure into a visible jolt. The viewer often connects it to their own consumption, adding self-relevance to the visual surprise.",
+    "mechanisms": [
+      "concreteness",
+      "contrast",
+      "self-relevance",
+      "visual-salience"
+    ],
+    "example": "I drink one 330 ml can of cola a day. Here's a year of that: 365 cans, about 120 litres, stacked in my living room.",
+    "first_frame": "A single red soda can on a coffee table, with a wall of stacked cans reaching almost to the ceiling behind the sofa.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "science",
+      "experiments"
+    ],
+    "strengths": [
+      "Makes numbers memorable and shareable",
+      "The visual impact works on mute",
+      "Suits consumption, money, time and scale topics"
+    ],
+    "weaknesses": [
+      "Gathering or building large quantities takes effort",
+      "A wrong number misinforms at scale",
+      "Can feel preachy if used to shame viewers' habits"
+    ],
+    "common_mistakes": [
+      "Using a figure from an unsourced blog",
+      "Padding the pile with hidden empty space or digital duplication without saying so",
+      "No person or doorway in frame for scale"
+    ],
+    "variations": [
+      "Scale model when the real quantity is too big to assemble",
+      "Time as objects: a year of screen time shown as a stack of film cases",
+      "Money shown in coins or prop notes, with props disclosed"
+    ],
+    "payoff_requirement": "Show the arithmetic or the source of the number on screen, complete the physical display by the midpoint, and include a person or doorway for scale.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use figures from a cited source or your own visible arithmetic, disclose digital duplication and scale models, and don't use the visual to shame people's bodies or diets.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-011",
+    "name": "Two Methods Side By Side",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "text",
+      "movement"
+    ],
+    "structure": "[TASK]: [USUAL METHOD] and [ALTERNATIVE METHOD] in a split frame, started at the same moment. [VISIBLE DIFFERENCE IN SPEED, MESS OR RESULT].",
+    "explanation": "Two processes run in parallel in the same frame, so viewers keep comparing; the method they already use is on screen, which makes it immediately self-relevant. Because both start together, the difference unfolds over time instead of being announced, and attention holds until one finishes first.",
+    "mechanisms": [
+      "contrast",
+      "self-relevance",
+      "utility",
+      "anticipation"
+    ],
+    "example": "Folding a T-shirt: the usual fold on top, the pinch-and-flip fold below, both started together. The bottom shirt is in the drawer before the top one is half done.",
+    "first_frame": "Stacked split frame: two identical navy T-shirts lying flat on a white bed, a pair of hands poised over each.",
+    "categories": [
+      "tutorials",
+      "education",
+      "product-demo",
+      "experiments"
+    ],
+    "strengths": [
+      "The viewer's own method is on screen, so relevance is immediate",
+      "The race adds light competitive tension",
+      "Teaches by comparison rather than instruction"
+    ],
+    "weaknesses": [
+      "Both methods must be performed fairly and in sync",
+      "The split halves the detail of each technique",
+      "If the better method is hard to learn, the race speed misleads"
+    ],
+    "common_mistakes": [
+      "Doing the usual method badly on purpose",
+      "Different camera angles or playback speeds for each side",
+      "Not teaching the better method slowly after the race"
+    ],
+    "variations": [
+      "Expert vs beginner using the same method",
+      "With and without a gadget on the same task",
+      "Sequential version for detailed tasks: method A in full, then method B",
+      "Three methods racing"
+    ],
+    "payoff_requirement": "Let both methods finish on screen, then break the better one down step by step at a learnable speed before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Perform the usual method competently, at the same playback speed and from the same angle, and disclose if the gadget side is sponsored.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-012",
+    "name": "Torture Test Demonstration",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "audio",
+      "movement",
+      "spoken"
+    ],
+    "structure": "[PRODUCT OR MATERIAL] vs [EXTREME FORCE OR CONDITION]. [THE TEST IN PROGRESS], then [CONDITION OF THE ITEM AFTERWARDS].",
+    "explanation": "A product is pushed far beyond normal use and the viewer watches to see whether it survives; the outcome is genuinely uncertain, which gives a simple suspense arc. The test also delivers durability evidence that a spec sheet can't.",
+    "mechanisms": [
+      "stakes",
+      "anticipation",
+      "conflict",
+      "utility"
+    ],
+    "example": "A $25 hard-shell suitcase vs my hatchback's front wheel. Packed with a dozen eggs.",
+    "first_frame": "A silver hard-shell suitcase lying flat on a gravel driveway directly in front of a car's front tyre, an egg carton visible through the half-open lid.",
+    "categories": [
+      "product-demo",
+      "reviews",
+      "experiments",
+      "entertainment"
+    ],
+    "strengths": [
+      "A binary outcome (survives or breaks) creates suspense",
+      "Impact and stress are arresting to see and hear",
+      "Produces honest durability evidence shoppers value"
+    ],
+    "weaknesses": [
+      "Destroyed products are a running cost",
+      "Extreme tests may not reflect real use, which can mislead buyers",
+      "Dangerous tests invite unsafe imitation"
+    ],
+    "common_mistakes": [
+      "Rigging the test (a pre-damaged competitor, a reinforced sponsor item)",
+      "Cutting away at the moment of impact",
+      "Not inspecting the item closely afterwards"
+    ],
+    "variations": [
+      "Escalation: drops from 1 m, 2 m, 4 m until it fails",
+      "Head to head: two brands under the same force",
+      "Compressed wear: a year of daily abuse simulated in one session"
+    ],
+    "payoff_requirement": "Show the moment of stress uncut (with a slow replay if it's fast), then inspect the item in close-up and say what the result means for normal use.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't rig tests or hide sponsorships; explain how the test relates to normal use, and warn viewers not to copy dangerous tests.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "DEM-013",
+    "name": "Hidden Function Activation",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "text"
+    ],
+    "structure": "[FAMILIAR OBJECT MOST VIEWERS OWN]. [SMALL PRESS, TWIST OR FLIP], then [FEATURE IT HAD ALL ALONG, SHOWN WORKING].",
+    "explanation": "An object the viewer handles every day does something they didn't know it could, so the surprise is personal: they own one. The physical action makes the reveal concrete, and viewers usually want to go and check their own, which drives saves and shares.",
+    "mechanisms": [
+      "expectation-violation",
+      "self-relevance",
+      "utility",
+      "concreteness"
+    ],
+    "example": "See the little triangle next to the pump icon on your fuel gauge? It points to the side your fuel cap is on. Watch: arrow left, cap left.",
+    "first_frame": "Close-up of a car dashboard fuel gauge, a fingertip pointing at the small triangle beside the fuel-pump icon.",
+    "categories": [
+      "tutorials",
+      "facts-trivia",
+      "education",
+      "technology"
+    ],
+    "strengths": [
+      "Personal relevance: viewers own the object",
+      "Very short payoff, ideal for loops and saves",
+      "Comments fill with people confirming it or adding others"
+    ],
+    "weaknesses": [
+      "Many viral 'hidden features' are myths, so credibility is on the line",
+      "Once a feature is widely known, the surprise is gone",
+      "Model differences bring 'mine doesn't have that' replies"
+    ],
+    "common_mistakes": [
+      "Repeating an unverified claim about what a design detail is 'for'",
+      "Not showing the feature actually working",
+      "Claiming 'nobody knows' about something widely known"
+    ],
+    "variations": [
+      "Software: a hidden setting or gesture shown on screen",
+      "Packaging: the tab or fold built into a box",
+      "History: what an old design detail was originally for, with a source"
+    ],
+    "payoff_requirement": "Show the feature working on a real object within 5 seconds, and back the claim with a demonstration or manufacturer source before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Verify the function with a manufacturer source or a demonstration; many popular 'hidden purpose' claims are false, so don't repeat them unchecked, and say when models differ.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "DEM-014",
+    "name": "Hardest Moment First",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "text"
+    ],
+    "structure": "[THE MOST DIFFICULT 2-3 SECONDS OF A SKILLED PERFORMANCE] with text '[TIME SPENT LEARNING]'. Then the full performance from the start.",
+    "explanation": "Instead of building to the impressive part, the video opens on it, so the viewer sees peak skill at once and wants to see how the performer got there. The practice time frames the clip as mastery, and the full take that follows is watched with anticipation because the viewer knows the climax is coming.",
+    "mechanisms": [
+      "novelty",
+      "anticipation",
+      "authority",
+      "motion-salience"
+    ],
+    "example": "One cucumber, one knife: the moment the paper-thin sheet passes a metre long without tearing. Text: 'Four years of practice.' Then the whole cut from the first slice.",
+    "first_frame": "A chef's hands holding a translucent, continuous sheet of cucumber unrolling over a knife edge and draped across a dark wooden board.",
+    "categories": [
+      "entertainment",
+      "tutorials",
+      "sports",
+      "motivation"
+    ],
+    "strengths": [
+      "Peak skill in frame 1",
+      "The full take afterwards is watched with anticipation, not impatience",
+      "Skill content earns respect and follows, not only views"
+    ],
+    "weaknesses": [
+      "Needs real mastery, which can't be faked convincingly",
+      "Entertains but doesn't teach unless explained",
+      "The full take drags if the climax was the only interesting part"
+    ],
+    "common_mistakes": [
+      "Opening on a middling moment instead of the hardest one",
+      "Speeding up the full take and presenting it as real time",
+      "Cutting so often that the continuity that proves the skill is lost"
+    ],
+    "variations": [
+      "Gaming: the hardest input sequence with the input display, then the full run",
+      "Music: the fastest bar first, then the whole piece",
+      "Craft: the final precise fit (a dovetail joint sliding home), then the build"
+    ],
+    "payoff_requirement": "Show the full performance, including the opening moment in context, uncut or with cuts disclosed, and end on the completed result.",
+    "ethics_risk": "low",
+    "ethics_note": "Don't present sped-up or composited footage as real time.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "DEM-015",
+    "name": "Try It Along Now",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text",
+      "movement"
+    ],
+    "structure": "Do this with me right now: [SIMPLE PHYSICAL INSTRUCTION]. [WHAT YOU'LL NOTICE], because [EXPLANATION].",
+    "explanation": "The viewer is asked to do a quick action with their own body or an object at hand, so the hook becomes something they experience rather than watch. Their own result is the payoff, which is unusually convincing, and the explanation lands harder because they've just felt the effect.",
+    "mechanisms": [
+      "self-relevance",
+      "novelty",
+      "utility",
+      "expectation-violation"
+    ],
+    "example": "Close your left eye. Stare at the cross with your right eye and slowly move your face toward the screen. At some point the dot vanishes. That's your blind spot.",
+    "first_frame": "A plain white screen with a black cross on the left, a black dot on the right, and the text 'Close your left eye.'",
+    "categories": [
+      "science",
+      "education",
+      "facts-trivia",
+      "entertainment"
+    ],
+    "strengths": [
+      "Taking part holds attention more strongly than watching",
+      "The effect is proven on the viewer, not claimed",
+      "Comments fill with people reporting whether it worked"
+    ],
+    "weaknesses": [
+      "Instructions must be very simple or viewers give up",
+      "Results vary between people and screens",
+      "Viewers in public or on the move may not join in"
+    ],
+    "common_mistakes": [
+      "Instructions given only in audio while most viewers watch muted",
+      "Too many steps before the effect appears",
+      "No explanation afterwards, leaving only a trick"
+    ],
+    "variations": [
+      "Object at hand: 'grab a pen and a coin'",
+      "Mental version: picture or count something a set way, then the reveal",
+      "Phone tilt: an illusion that changes when you tilt or move the screen"
+    ],
+    "payoff_requirement": "Make the effect appear within 10 seconds of the first instruction, explain the mechanism straight after, and say what to try if it didn't work.",
+    "ethics_risk": "low",
+    "ethics_note": "Avoid instructions that could cause injury, dizziness or eye strain.",
+    "evidence": "O",
+    "evidence_note": "Memory research on the enactment effect finds performed actions are remembered better than heard or read ones; effects on watch time are untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-016",
+    "name": "Wrong Tool, Right Job",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "text"
+    ],
+    "structure": "[TASK] with [UNEXPECTED EVERYDAY OBJECT INSTEAD OF THE USUAL TOOL]. [DEMONSTRATION], then [CLEAN RESULT].",
+    "explanation": "Pairing a task with an object that seems wrong for it creates an incongruity the viewer wants resolved: will it actually work? The demonstration answers at once, and if it works the viewer gains a tip that feels clever because it reuses something they already own.",
+    "mechanisms": [
+      "expectation-violation",
+      "utility",
+      "novelty",
+      "concreteness"
+    ],
+    "example": "Slicing a soft cheesecake with unflavoured dental floss pulled taut: eight clean wedges, no crumbs dragged across the top.",
+    "first_frame": "A whole white cheesecake on a cake stand, a strand of dental floss held taut between two hands just above its surface.",
+    "categories": [
+      "tutorials",
+      "product-demo",
+      "entertainment",
+      "education"
+    ],
+    "strengths": [
+      "The odd pairing is surprising in a single frame",
+      "Practical payoff using things viewers already own",
+      "Easy to verify, so good tips spread"
+    ],
+    "weaknesses": [
+      "Associated with fake 'life hack' videos, so viewers are sceptical",
+      "Many substitutes are worse than the normal tool",
+      "Unsafe substitutions (electrical, chemical) can hurt people"
+    ],
+    "common_mistakes": [
+      "A hack that only works in a staged setup",
+      "No comparison with the normal tool, so the benefit is unclear",
+      "Ignoring safety or damage risks"
+    ],
+    "variations": [
+      "Head to head: the odd tool vs the proper tool on the same task",
+      "Chain: one odd object used for three tasks",
+      "Honest fail: a popular hack tried on camera and failing"
+    ],
+    "payoff_requirement": "Complete the task in real time with the substitute, compare the result with the usual method, and note any limits before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only show hacks that work as shown without hidden help, warn about safety and damage risks, and never present dangerous substitutions.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "DEM-017",
+    "name": "Setup Before The Release",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "audio",
+      "text"
+    ],
+    "structure": "[ELABORATE SETUP SHOWN IN FULL, STILL] with text '[SETUP TIME] to build, [RUN TIME] to run.' [TRIGGER], then [CHAIN REACTION OR RELEASE].",
+    "explanation": "Showing a complex, primed setup before anything moves makes the viewer anticipate the release, and the gap between hours of building and seconds of running raises the stakes because one failure wastes it all. The trigger is a clear, visible point to wait for.",
+    "mechanisms": [
+      "anticipation",
+      "stakes",
+      "visual-salience",
+      "specificity"
+    ],
+    "example": "2,400 dominoes across my kitchen and hallway. Text: '9 hours to build, 41 seconds to fall.' The cat is in the next room.",
+    "first_frame": "Wide shot of a kitchen floor covered in coloured domino lines curving under a table and into a hallway, one finger hovering at the first domino.",
+    "categories": [
+      "entertainment",
+      "experiments",
+      "challenges",
+      "science"
+    ],
+    "strengths": [
+      "Anticipation builds before the action starts",
+      "The release is a satisfying, loopable payoff",
+      "The build time supplies a story of effort for free"
+    ],
+    "weaknesses": [
+      "Huge preparation for a short payoff",
+      "A failure mid-run can waste the take (though it can become content)",
+      "If the setup isn't visually clear, viewers don't know what to anticipate"
+    ],
+    "common_mistakes": [
+      "Hiding cuts in the run while implying one continuous take",
+      "Lingering on the setup too long before the trigger",
+      "A camera position that can't follow the whole run"
+    ],
+    "variations": [
+      "Chain-reaction machine where each step triggers the next",
+      "Loaded launch: a catapult or bottle rocket shown primed before firing",
+      "Fail and rebuild: the run stops at step 14 and the fix is the second act"
+    ],
+    "payoff_requirement": "Trigger the release within 3-5 seconds and show the entire run, preferably uncut; disclose any cuts.",
+    "ethics_risk": "low",
+    "ethics_note": "Disclose hidden cuts or multiple takes when presenting a run as continuous.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "DEM-018",
+    "name": "See-Through Mechanism",
+    "family": "demonstration",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken"
+    ],
+    "structure": "This is a [CLEAR, CUTAWAY OR OPEN-CASE] version of [EVERYDAY MECHANISM]. Watch what happens inside when I [OPERATE IT].",
+    "explanation": "Everyday mechanisms are black boxes; a transparent or cutaway version shows the hidden parts moving as the viewer watches, so 'how does it work?' is answered by seeing rather than by explanation. The motion of internal parts is engaging on its own, which carries the viewer through the explanation.",
+    "mechanisms": [
+      "information-gap",
+      "utility",
+      "motion-salience",
+      "concreteness"
+    ],
+    "example": "This is a clear acrylic pin-tumbler lock. Wrong key: the pins sit at different heights. Right key: every pin lines up at the shear line and the cylinder turns.",
+    "first_frame": "Close-up of a transparent acrylic lock cylinder held between two fingers, its brass and red pins visible inside, a key about to enter.",
+    "categories": [
+      "education",
+      "science",
+      "technology",
+      "product-demo"
+    ],
+    "strengths": [
+      "Answers 'how does it work?' visually, which is memorable",
+      "Moving internal parts are inherently watchable",
+      "Works for locks, engines, cisterns, watches, pumps and joints"
+    ],
+    "weaknesses": [
+      "Needs a transparent model, a cutaway or an animation",
+      "Complex mechanisms need narration and slow pacing",
+      "Viewers may want to see the real thing, not a model"
+    ],
+    "common_mistakes": [
+      "Operating it too fast for viewers to follow the parts",
+      "Not pointing at the key component at the key moment",
+      "Animations simplified to the point of being wrong"
+    ],
+    "variations": [
+      "Cutaway of a real object (a sawn-open tap or shock absorber)",
+      "Clear container showing a hidden process (a toilet cistern refilling)",
+      "Exploded animation that reassembles into the real object"
+    ],
+    "payoff_requirement": "Operate the mechanism at a speed viewers can follow, highlight the decisive moment (the click, the release), and connect it to the real-world version before the end.",
+    "ethics_risk": "low",
+    "ethics_note": "Explain how a mechanism works without turning lock demos into instructions for defeating locks you don't own.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-001",
+    "name": "In Medias Res Crisis",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[LINE OR SHOT FROM THE MOST TENSE MOMENT OF THE STORY]. [TIME] earlier, [ORDINARY STARTING SITUATION].",
+    "explanation": "The story starts at its point of highest tension and then jumps back, so the viewer gets a crisis without context and wants both the outcome and how it came to this. The flashback is tolerated, even welcomed, because the viewer now knows where it leads.",
+    "mechanisms": [
+      "narrative-transportation",
+      "anticipation",
+      "information-gap",
+      "stakes"
+    ],
+    "example": "The ferry was pulling away from the dock in Split, and my passport was in the back of a taxi heading to the airport. Six hours earlier, I'd been very proud of my itinerary.",
+    "first_frame": "Handheld shot from a dock of a white ferry pulling away, the gap of water widening, a backpack strap visible at the bottom of the frame.",
+    "categories": [
+      "storytelling",
+      "entertainment",
+      "comedy",
+      "documentary"
+    ],
+    "strengths": [
+      "Stakes are set in the first sentence",
+      "The flashback has a clear destination, which keeps the middle moving",
+      "Works with talking-head narration plus one illustrative shot"
+    ],
+    "weaknesses": [
+      "The crisis must be genuinely tense; a mild one sets a weak bar",
+      "Two timelines can confuse viewers in very short videos",
+      "A slow flashback loses viewers before the story returns to the crisis"
+    ],
+    "common_mistakes": [
+      "A flashback that drifts into backstory unrelated to the crisis",
+      "Never returning to the opening moment",
+      "Spending too long on the 'earlier' setup before re-escalating"
+    ],
+    "variations": [
+      "Freeze on the crisis with 'Let me explain how I got here'",
+      "Crisis delivered as a single line of dialogue, then rewind",
+      "Crisis shown from another person's view first, then the narrator's version"
+    ],
+    "payoff_requirement": "Return to the opening moment by about two-thirds of the runtime and resolve it clearly before the final 3 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't invent or inflate the crisis; label dramatised or reenacted scenes.",
+    "evidence": "M",
+    "evidence_note": "Structural-affect theory of stories (Brewer & Lichtenstein 1982) links the order in which events are told to suspense and curiosity, studied with written stories; not tested on short-form video.",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "STY-002",
+    "name": "Small Cause, Big Consequence",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[TRIVIAL, SPECIFIC ACTION OR ACCIDENT] is the reason [MAJOR, UNEXPECTED OUTCOME IN MY LIFE].",
+    "explanation": "The ending is given up front, but the chain of events from a trivial start to a big outcome is missing, and that missing chain is the hook. The more mundane the cause and the larger the consequence, the bigger the gap the viewer wants filled.",
+    "mechanisms": [
+      "information-gap",
+      "contrast",
+      "narrative-transportation",
+      "specificity"
+    ],
+    "example": "Leaving my umbrella on a tram in Lisbon in 2019 is the reason I now speak Portuguese and teach it online.",
+    "first_frame": "The narrator on a sunny Lisbon street holding a battered black umbrella toward the camera as a yellow tram passes behind.",
+    "categories": [
+      "storytelling",
+      "entertainment",
+      "motivation",
+      "comedy"
+    ],
+    "strengths": [
+      "One sentence holds a complete promise: the start and the end",
+      "The chain of events gives the body its structure",
+      "Easy to source from real life; most people have a turning point like this"
+    ],
+    "weaknesses": [
+      "Every link in the chain must genuinely connect",
+      "Viewers disengage if the outcome sounds like a humblebrag",
+      "Long chains are hard to follow in 30 seconds"
+    ],
+    "common_mistakes": [
+      "Skipping links, so the chain feels contrived",
+      "A cause that wasn't actually trivial (it was a plan)",
+      "Reaching the turning point too late, after the viewer has lost the thread"
+    ],
+    "variations": [
+      "Historical: '[SMALL EVENT] is why [WORLD OUTCOME]'",
+      "Loss version: '[TINY MISTAKE] cost me [BIG LOSS]'",
+      "Photo chain: the links shown as 3-5 quick photos, one per beat"
+    ],
+    "payoff_requirement": "Walk through every link from cause to outcome in order, so the final beat lands on the outcome stated in the hook within the last 5 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Keep the chain true: don't compress or invent links to make the story neater, and don't present luck as a repeatable method.",
+    "evidence": "M",
+    "evidence_note": "Telling an outcome before its causes is the 'curiosity' ordering in structural-affect theory (Brewer & Lichtenstein 1982), studied with written stories; not tested on short-form video.",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-003",
+    "name": "Withheld Truth Confession",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual"
+    ],
+    "structure": "For [TIME], I [HID OR PRETENDED SOMETHING SPECIFIC]. [WHAT CHANGED] made me stop.",
+    "explanation": "A confession reveals that the narrator has been hiding something, which signals intimacy and risk; viewers lean in because disclosures feel like privileged access. The length of the concealment and the trigger for coming clean promise a story with a turning point.",
+    "mechanisms": [
+      "narrative-transportation",
+      "emotional-arousal",
+      "stakes",
+      "information-gap"
+    ],
+    "example": "For two years, the 'homemade' pies at my café came from a supermarket freezer. A nine-year-old customer's question made me stop.",
+    "first_frame": "A café owner in an apron behind a counter, looking straight into the camera, a glass case of pies beside her.",
+    "categories": [
+      "storytelling",
+      "business",
+      "commentary",
+      "motivation"
+    ],
+    "strengths": [
+      "Vulnerability builds trust and connection quickly",
+      "A specific, surprising admission stops the scroll",
+      "Comments fill with viewers sharing their own versions"
+    ],
+    "weaknesses": [
+      "A real confession can harm the creator's reputation or business",
+      "Fake confessions are common, so audiences are wary",
+      "Some confessions implicate people who didn't consent"
+    ],
+    "common_mistakes": [
+      "Inventing or inflating a confession for reach",
+      "A trivial admission dressed in dramatic framing",
+      "Oversharing about partners, employers or friends"
+    ],
+    "variations": [
+      "Professional: 'I used to tell every client [WRONG ADVICE]'",
+      "Comic: a harmless habit admitted with total seriousness",
+      "Late admission: the story first, the confession revealed at the end"
+    ],
+    "payoff_requirement": "Explain why the secret was kept, what triggered the admission and what happened afterwards, all in this video.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only confess true things, never fabricate confessions for reach, and don't reveal other people's private information without consent.",
+    "evidence": "O",
+    "evidence_note": "A meta-analysis found people tend to like those who disclose to them (Collins & Miller 1994, Psychological Bulletin), in face-to-face settings; not tested for video hooks.",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "STY-004",
+    "name": "Quoted Line Cold Open",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'[STRIKING LINE SOMEONE SAID TO ME, VERBATIM]', said [WHO], [WHEN AND WHERE], about [WHAT].",
+    "explanation": "The video opens with another person's words out of context, which creates a character and a relationship in one sentence and invites the viewer to work out what prompted it. A quoted line brings a voice different from the narrator's, adding conflict or warmth that plain narration lacks.",
+    "mechanisms": [
+      "information-gap",
+      "conflict",
+      "narrative-transportation",
+      "specificity"
+    ],
+    "example": "'Your bread is fine. But it is not bread.' That's what an 80-year-old baker in Lyon said about the sourdough I'd spent a year perfecting.",
+    "first_frame": "The quote in large serif type over a close-up of a crusty sourdough loaf on a floury bakery counter.",
+    "categories": [
+      "storytelling",
+      "entertainment",
+      "comedy",
+      "motivation"
+    ],
+    "strengths": [
+      "A strong quote is short, shareable and readable on mute",
+      "Introduces a second character instantly",
+      "The line often doubles as the title and cover text"
+    ],
+    "weaknesses": [
+      "Needs a genuinely memorable real line",
+      "Out-of-context quotes can misrepresent the speaker",
+      "If the context is duller than the quote, the story deflates"
+    ],
+    "common_mistakes": [
+      "Paraphrasing the line into blandness",
+      "Inventing a quote and attributing it to a real person",
+      "Taking too long to say who said it and why"
+    ],
+    "variations": [
+      "The narrator's own line: 'The worst thing I ever said to a customer was...'",
+      "Two quotes in conflict: what one person said vs what another said",
+      "The quote repeated at the end with a new meaning"
+    ],
+    "payoff_requirement": "Give the full context of the line by the midpoint, show what happened as a result, and ideally return to the quote at the end with new meaning.",
+    "ethics_risk": "medium",
+    "ethics_note": "Quote accurately, never attribute invented lines to real people, and don't identify private individuals unflatteringly without consent.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-005",
+    "name": "Character Quirk Portrait",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[NAMED PERSON WITH AGE OR ROLE] has [SPECIFIC, UNUSUAL HABIT OR TRAIT] for [DURATION OR FREQUENCY], including [EXTREME INSTANCE].",
+    "explanation": "A vivid, specific trait creates a character the viewer wants to understand, and the extreme instance proves the trait is real while pushing it into surprising territory. Names and numbers make the portrait feel true rather than invented, and the trait raises an obvious 'why?'.",
+    "mechanisms": [
+      "narrative-transportation",
+      "novelty",
+      "specificity",
+      "information-gap"
+    ],
+    "example": "My neighbour Ruth, 84, has swum in the North Sea every morning since 1979, including the January morning there was ice on the beach.",
+    "first_frame": "An elderly woman in a red swimming cap walking into grey waves at dawn, frost visible on the sand in the foreground.",
+    "categories": [
+      "storytelling",
+      "documentary",
+      "entertainment",
+      "motivation"
+    ],
+    "strengths": [
+      "Memorable characters are what people retell",
+      "Needs little footage: one shot of the person plus narration",
+      "Opens a natural question about the person's motive"
+    ],
+    "weaknesses": [
+      "Needs the real person's consent and goodwill",
+      "Can tip into mocking an unusual person",
+      "If the motive behind the habit is dull, the payoff disappoints"
+    ],
+    "common_mistakes": [
+      "A vague trait ('she's really dedicated') instead of a specific one",
+      "Filming the person without their knowledge",
+      "Never explaining the motive behind the habit"
+    ],
+    "variations": [
+      "Self-portrait: the narrator's own odd habit described in the third person",
+      "Animal character: a pet or wild animal with a fixed strange routine",
+      "Place as character: a café that has done one odd thing every day for decades"
+    ],
+    "payoff_requirement": "Reveal why the person does it (in their own words if possible) by the midpoint, and end on a moment that shows who they are, not just what they do.",
+    "ethics_risk": "medium",
+    "ethics_note": "Get the person's consent, portray them respectfully, and don't exaggerate their habits for laughs.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-006",
+    "name": "Dated Historical Moment",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "On [DATE], in [PLACE], [SPECIFIC PERSON OR GROUP] [DID OR EXPERIENCED UNEXPECTED THING].",
+    "explanation": "A precise date and place work like a documentary title card that signals a true story, and an unexpected event in the same sentence makes history feel immediate. The specificity adds credibility, and the strangeness of the event creates the need for context.",
+    "mechanisms": [
+      "narrative-transportation",
+      "specificity",
+      "novelty",
+      "expectation-violation"
+    ],
+    "example": "On 15 January 1919, in Boston's North End, a huge storage tank burst and a wave of molasses swept through the streets.",
+    "first_frame": "A black-and-white archival photograph of a collapsed steel tank and wrecked buildings, with the text '15 January 1919, Boston'.",
+    "categories": [
+      "history",
+      "storytelling",
+      "documentary",
+      "facts-trivia",
+      "education"
+    ],
+    "strengths": [
+      "Date-and-place framing signals a true story",
+      "Archival images make strong first frames",
+      "History micro-stories stay relevant for years"
+    ],
+    "weaknesses": [
+      "Well-known events need a fresh angle",
+      "Needs careful fact-checking; myths spread easily",
+      "Archival material may be low-resolution or under copyright"
+    ],
+    "common_mistakes": [
+      "Repeating popular myths or exaggerated figures without checking sources",
+      "Opening with background ('In the early 1900s...') before the event",
+      "Using AI-generated 'archival' images without labelling them"
+    ],
+    "variations": [
+      "Present-day anchor: the same location today, then the date",
+      "Minute-level timestamp: 'At 12:40 p.m. ...'",
+      "Anniversary: 'Exactly [N] years ago today...'"
+    ],
+    "payoff_requirement": "Explain what happened, why, and what changed afterwards, with sources in the caption or a pinned comment, before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Check facts against reliable sources, label reenactments and AI-generated images, and treat disaster victims with respect.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "STY-007",
+    "name": "Goal, Obstacle, Deadline",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "I had [TIME LEFT] to [CONCRETE GOAL], and [OBSTACLE THAT JUST APPEARED].",
+    "explanation": "One sentence sets up a goal, a clock and a problem, the basic engine of plot. The viewer immediately wants to know whether the narrator makes it, and the deadline tells them the payoff won't be far away.",
+    "mechanisms": [
+      "stakes",
+      "anticipation",
+      "conflict",
+      "narrative-transportation"
+    ],
+    "example": "I had 25 minutes until my girlfriend's parents arrived for dinner, and I'd just dropped the whole salmon on the kitchen floor.",
+    "first_frame": "A whole cooked salmon fillet face-down on a tiled kitchen floor beside a dropped baking tray, a kitchen timer reading 25:00 on the counter.",
+    "categories": [
+      "storytelling",
+      "comedy",
+      "entertainment"
+    ],
+    "strengths": [
+      "The most compact way to set stakes",
+      "Fits almost any real-life story",
+      "Viewers root for or against the narrator, which drives comments"
+    ],
+    "weaknesses": [
+      "The stakes must be real enough to care about",
+      "A predictable outcome removes the tension",
+      "A long explanation of the goal kills the momentum"
+    ],
+    "common_mistakes": [
+      "Giving away the outcome in the caption",
+      "Low stakes framed as high drama",
+      "Losing track of the clock, so the deadline stops mattering"
+    ],
+    "variations": [
+      "Dilemma: 'I had [TIME] to choose between [A] and [B]'",
+      "On-screen countdown that runs through the whole story",
+      "Third person: 'My dad had 10 minutes to...'"
+    ],
+    "payoff_requirement": "Keep the clock visible or mentioned through the story, and reveal clearly whether the goal was met, and how, before the final 3 seconds.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-008",
+    "name": "Message Thread Story",
+    "family": "story",
+    "modalities": [
+      "text",
+      "visual",
+      "audio"
+    ],
+    "structure": "[SCREEN RECORDING OF A MESSAGE THREAD, FIRST MESSAGES VISIBLE] with caption: 'This is how [RELATIONSHIP] told me [EVENT].'",
+    "explanation": "The story is told through messages appearing one by one, a format every viewer reads fluently and associates with private, unfiltered talk. Each new message is a small cliffhanger, and the feeling of reading someone else's chat adds pull.",
+    "mechanisms": [
+      "information-gap",
+      "narrative-transportation",
+      "anticipation",
+      "humor"
+    ],
+    "example": "Mum, 7:02 a.m.: 'did you take the turkey out of the freezer'. 7:02: 'the turkey'. 7:03: 'answer me'. Caption: 'This is how Christmas Eve started.'",
+    "first_frame": "A phone screen recording of a chat with a contact named 'Mum', three grey message bubbles timestamped 7:02-7:03 and no replies yet.",
+    "categories": [
+      "storytelling",
+      "comedy",
+      "entertainment",
+      "fiction"
+    ],
+    "strengths": [
+      "Readable on mute; the format is the visual",
+      "Timestamps supply built-in pacing",
+      "Cheap to make and universally understood"
+    ],
+    "weaknesses": [
+      "Strongly associated with fabricated drama, so trust is low",
+      "Real people's messages raise privacy problems",
+      "Text-only visuals get monotonous after about 30 seconds"
+    ],
+    "common_mistakes": [
+      "Fabricating threads and presenting them as real",
+      "Leaving names, numbers or profile photos of real people visible",
+      "Revealing messages too fast to read"
+    ],
+    "variations": [
+      "Labelled fiction: an invented thread between two historical figures",
+      "Voiced thread: the creator performs both sides aloud",
+      "Email thread for workplace stories"
+    ],
+    "payoff_requirement": "Reveal the thread at a readable pace (1-2 seconds per short message) and reach the resolution of the event in the thread or in narration before the end.",
+    "ethics_risk": "high",
+    "ethics_note": "This format is widely used for fake drama. Use real messages with consent and redact personal details, or label the thread clearly as fiction or a reenactment.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "STY-009",
+    "name": "Eyewitness Just Now",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual"
+    ],
+    "structure": "I just watched [SPECIFIC PERSON OR CREATURE] [DO SOMETHING UNEXPECTED] at [SPECIFIC PLACE], and [MY REACTION OR WHAT FOLLOWED].",
+    "explanation": "The narrator speaks as a fresh witness, so the story carries urgency and the feel of news from a friend. 'Just' implies they're still processing it, which makes the telling energetic and the viewer curious about what was seen.",
+    "mechanisms": [
+      "novelty",
+      "narrative-transportation",
+      "emotional-arousal",
+      "specificity"
+    ],
+    "example": "I just watched a seagull on Brighton pier open a bag of chips with its feet, share half with another gull, then steal them back.",
+    "first_frame": "The narrator in a windbreaker on a seaside pier, talking to a front-facing camera, gulls circling over the railing behind her.",
+    "categories": [
+      "storytelling",
+      "comedy",
+      "entertainment"
+    ],
+    "strengths": [
+      "Urgency and energy make small events gripping",
+      "Low production: talk to camera at the scene",
+      "Feels authentic because it's immediate"
+    ],
+    "weaknesses": [
+      "Without footage of the event, viewers have to take the narrator's word",
+      "Excitement tempts exaggeration",
+      "Stories about strangers raise privacy issues"
+    ],
+    "common_mistakes": [
+      "Describing or filming strangers in an identifiable, mocking way",
+      "Taking too long to say what was seen",
+      "Calling an old event 'just now' to fake freshness"
+    ],
+    "variations": [
+      "With footage: the clip of the event cut in after the first line",
+      "Calmer retelling: 'Yesterday at work I watched...'",
+      "Second witness: someone else who saw it adds their version"
+    ],
+    "payoff_requirement": "Describe the event fully in the first half, show footage if any exists, and end on what happened next or why it mattered.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't identify or ridicule strangers, don't stage 'witnessed' events, and say when you're retelling something later rather than live.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "STY-010",
+    "name": "Two-Role Reenactment",
+    "family": "story",
+    "modalities": [
+      "visual",
+      "spoken",
+      "movement"
+    ],
+    "structure": "Me vs [OTHER PERSON OR ROLE], reenacted: [CREATOR PLAYS BOTH SIDES, SWITCHING POSITION OR PROP FOR EACH ROLE], opening on '[FIRST LINE OF THE CONFLICT]'.",
+    "explanation": "The creator acts out a real exchange by playing both characters, cutting between them with a simple costume or position change. Dialogue is the most natural form of conflict, and seeing two characters face off (even played by one person) makes a scene rather than a summary, which draws viewers in faster than narration.",
+    "mechanisms": [
+      "conflict",
+      "narrative-transportation",
+      "humor",
+      "self-relevance"
+    ],
+    "example": "Me vs the car salesman, reenacted. Salesman, in a blazer: 'What would it take to get you in this car today?' Me, in a hoodie: 'Your out-the-door price, in writing.'",
+    "first_frame": "The creator in a navy blazer leaning on a car door in a garage, mid-sentence, looking just off camera to the right.",
+    "categories": [
+      "storytelling",
+      "comedy",
+      "business",
+      "entertainment"
+    ],
+    "strengths": [
+      "Turns a story into a scene, which is more engaging than summary",
+      "Needs only one person and two simple props",
+      "Teaches through dialogue (negotiation, customer service) without lecturing"
+    ],
+    "weaknesses": [
+      "Needs basic acting and clear role markers",
+      "Easily becomes a caricature of a real person or group",
+      "Common in comedy niches, so it needs specific content to stand out"
+    ],
+    "common_mistakes": [
+      "Role markers so subtle viewers lose track of who is speaking",
+      "Strawmanning the other side so the narrator always wins",
+      "Lines too long for quick back-and-forth cuts"
+    ],
+    "variations": [
+      "Inner voice: the narrator vs their own doubts",
+      "Historical: two figures' real recorded words, performed",
+      "Replay: the conversation as it happened, then as it should have gone"
+    ],
+    "payoff_requirement": "Reach the resolution of the exchange (who got what) within the reenactment, and make clear what really happened and what was dramatised.",
+    "ethics_risk": "medium",
+    "ethics_note": "Label it a reenactment, keep the gist of what was really said, and avoid demeaning caricatures of identifiable people or groups.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-011",
+    "name": "Object As Story Anchor",
+    "family": "story",
+    "modalities": [
+      "visual",
+      "spoken"
+    ],
+    "structure": "[SPECIFIC WORN OBJECT HELD TO CAMERA]. This [OBJECT] [SAVED, COST, CARRIED OR CHANGED] [SPECIFIC OUTCOME].",
+    "explanation": "A physical object in frame 1 gives the viewer something concrete to look at, and the claim attached to it gives an ordinary thing a hidden history. The object becomes a symbol the viewer holds onto through the story, and its visible wear hints at the events to come.",
+    "mechanisms": [
+      "concreteness",
+      "information-gap",
+      "narrative-transportation",
+      "visual-salience"
+    ],
+    "example": "This cracked Game Boy got me through 11 days in a hospital bed when I was nine, and it's the reason I work on a children's ward today.",
+    "first_frame": "A hand holding a scratched grey handheld games console with a crack across its screen, window light behind it.",
+    "categories": [
+      "storytelling",
+      "gaming",
+      "documentary",
+      "history"
+    ],
+    "strengths": [
+      "A concrete visual anchor for a talking-head story",
+      "Objects carry emotional weight without explanation",
+      "The object can return at the end as a closing image"
+    ],
+    "weaknesses": [
+      "The object needs visible character (wear, damage, age)",
+      "Sentimental framing feels manipulative if overplayed",
+      "Weak for stories not tied to a thing"
+    ],
+    "common_mistakes": [
+      "A generic, new-looking object",
+      "Not showing the object again at the end",
+      "A claim about the object that the story doesn't back up"
+    ],
+    "variations": [
+      "Place as anchor: standing on the exact spot where it happened",
+      "Photo as anchor: an old print held to camera",
+      "Three objects, three chapters of one story"
+    ],
+    "payoff_requirement": "Show how the object connects to the claimed outcome, show it in close-up at the key moment, and end on the object again.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "STY-012",
+    "name": "Confidently Wrong Reversal",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "I was certain [SPECIFIC BELIEF OR PREDICTION]. I told [WHO]. [TIME] later, [EVENT THAT PROVED ME WRONG].",
+    "explanation": "The narrator sets up their own confident belief and flags its collapse, so the viewer anticipates a reversal and wants to see how it happened. Stories of being wrong are disarming, and the reversal teaches something without the narrator posing as an authority.",
+    "mechanisms": [
+      "expectation-violation",
+      "narrative-transportation",
+      "humor",
+      "identity"
+    ],
+    "example": "I told my whole team the new ticketing system would be dead in a week. I put it in writing. Three weeks later I was asking the person who built it for a job.",
+    "first_frame": "The narrator at a desk holding up a printed email with one sentence highlighted in yellow, looking sheepishly at the camera.",
+    "categories": [
+      "storytelling",
+      "business",
+      "comedy",
+      "motivation"
+    ],
+    "strengths": [
+      "Humility builds trust and likeability",
+      "The reversal is a built-in plot twist",
+      "Carries a lesson without lecturing"
+    ],
+    "weaknesses": [
+      "The original belief must be one viewers might share, or there's no tension",
+      "Reads as false modesty if the 'mistake' is a humblebrag",
+      "Needs a clear moment of realisation"
+    ],
+    "common_mistakes": [
+      "Revealing what proved them wrong in the first sentence",
+      "A belief nobody actually holds",
+      "Skipping the moment of realisation, which is the emotional centre"
+    ],
+    "variations": [
+      "Dated prediction: a screenshot of the old post, then reality",
+      "Relationship: 'I was sure [PERSON] couldn't stand me...'",
+      "Expert: 'Ten years as a [JOB], and I was wrong about [X]'"
+    ],
+    "payoff_requirement": "Show the moment the narrator realised they were wrong, explain why the belief failed, and end with what they think now.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-013",
+    "name": "Escalation Ladder Opening",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "First, [SMALL PROBLEM]. Then [BIGGER PROBLEM]. Then [ABSURD OR WORST PROBLEM].",
+    "explanation": "Three beats of rising trouble in quick succession set a rhythm the viewer can feel, and the third beat breaks the expected scale, which produces surprise or laughter. The climb implies the story will reach a breaking point, so the viewer stays for the peak and the resolution.",
+    "mechanisms": [
+      "anticipation",
+      "expectation-violation",
+      "humor",
+      "narrative-transportation"
+    ],
+    "example": "First the tent pole snapped. Then the rain started. Then, at 2 a.m., a cow walked straight through our campsite.",
+    "first_frame": "A collapsed orange tent on a dark, rainy hillside lit by a headlamp, a snapped pole poking out of the fabric.",
+    "categories": [
+      "storytelling",
+      "comedy",
+      "entertainment"
+    ],
+    "strengths": [
+      "The rhythm of three is easy to follow and remember",
+      "Each beat resets attention",
+      "Works for comic and serious stories"
+    ],
+    "weaknesses": [
+      "The third beat must clearly top the second or the rhythm collapses",
+      "Can become a list of complaints without an arc",
+      "'Worst day ever' framing is overused"
+    ],
+    "common_mistakes": [
+      "Beats of equal size, so nothing escalates",
+      "Too many beats before the story actually starts",
+      "No turn or resolution after the ladder"
+    ],
+    "variations": [
+      "Upward ladder: three increasingly lucky breaks",
+      "Photo ladder: three pictures, each worse than the last",
+      "Ladder then reversal: the worst beat turns out to save the day"
+    ],
+    "payoff_requirement": "After the ladder, tell what happened at the peak and how it resolved, with a final turn or reflection before the last 3 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't add invented beats to make the ladder climb; if a beat is exaggerated for comedy, the tone should make that obvious.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-014",
+    "name": "Non-Human Narrator",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "audio"
+    ],
+    "structure": "I'm [OBJECT, ANIMAL OR PLACE], [AGE OR DISTINGUISHING DETAIL]. I've [STRING OF PAST EVENTS], and as of [RECENT DATE], [CURRENT SITUATION].",
+    "explanation": "Giving a voice to something that can't speak is an immediate novelty, and first-person narration lets a long history be told in a few lines. The shift in perspective turns facts (history, journeys, how things work) into a character arc.",
+    "mechanisms": [
+      "novelty",
+      "narrative-transportation",
+      "humor",
+      "expectation-violation"
+    ],
+    "example": "I'm a 1964 upright piano. I've lived in a church, a pub and a primary school, and as of Tuesday, I'm in a skip outside a flat in Leeds.",
+    "first_frame": "A battered upright piano standing in a builder's skip on a rainy street, its lid open and a few keys missing.",
+    "categories": [
+      "fiction",
+      "storytelling",
+      "history",
+      "comedy",
+      "education"
+    ],
+    "strengths": [
+      "A fresh perspective makes familiar topics feel new",
+      "Delivers facts as narrative",
+      "Works for history, science (a water molecule) and product stories"
+    ],
+    "weaknesses": [
+      "Feels gimmicky or childish if the writing is weak",
+      "Needs a distinct voice and a good performance",
+      "Easy to blur fact and fiction"
+    ],
+    "common_mistakes": [
+      "Opening with 'Hi, I'm a piano' and no hook in the life events",
+      "Mixing real history with invented events without signalling which is which",
+      "A voice too cartoonish for the topic"
+    ],
+    "variations": [
+      "Animal narrator for wildlife facts",
+      "Building narrator recalling who has lived inside it",
+      "Product narrator: a pair of running shoes recounting their last 800 km"
+    ],
+    "payoff_requirement": "Bring the narrator's story to a clear present-day point or fate by the end, and signal which parts are fact and which are imagined.",
+    "ethics_risk": "low",
+    "ethics_note": "Label invented elements when mixing them with real history or science.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-015",
+    "name": "Primary Source Reading",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[REAL DOCUMENT OR RECORDING ON SCREEN]. '[FIRST STRIKING LINE, READ ALOUD]', written by [WHO], [WHEN], [CIRCUMSTANCE].",
+    "explanation": "The story is carried by the actual words of someone who lived it, read from a visible letter, diary, logbook or voicemail. A primary source brings authenticity and an intimate voice, and a first line chosen for surprise or emotion opens a gap that the rest of the document and its context fill.",
+    "mechanisms": [
+      "narrative-transportation",
+      "authority",
+      "emotional-arousal",
+      "concreteness"
+    ],
+    "example": "'Dear Mother, the tea here is worse than the shelling.' A letter from a 19-year-old soldier, dated May 1916, that I found inside a second-hand book I bought for £2.",
+    "first_frame": "Close-up of a folded, yellowed letter in faded pencil handwriting lying in the open pages of an old hardback.",
+    "categories": [
+      "history",
+      "storytelling",
+      "documentary",
+      "education"
+    ],
+    "strengths": [
+      "Authentic voices are emotionally powerful",
+      "The document is both a strong visual and proof of the story",
+      "Rich material for history, family and workplace stories"
+    ],
+    "weaknesses": [
+      "Needs access to genuine documents",
+      "Recent material raises copyright and privacy issues",
+      "Old handwriting or language needs on-screen transcription"
+    ],
+    "common_mistakes": [
+      "Presenting fabricated or AI-generated documents as real",
+      "Reading the whole document slowly instead of picking the strongest lines",
+      "Leaving out who the writer was and what happened to them"
+    ],
+    "variations": [
+      "Voicemail or recording played with a transcript",
+      "Official record: a court file, a ship's log, an old receipt",
+      "Then and now: what the writer believed vs what we know today"
+    ],
+    "payoff_requirement": "Give the document's context (who, when, what happened next), read the key lines with captions, and say where the document came from before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only present genuine documents as real; label reconstructions, check provenance, and respect the privacy of recent writers and their families.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "STY-016",
+    "name": "Antagonist Introduction",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "For [DURATION], I've been in a [WAR, FEUD OR RIVALRY] with [SPECIFIC ANTAGONIST]. [LATEST ROUND OF THE CONFLICT].",
+    "explanation": "Conflict drives most stories, and naming a specific antagonist up front tells the viewer exactly what the struggle is. An ongoing rivalry adds the pull of an unresolved contest: viewers want to know who's winning and what the next move is, and often come back for later rounds.",
+    "mechanisms": [
+      "conflict",
+      "humor",
+      "narrative-transportation",
+      "anticipation"
+    ],
+    "example": "For three summers I've been losing a war with one grey squirrel I've named Gerald. This morning he beat my new 'squirrel-proof' feeder in 40 seconds.",
+    "first_frame": "A grey squirrel hanging upside down from a cylindrical bird feeder in a back garden, cheeks full, the feeder's 'squirrel-proof' label visible.",
+    "categories": [
+      "storytelling",
+      "comedy",
+      "entertainment"
+    ],
+    "strengths": [
+      "Clear conflict in one line",
+      "Antagonists become recurring characters",
+      "Low-stakes rivalries are funny and safe"
+    ],
+    "weaknesses": [
+      "Human antagonists risk harassment and defamation",
+      "The conflict must evolve or it repeats",
+      "Needs footage of the antagonist to be convincing"
+    ],
+    "common_mistakes": [
+      "Targeting an identifiable real person (a neighbour, an ex) and inviting pile-ons",
+      "Staging conflict that didn't happen",
+      "No round-by-round progress, so the rivalry has no story"
+    ],
+    "variations": [
+      "Object antagonist: the office printer, a door that never latches",
+      "Self as antagonist: me vs my 6 a.m. alarm",
+      "Nature antagonist: a garden pest, the wind, the hill on my commute"
+    ],
+    "payoff_requirement": "Show the latest round with footage or clear narration and a result (who won this round), then close with the next move or a truce.",
+    "ethics_risk": "medium",
+    "ethics_note": "Keep human antagonists anonymous and the conflict real; don't stage feuds or encourage viewers to target anyone.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "STY-017",
+    "name": "Overlooked Person In Famous Event",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[FAMOUS EVENT THE VIEWER KNOWS]. Standing [WHERE], [SPECIFIC LESSER-KNOWN PERSON] was [THEIR ROLE IN THE MOMENT].",
+    "explanation": "The viewer already knows the main event, so the story starts with recognition, and then the frame shifts to someone at its edge. The familiar anchor removes the need for setup, and the new perspective hands viewers a fresh fact about something they thought they knew.",
+    "mechanisms": [
+      "novelty",
+      "narrative-transportation",
+      "expectation-violation",
+      "specificity"
+    ],
+    "example": "The Wright brothers' first powered flight at Kitty Hawk, 1903. Standing behind the camera was John T. Daniels, a crewman from the nearby lifesaving station, who squeezed the shutter for the famous photo.",
+    "first_frame": "The famous black-and-white photograph of the 1903 Wright Flyer lifting off the sand, with an arrow at the bottom edge and the text 'the man who took this'.",
+    "categories": [
+      "history",
+      "storytelling",
+      "documentary",
+      "facts-trivia",
+      "education"
+    ],
+    "strengths": [
+      "Recognising the famous event hooks instantly",
+      "A fresh angle on overexposed topics",
+      "Opens a series: one overlooked person per event"
+    ],
+    "weaknesses": [
+      "Relies on the viewer knowing the main event",
+      "Minor figures often have thin or unreliable sources",
+      "Can drift into myth and anecdote"
+    ],
+    "common_mistakes": [
+      "Repeating unverified anecdotes about the minor figure as fact",
+      "Too much time on the famous event, too little on the person",
+      "Implying the minor figure was secretly the 'real hero' without evidence"
+    ],
+    "variations": [
+      "Overlooked object at a famous moment",
+      "Sport: the player who made the pass before the famous goal",
+      "Film: the crew member behind a famous scene"
+    ],
+    "payoff_requirement": "Tell the overlooked person's own story (who they were, what they did, what became of them) with sources by the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Check sources for the minor figure, say when details are uncertain, and don't invent dialogue or motives.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "STY-018",
+    "name": "Prompted Testimony",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "I asked [SPECIFIC PERSON WITH AGE, JOB AND PLACE] about [SPECIFIC MOMENT IN THEIR LIFE]. [FIRST SENTENCE OF THEIR ANSWER].",
+    "explanation": "The creator steps back and another person tells their own story on camera, bringing a new voice, face and authenticity that narration can't fake. The specific question signals the kind of story coming, and the first sentence of the answer is chosen to open a gap the rest of it fills.",
+    "mechanisms": [
+      "narrative-transportation",
+      "novelty",
+      "authority",
+      "emotional-arousal"
+    ],
+    "example": "I asked a 91-year-old barber in Naples about the strangest request in his 70 years of cutting hair. 'A man asked me to cut only the left side. He came back every week for two years.'",
+    "first_frame": "An elderly barber in a white jacket standing beside a vintage barber's chair in a small tiled shop, looking at the interviewer just off camera.",
+    "categories": [
+      "storytelling",
+      "documentary",
+      "entertainment",
+      "history"
+    ],
+    "strengths": [
+      "Real people telling real stories are highly authentic",
+      "Faces and voices of older or unusual subjects are compelling",
+      "Endless supply: everyone has a story if asked the right question"
+    ],
+    "weaknesses": [
+      "Needs willing subjects and good interviewing",
+      "Outdoor audio is often poor",
+      "Editing can distort what the person meant"
+    ],
+    "common_mistakes": [
+      "Generic questions ('tell me about your life')",
+      "Cutting the answer in a way that changes its meaning",
+      "Posting people who haven't agreed to it"
+    ],
+    "variations": [
+      "Same question to many people, one answer per video",
+      "Family: asking a grandparent about one specific day",
+      "Professional: asking someone about the hardest case of their career"
+    ],
+    "payoff_requirement": "Let the subject finish the story in their own words with captions, and include the resolution or punchline of their answer before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Get informed consent to post, don't edit answers out of context, and take extra care with vulnerable subjects.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "STY-019",
+    "name": "Unfolding Right Now",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "visual",
+      "movement"
+    ],
+    "structure": "I'm filming this because [EVENT IN PROGRESS], and [WHAT HAPPENS NEXT IS UNKNOWN EVEN TO ME]. [LIVE FOOTAGE CONTINUES UNTIL THE OUTCOME].",
+    "explanation": "The narrator doesn't know the ending yet, so the viewer shares genuine uncertainty in real time and the outcome feels unscripted. Present-tense handheld footage signals authenticity, and the open outcome holds attention until it resolves.",
+    "mechanisms": [
+      "anticipation",
+      "stakes",
+      "narrative-transportation",
+      "emotional-arousal"
+    ],
+    "example": "I'm at the finish line of my dad's first marathon. He's somewhere in the last kilometre, and his watch says he's on pace for under four hours.",
+    "first_frame": "Handheld shot over a finish-line barrier at a city marathon, runners streaming toward a gantry clock reading 3:54:10.",
+    "categories": [
+      "storytelling",
+      "sports",
+      "entertainment",
+      "documentary"
+    ],
+    "strengths": [
+      "Genuine uncertainty is engaging and hard to fake convincingly",
+      "Present-tense footage feels authentic",
+      "Emotional peaks are captured as they happen"
+    ],
+    "weaknesses": [
+      "The outcome can't be controlled; many attempts produce nothing usable",
+      "Strongly associated with staged 'live' drama",
+      "Shaky, dim footage can be hard to follow"
+    ],
+    "common_mistakes": [
+      "Staging an emergency or confrontation and presenting it as unplanned",
+      "Filming people in distress or without consent",
+      "Stopping before the outcome and teasing a 'part 2'"
+    ],
+    "variations": [
+      "Phone call made on camera to learn a result (an exam grade, a job offer)",
+      "Waiting room: an on-screen timer running until the news arrives",
+      "Two angles: the narrator's face and the event at the same time"
+    ],
+    "payoff_requirement": "Keep filming until the outcome happens and show it in the same video; if it's delayed, post a clearly marked update rather than a fake cliffhanger.",
+    "ethics_risk": "high",
+    "ethics_note": "This structure invites staged drama. Only film real, unplanned events, get consent from the people shown, never film emergencies for content, and never fake uncertainty about an outcome you already know.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "STY-020",
+    "name": "Lesson-First Story",
+    "family": "story",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "The most [EXPENSIVE, PAINFUL OR USEFUL] lesson I've learned about [TOPIC]: [LESSON IN ONE SENTENCE]. Here's how I learned it.",
+    "explanation": "The moral comes first, which tells the viewer exactly what they'll get, and the story becomes the proof. The cost word ('most expensive') adds stakes and implies a painful event, so the viewer stays for the story that earned the lesson rather than for the lesson itself.",
+    "mechanisms": [
+      "utility",
+      "stakes",
+      "narrative-transportation",
+      "information-gap"
+    ],
+    "example": "The most expensive sentence I ever wrote to a client was 'Sounds good, let's start Monday.' It cost my design studio $8,000. Here's how.",
+    "first_frame": "A laptop screen showing an email reply that reads 'Sounds good, let's start Monday!', the narrator's face faintly reflected in the screen.",
+    "categories": [
+      "storytelling",
+      "business",
+      "motivation",
+      "education"
+    ],
+    "strengths": [
+      "Pairs a value promise with a story, which appeals to both kinds of viewer",
+      "The lesson works as caption, title and takeaway",
+      "The cost figure adds stakes and specificity"
+    ],
+    "weaknesses": [
+      "Viewers who already agree with the lesson may leave",
+      "Can sound preachy",
+      "The story has to actually demonstrate the lesson"
+    ],
+    "common_mistakes": [
+      "A generic lesson ('communication matters') with no specific twist",
+      "Telling the story without the moment the cost hit",
+      "Ending with a sales pitch disguised as the lesson"
+    ],
+    "variations": [
+      "Rule version: 'I never [ACTION] anymore. Here's the day that taught me.'",
+      "Borrowed lesson: what a mentor's mistake taught me",
+      "Cost first, lesson last: only the price is given up front"
+    ],
+    "payoff_requirement": "Tell the specific story including the exact moment the cost happened, and restate the lesson in concrete, usable terms by the end.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  }
+]

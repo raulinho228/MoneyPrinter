@@ -1,0 +1,195 @@
+{
+  "_about": "Platform specs and adaptation notes used by `python -m shortform_intel platform`. Every spec has a status: 'verified' (official source seen), 'reported' (reputable press or vendor reporting of an official change, official page not opened), or 'unverified' (commonly published value we could not confirm). 'planning_value' is the conservative number the checker uses; re-verify anything that is not 'verified' before relying on it. Details and sources: research/<platform>.md.",
+  "updated": "2026-12-20",
+  "platforms": {
+    "tiktok": {
+      "name": "TikTok",
+      "research": "research/tiktok.md",
+      "specs": {
+        "max_length_s": {
+          "planning_value": 600,
+          "status": "reported",
+          "note": "10-minute in-app limit reported since Feb 2022; longer uploads (30-60 min) via TikTok Studio reported/tested but not confirmed from an official page this session.",
+          "source": "https://techcrunch.com/2022/02/28/tiktok-expands-max-video-length-to-10-minutes-up-from-3-minutes/",
+          "date": "2022-02-28"
+        },
+        "monetization_min_length_s": {
+          "planning_value": 60,
+          "status": "verified",
+          "note": "Creator Rewards Program pays only for videos over 1 minute (qualified views of 5 s+).",
+          "source": "https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program?lang=en",
+          "date": "2024-03-18"
+        },
+        "aspect_ratio": {"planning_value": "9:16", "status": "unverified", "note": "Native full-screen format; official spec page not opened.", "source": "research/tiktok.md#10-specs-table"},
+        "resolution": {"planning_value": "1080x1920", "status": "unverified", "note": "Common recommendation; official page not opened.", "source": "research/tiktok.md#10-specs-table"},
+        "caption_limit_chars": {
+          "planning_value": 2200,
+          "status": "reported",
+          "note": "In-app captions reportedly up to 4,000 characters; posting via the Content Posting API (scheduling tools) reportedly limited to 2,200. Planning value uses the lower figure.",
+          "source": "https://recurpost.com/tiktok-scheduler/tiktok-character-limits-and-hashtags/",
+          "date": "2025"
+        },
+        "hashtag_limit": {"planning_value": null, "status": "unverified", "note": "No official count limit found; hashtags count toward caption length. Use a few relevant tags; unrelated tags risk spam rules.", "source": "research/tiktok.md"}
+      },
+      "safe_zone": {
+        "top": 0.1, "bottom": 0.2, "left": 0.05, "right": 0.15,
+        "evidence": "O",
+        "note": "Approximate fractions of frame kept clear of UI (caption, buttons). TikTok publishes ad safe-zone templates; organic values here are practitioner defaults."
+      },
+      "length_guidance": {
+        "evidence": "O",
+        "note": "Use the shortest length that completes the idea; go over 60 s only when the content needs it or when targeting Creator Rewards eligibility (which requires >60 s)."
+      },
+      "originality": "Unoriginal, low-quality or reposted content may be ineligible for the For You feed; disclose AI-generated realistic content (AIGC label). See research/tiktok.md.",
+      "native_features": ["Sounds / trending audio (business accounts: Commercial Music Library only)", "Stitch and Duet", "Reply to comment with video", "Search keywords in caption, on-screen text and speech", "Photo mode / carousels", "Series"],
+      "adaptation": [
+        "Open on the action or claim in frame 1; TikTok viewers swipe fast.",
+        "Keep key text out of the bottom ~20% and right ~15% (caption and buttons).",
+        "Put searchable keywords in the caption, on-screen text and the first spoken line.",
+        "Use a native or trending sound only if it fits; for business accounts use the Commercial Music Library.",
+        "If monetising through Creator Rewards, the video must be over 1 minute: only extend if the content earns the time.",
+        "Remove watermarks from other apps; export a clean master."
+      ]
+    },
+    "youtube-shorts": {
+      "name": "YouTube Shorts",
+      "research": "research/youtube-shorts.md",
+      "specs": {
+        "max_length_s": {
+          "planning_value": 180,
+          "status": "verified",
+          "note": "Since 15 Oct 2024, square or vertical uploads up to 3 minutes are Shorts. Some music/artist-channel exceptions apply.",
+          "source": "https://support.google.com/youtube/answer/15424877",
+          "date": "2024-10-15"
+        },
+        "content_id_over_60s": {
+          "planning_value": 60,
+          "status": "reported",
+          "note": "Shorts longer than 1 minute with an active Content ID claim may be blocked globally; keep claimed music to Shorts of 60 s or less. Confirm in research/youtube-shorts.md.",
+          "source": "https://support.google.com/youtube/answer/15424877",
+          "date": "2024-10-15"
+        },
+        "aspect_ratio": {"planning_value": "9:16", "status": "verified", "note": "Square or vertical (taller than wide) aspect ratio is required for a video to count as a Short.", "source": "https://support.google.com/youtube/answer/15424877"},
+        "resolution": {"planning_value": "1080x1920", "status": "unverified", "note": "Common recommendation.", "source": "research/youtube-shorts.md"},
+        "title_limit_chars": {"planning_value": 100, "status": "unverified", "note": "YouTube video titles are limited to 100 characters (long-standing YouTube Studio limit); confirm in research/youtube-shorts.md.", "source": "research/youtube-shorts.md"},
+        "description_limit_chars": {"planning_value": 5000, "status": "unverified", "note": "Long-standing YouTube description limit.", "source": "research/youtube-shorts.md"},
+        "hashtag_limit": {"planning_value": 15, "status": "unverified", "note": "YouTube has said videos with more than 15 hashtags may have all hashtags ignored; confirm in research/youtube-shorts.md.", "source": "research/youtube-shorts.md"}
+      },
+      "safe_zone": {
+        "top": 0.1, "bottom": 0.2, "left": 0.05, "right": 0.15,
+        "evidence": "O",
+        "note": "Approximate UI-clear area (title, channel, buttons); practitioner defaults."
+      },
+      "length_guidance": {
+        "evidence": "O",
+        "note": "Up to 3 minutes is allowed; shorter is safer for completion and loops. Avoid claimed music in Shorts over 60 s."
+      },
+      "originality": "YPP 'inauthentic content' policy (renamed from repetitious content, July 2025) targets mass-produced or repetitive content; added value and own narration matter. Disclose realistic altered or synthetic content. See research/youtube-shorts.md.",
+      "native_features": ["Title (shown in search and on the Shorts shelf)", "Related video link to long-form", "Remix", "Search and Shorts shelf", "Engaged views and 'viewed vs swiped away' in analytics"],
+      "adaptation": [
+        "Write a real title: it is searchable and shown on the Shorts shelf.",
+        "Link a related long-form video when there is one.",
+        "Check 'viewed vs swiped away' after posting: it measures the hook.",
+        "Avoid Content ID-claimed music in Shorts over 60 s.",
+        "Add own narration, analysis or footage when using stock or AI material (inauthentic content policy)."
+      ]
+    },
+    "instagram-reels": {
+      "name": "Instagram Reels",
+      "research": "research/instagram-reels.md",
+      "specs": {
+        "max_length_s": {
+          "planning_value": 180,
+          "status": "reported",
+          "note": "Raised from 90 s to 3 minutes in Jan 2025 (reported by Engadget and others); longer limits reported by trackers in 2026 but not verified.",
+          "source": "research/instagram-reels.md#specs-table",
+          "date": "2025-01-19"
+        },
+        "aspect_ratio": {"planning_value": "9:16", "status": "unverified", "note": "Native full-screen format; the profile grid shows a vertical crop.", "source": "research/instagram-reels.md#specs-table"},
+        "resolution": {"planning_value": "1080x1920", "status": "unverified", "note": "Low-resolution Reels are down-ranked; upload the highest-quality master.", "source": "research/instagram-reels.md"},
+        "caption_limit_chars": {"planning_value": 2200, "status": "unverified", "note": "Commonly published value.", "source": "research/instagram-reels.md#specs-table"},
+        "hashtag_limit": {"planning_value": 5, "status": "reported", "note": "Limit of 5 hashtags rolled out gradually from Dec 2025 (was 30).", "source": "research/instagram-reels.md#specs-table", "date": "2025-12-18"}
+      },
+      "safe_zone": {
+        "top": 0.12, "bottom": 0.25, "left": 0.05, "right": 0.15,
+        "evidence": "O",
+        "note": "Reels caption and buttons cover more of the bottom than other apps; practitioner defaults. Check the vertical grid crop for the cover."
+      },
+      "length_guidance": {
+        "evidence": "O",
+        "note": "Up to 3 minutes; default to the shortest cut that completes the idea. Design for the send (DM shares)."
+      },
+      "originality": "Reposted or watermarked content from other apps is down-ranked; adding a border or a credit does not make a repost original. Label realistic AI content. See research/instagram-reels.md.",
+      "native_features": ["Trial Reels (test with non-followers first)", "Sends / DM sharing", "Collabs", "Remix", "Original audio and audio page", "Edits app"],
+      "adaptation": [
+        "Export a clean master with no TikTok/CapCut watermark.",
+        "Design for sends: make it obvious who the viewer would send it to.",
+        "Use at most 5 relevant hashtags; put keywords in the caption.",
+        "Test a new hook or format as a Trial Reel.",
+        "Check the cover at the vertical grid crop."
+      ]
+    },
+    "facebook-reels": {
+      "name": "Facebook Reels",
+      "research": "research/facebook-reels.md",
+      "specs": {
+        "max_length_s": {
+          "planning_value": null,
+          "status": "reported",
+          "note": "Meta announced on 17 Jun 2025 that all Facebook videos are shared as Reels with no length or format restrictions (gradual rollout). Before that, Reels were capped at 90 s.",
+          "source": "https://techcrunch.com/2025/06/17/facebook-announces-that-all-videos-on-its-platform-will-soon-be-shared-as-reels/",
+          "date": "2025-06-17"
+        },
+        "aspect_ratio": {"planning_value": "9:16", "status": "unverified", "note": "Vertical full-screen is the native Reels format; other formats now also become Reels.", "source": "research/facebook-reels.md"},
+        "resolution": {"planning_value": "1080x1920", "status": "unverified", "note": "Common recommendation.", "source": "research/facebook-reels.md"}
+      },
+      "safe_zone": {
+        "top": 0.12, "bottom": 0.25, "left": 0.05, "right": 0.15,
+        "evidence": "O",
+        "note": "Practitioner defaults similar to Instagram."
+      },
+      "length_guidance": {
+        "evidence": "O",
+        "note": "No hard cap after the 2025 change; audience skews older than TikTok, and sharing to friends and groups matters. Keep it as short as the story allows."
+      },
+      "originality": "Meta's 2025 crackdown on unoriginal content: accounts that repeatedly repost others' content can lose monetisation and distribution. See research/facebook-reels.md.",
+      "native_features": ["Cross-posting from Instagram", "Sharing to groups and Messenger", "Content Monetization"],
+      "adaptation": [
+        "Do not cross-post another creator's content; add real value if you use any.",
+        "Write captions for sharing to friends and groups.",
+        "Front-load context: Facebook audiences may be less familiar with platform trends."
+      ]
+    },
+    "snapchat-spotlight": {
+      "name": "Snapchat Spotlight",
+      "research": "research/snapchat-spotlight.md",
+      "specs": {
+        "max_length_s": {
+          "planning_value": 60,
+          "status": "unverified",
+          "note": "Most guides cite 60 s; one 2026 spec sheet claims 3 minutes; Snapchat's own help page was not reached. Planning value uses the lower figure.",
+          "source": "research/snapchat-spotlight.md",
+          "date": "2026"
+        },
+        "aspect_ratio": {"planning_value": "9:16", "status": "unverified", "note": "Vertical full screen.", "source": "research/snapchat-spotlight.md"},
+        "resolution": {"planning_value": "1080x1920", "status": "unverified", "note": "Common recommendation.", "source": "research/snapchat-spotlight.md"}
+      },
+      "safe_zone": {
+        "top": 0.1, "bottom": 0.2, "left": 0.05, "right": 0.1,
+        "evidence": "O",
+        "note": "Practitioner defaults."
+      },
+      "length_guidance": {
+        "evidence": "O",
+        "note": "Audience skews young; short, entertaining, trend-aware content. Monetisation length thresholds are reported, not verified; see research/snapchat-spotlight.md."
+      },
+      "originality": "Spotlight guidelines exclude reposted/unoriginal and watermarked content from distribution. See research/snapchat-spotlight.md.",
+      "native_features": ["Spotlight Challenges", "Topics / hashtags", "Lenses and Sounds"],
+      "adaptation": [
+        "Keep it short and entertaining; Spotlight is built for quick consumption.",
+        "Use Snapchat-native sounds, lenses or challenges where they fit.",
+        "Remove other apps' watermarks."
+      ]
+    }
+  }
+}

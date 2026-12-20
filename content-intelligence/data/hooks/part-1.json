@@ -1,0 +1,3733 @@
+[
+  {
+    "id": "CUR-001",
+    "name": "The Withheld Reason",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[SURPRISING BUT TRUE FACT]. The reason [HINT THAT POINTS AT THE DOMAIN OF THE CAUSE WITHOUT GIVING IT].",
+    "explanation": "States a checkable, surprising fact and signals that a specific cause exists without naming it. The viewer notices a gap between what they know and what they want to know (Loewenstein's information gap), which is sharpest when the fact feels almost explainable. The hint (a year, a material, a person) narrows the gap so the answer feels reachable within seconds.",
+    "mechanisms": [
+      "information-gap",
+      "expectation-violation",
+      "specificity"
+    ],
+    "example": "Every passenger-plane window has rounded corners. The reason was learned the hard way in 1954.",
+    "first_frame": "Close-up from a passenger seat of an oval aircraft window, the curved corner of the frame filling the left third, clouds outside, on-screen text 'rounded on purpose'.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "science",
+      "history",
+      "technology"
+    ],
+    "strengths": [
+      "Works for any topic with a documented cause, and the answer usually fits in one sentence, so pacing stays tight",
+      "Fact, spoken line and on-screen text can all sit on one object in frame 1",
+      "The hint can be tuned: a date or a material narrows the gap, a vague hint widens it"
+    ],
+    "weaknesses": [
+      "If the fact is widely known (why the sky is blue), the gap never opens for most viewers",
+      "A dull cause ('it was cheaper') deflates the payoff and feels like bait",
+      "Only one gap: once the reason is given, the video needs a second hook to hold past the reveal"
+    ],
+    "common_mistakes": [
+      "A hint so vague ('for a crazy reason') that no specific question forms",
+      "Spending 15 seconds on background before the reason, so viewers leave before the answer",
+      "Giving a folk explanation as the reason without checking engineering, historical or official sources"
+    ],
+    "variations": [
+      "Question form: 'Why does [FAMILIAR THING] [BEHAVE THIS WAY]?' (same gap, asked directly)",
+      "Group behaviour: '[PROFESSIONALS] always [ODD PRACTICE]. Here's why.' (e.g. pilot and co-pilot eating different meals)",
+      "Origin: 'The reason [EVERYDAY THING] looks like this goes back to [ERA OR PLACE].'",
+      "Word origin: '[COMMON WORD] used to mean something very different.'"
+    ],
+    "payoff_requirement": "State the real reason clearly by about second 10-15 of a 30-second video (by second 6 in an under-15s cut), then add one consequence or extra detail so the reveal is not the end of the value.",
+    "ethics_risk": "medium",
+    "ethics_note": "The reason must be the documented cause. If historians or engineers disagree, say so; never present a popular but unverified explanation as settled.",
+    "evidence": "M",
+    "evidence_note": "Information-gap theory (Loewenstein 1994); in trivia studies, curiosity about an answer predicted willingness to spend time or tokens to see it and better memory for it (Kang et al. 2009). Lab text studies, not short-form feeds.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-002",
+    "name": "Context-Free Datum",
+    "family": "curiosity",
+    "modalities": [
+      "text",
+      "visual",
+      "spoken"
+    ],
+    "structure": "[BARE NUMBER, WORD OR DATE ON SCREEN]. That's [PARTIAL CONTEXT] - and it explains [OUTCOME THE VIEWER CARES ABOUT].",
+    "explanation": "Opens on a single datum stripped of its meaning: a precise measurement, a one-word answer, a date. The viewer tries to fit it into a pattern and cannot, which creates a gap; the partial context then tells them the datum matters before saying how. Precise figures also read as more confident than round ones.",
+    "mechanisms": [
+      "information-gap",
+      "specificity",
+      "concreteness"
+    ],
+    "example": "212 grams. That's how much water my 'perfect' sourdough lost in the oven - and it's why the crust kept cracking.",
+    "first_frame": "A kitchen scale display reading '212 g' in sharp focus, a cracked sourdough loaf blurred behind it, the number repeated in large on-screen text.",
+    "categories": [
+      "education",
+      "science",
+      "facts-trivia",
+      "tutorials",
+      "sports",
+      "business"
+    ],
+    "strengths": [
+      "Reads in under a second: one number or word fits a first frame and works with the sound off",
+      "A measured, odd-looking figure signals that the creator actually measured or researched something",
+      "Easy to make the datum the visual anchor (scale, scoreboard, receipt, odometer)"
+    ],
+    "weaknesses": [
+      "A datum with no emotional referent (a part number) creates no gap",
+      "Sceptical viewers assume a bare number is invented unless the source or measurement is shown",
+      "The datum alone gives no topic cue, so the wrong audience may stop and the right one may not"
+    ],
+    "common_mistakes": [
+      "Using a statistic with no traceable source: precision makes a fake number more misleading, not less",
+      "Explaining the meaning in the same sentence, which closes the gap before it opens",
+      "Choosing a round figure that looks made up when a real measured figure is available"
+    ],
+    "variations": [
+      "One-word answer: '[WORD]. That's the answer to a question you've never thought to ask.' (e.g. 'Bananas.' for a sailors' superstition)",
+      "Date stamp: '[DATE]. The day [FAMILIAR THING] almost didn't happen.'",
+      "Running counter: a number ticking up on screen while the speaker withholds what it counts"
+    ],
+    "payoff_requirement": "Say what the datum measures within 3-5 seconds and why it matters by mid-video; if it is a statistic, show or name its source on screen.",
+    "ethics_risk": "medium",
+    "ethics_note": "Numbers must be measured or sourced. Never invent or round a figure to make it more dramatic, and label personal measurements as personal rather than as general facts.",
+    "evidence": "O",
+    "evidence_note": "Information-gap theory (Loewenstein 1994); precise numbers are read as a sign of the speaker's confidence (Jerez-Fernandez, Angulo & Oppenheimer 2014). Neither was tested on video hooks.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-003",
+    "name": "Forgotten Object Function",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This [UNFAMILIAR OR OBSOLETE OBJECT] was in every [PLACE OR ERA]. It isn't [THE OBVIOUS WRONG GUESS].",
+    "explanation": "Shows a physical object most viewers cannot identify and says it used to be common. Viewers generate guesses at once; ruling out the obvious guess leaves a gap that only the real function can close. The novelty of the object holds visual attention while the gap forms.",
+    "mechanisms": [
+      "novelty",
+      "information-gap",
+      "concreteness",
+      "visual-salience"
+    ],
+    "example": "This wooden egg on a handle sat in sewing boxes for more than a century. It isn't a toy, and it isn't for the kitchen.",
+    "first_frame": "An open tin sewing box under a desk lamp, a hand turning a smooth wooden egg on a short handle so the grain catches the light.",
+    "categories": [
+      "history",
+      "education",
+      "facts-trivia",
+      "documentary",
+      "product-demo"
+    ],
+    "strengths": [
+      "The object itself is the first frame, so no text is needed to stop the scroll",
+      "Invites guesses in the comments without asking a question",
+      "Antique shops, grandparents' drawers and trade toolboxes supply endless real objects"
+    ],
+    "weaknesses": [
+      "Viewers who recognise the object lose the gap in frame 1, and they tend to say so in comments",
+      "A dull function ('it measured things') disappoints after the build-up",
+      "Needs a clean, well-lit shot of a real object, not a stock photo"
+    ],
+    "common_mistakes": [
+      "Showing the object in use in the first frame, which gives the answer away",
+      "Repeating a function or history from a sale listing or forum without checking it",
+      "Turning it into an endless 'guess what it is' and never showing the object working"
+    ],
+    "variations": [
+      "Specialist tool: 'Every [PROFESSION] owns one of these, and nobody else knows what it does.'",
+      "Silent version: hold the object for two seconds with no voice, then 'Nope, not a [GUESS].'",
+      "Pair: 'One of these is a kitchen tool. The other went on a ship.'"
+    ],
+    "payoff_requirement": "Show the object doing its job on the real material (sock stretched over the darning egg) by second 10-15, then give one line on why it disappeared from homes.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Novelty as a driver of curiosity (Berlyne 1960); the format itself is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-004",
+    "name": "Partial View Tease",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "text",
+      "movement"
+    ],
+    "structure": "[CROPPED, BLURRED OR COVERED VIEW OF THE SUBJECT] + 'This is only [THE VISIBLE PART]. [HINT THAT THE HIDDEN PART CHANGES THE MEANING].'",
+    "explanation": "Deliberately shows only part of the picture: an extreme crop, a blur, a hand over a label. The visual system wants to complete partial shapes, and the visible fragment narrows the gap to one missing piece. The viewer stays for the uncovered frame.",
+    "mechanisms": [
+      "information-gap",
+      "visual-salience",
+      "anticipation"
+    ],
+    "example": "This is only the handle. What's attached to it hasn't been used in my family since 1931.",
+    "first_frame": "Tight shot of two hands gripping a worn wooden handle with a brass collar, everything else in darkness, on-screen text 'only the handle'.",
+    "categories": [
+      "entertainment",
+      "history",
+      "product-demo",
+      "documentary",
+      "technology"
+    ],
+    "strengths": [
+      "Visual and wordless, so it survives muted autoplay",
+      "Gives the editor a built-in payoff shot (the pull-back or the uncover)",
+      "Scales from tools and food to animals, machines and buildings"
+    ],
+    "weaknesses": [
+      "The full view has to be bigger or stranger than the fragment, which limits subjects",
+      "Blurs and black bars can look like clickbait or censorship",
+      "A fragment that is too abstract reads as noise, so no question forms"
+    ],
+    "common_mistakes": [
+      "Cropping so tight the fragment is unreadable",
+      "Saving the reveal for the last second of a 45-second video: a visual gap rarely carries that long",
+      "Blurring something mundane (a brand name) and implying a scandal"
+    ],
+    "variations": [
+      "Pull-back: start on a macro detail and zoom out in one continuous move",
+      "Redaction: a black bar over one word on a document or label, removed later",
+      "Hand cover: a hand over a price tag or nameplate that slides away"
+    ],
+    "payoff_requirement": "Uncover the full view within 3-8 seconds (or after one setup beat) and make the uncovered image the most striking frame of the video.",
+    "ethics_risk": "medium",
+    "ethics_note": "Never blur or redact something to imply hidden wrongdoing that is not there. The uncovered image must be the real, unedited subject.",
+    "evidence": "O",
+    "evidence_note": "Perceptual completion (Gestalt closure) is well established in vision science; its effect as a hook has not been tested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "CUR-005",
+    "name": "One of a Kind Tease",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "There's exactly one [PLACE, OBJECT OR PERSON] where [HINT OF THE UNIQUE PROPERTY]. [WHICH ONE AND WHY WITHHELD].",
+    "explanation": "Claims uniqueness and withholds which one or why. 'Exactly one' implies a specific, checkable answer rather than a vague claim, and uniqueness is a strong novelty cue, so the viewer stays to learn the identity and the reason.",
+    "mechanisms": [
+      "novelty",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "There's one spot in the Pacific so remote that the nearest people are often the astronauts passing overhead.",
+    "first_frame": "A globe turning slowly to an empty stretch of blue Pacific, one red pin with no label, on-screen text 'nearest humans: in orbit'.",
+    "categories": [
+      "facts-trivia",
+      "science",
+      "education",
+      "history",
+      "documentary"
+    ],
+    "strengths": [
+      "Uniqueness is grasped in under two seconds",
+      "Geography, records and surviving objects supply true examples",
+      "A map or globe gives a simple, readable first frame"
+    ],
+    "weaknesses": [
+      "Superlative claims attract fact-checkers, and one counterexample in the comments undermines the video",
+      "Many viral 'only place on Earth' claims are false or out of date",
+      "Can sound like a recycled trivia list if the example is famous"
+    ],
+    "common_mistakes": [
+      "Repeating a viral 'only one' claim without checking it is still true",
+      "Dropping the qualifier ('often', 'on land', 'still working') that makes the claim true",
+      "Naming the place in the first line, which closes the gap"
+    ],
+    "variations": [
+      "'Only [NUMBER] people have ever [DONE THING].'",
+      "'This is the last working [OBJECT] of its kind.'",
+      "'[COUNTRY] is the only country where [RULE OR FACT].'"
+    ],
+    "payoff_requirement": "Name the place or thing and explain the unique property within 10-15 seconds, with a map, record or source on screen.",
+    "ethics_risk": "medium",
+    "ethics_note": "Uniqueness claims must be verified and current. Keep the qualifiers that make them true, and update or delete the video if the record changes.",
+    "evidence": "O",
+    "evidence_note": "Novelty as a driver of curiosity (Berlyne 1960); not tested as a hook format.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-006",
+    "name": "Hidden Connection",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[UNRELATED THING A] and [UNRELATED THING B] [SHARE ONE ORIGIN, CAUSE OR STORY] - [HINT AT THE LINK].",
+    "explanation": "Pairs two things that seem to have nothing in common and asserts a link. The viewer tries to build the bridge and fails, and that incongruity is a gap only the connecting story can close. The payoff feels like a schema clicking into place.",
+    "mechanisms": [
+      "information-gap",
+      "expectation-violation",
+      "novelty"
+    ],
+    "example": "Velcro, a walk in the Swiss Alps and a very scruffy dog are all part of the same story.",
+    "first_frame": "Split screen: on the left a strip of hook-and-loop fastener being torn apart, on the right a shaggy dog covered in burrs on a mountain path, on-screen text 'same story'.",
+    "categories": [
+      "history",
+      "science",
+      "technology",
+      "facts-trivia",
+      "storytelling",
+      "education"
+    ],
+    "strengths": [
+      "The split-screen first frame is visually distinctive",
+      "The more distant the two things, the stronger the pull",
+      "Teaches two topics at once and travels well as a series"
+    ],
+    "weaknesses": [
+      "Needs a real, documented link; forced links feel like trivia filler",
+      "Three-item versions overload the first second",
+      "Many famous connection stories are embellished company legends"
+    ],
+    "common_mistakes": [
+      "Pairing things so obviously related that there is no gap (bread and wheat)",
+      "Taking 30 seconds to reach the link",
+      "Telling a company's origin legend as fact without saying it is the company's account"
+    ],
+    "variations": [
+      "Question form: 'What do [A] and [B] have in common?'",
+      "Same person: 'The same person gave us [A] and [B].'",
+      "Chain: A led to B led to C, with the middle link revealed last"
+    ],
+    "payoff_requirement": "Explain the link clearly by mid-video and return to both items in the final shot so the loop visibly closes.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CUR-007",
+    "name": "Overlooked Everyday Detail",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "You've [USED OR SEEN] [FAMILIAR OBJECT] [MANY TIMES] and never noticed [SPECIFIC SMALL DETAIL]. It isn't [WRONG GUESS].",
+    "explanation": "Points at a small feature on something the viewer handles every day. The object is self-relevant (it is in their home), and realising they never noticed it makes the gap feel personal. Viewers often go and check their own object, which extends engagement.",
+    "mechanisms": [
+      "self-relevance",
+      "information-gap",
+      "concreteness"
+    ],
+    "example": "You've opened a hundred padlocks and never noticed the tiny hole on the bottom. It isn't for a key.",
+    "first_frame": "Extreme close-up of the underside of a brass padlock, a fingertip pointing at a pinhole, on-screen text 'not a keyhole'.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "science",
+      "technology",
+      "tutorials"
+    ],
+    "strengths": [
+      "Familiar objects are recognised instantly across ages and countries",
+      "Prompts viewers to check their own object, then comment or share",
+      "The payoff is short and visual"
+    ],
+    "weaknesses": [
+      "The best-known examples (pen-cap holes, jeans rivets) are saturated",
+      "The detail must be visible on a phone screen, so a macro shot is needed",
+      "Some explanations circulating online are invented"
+    ],
+    "common_mistakes": [
+      "Using a 'reason' that comes from a meme rather than a manufacturer or engineering source",
+      "Not showing the detail large enough to see",
+      "Over-hyping a modest purpose as 'mind-blowing'"
+    ],
+    "variations": [
+      "Symbol: 'That symbol on your [LABEL, TYRE OR PACKAGING] tells you [HINT].'",
+      "Public space: 'Look at the [DETAIL] on any [BRIDGE, STAIRCASE OR PAVEMENT].'",
+      "Software: a menu item or icon everyone scrolls past"
+    ],
+    "payoff_requirement": "State the purpose within 5-10 seconds and show it working (water draining from the hole, the symbol decoded).",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Self-relevant material gets more attention and is remembered better (self-reference effect; Symons & Johnson 1997 meta-analysis). The format itself is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "CUR-008",
+    "name": "Interrupted Reveal",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text"
+    ],
+    "structure": "[START OF THE REVEALING SENTENCE] - [DELIBERATE CUT OR INTERRUPTION]. [BRIDGE TO WHAT MUST BE SEEN FIRST].",
+    "explanation": "The speaker starts giving the answer and is cut off mid-sentence by an edit, an interruption or by stopping themselves. An unfinished sentence is a sharp gap because the listener has already predicted the next words; the bridge line gives a reason to wait.",
+    "mechanisms": [
+      "information-gap",
+      "pattern-interrupt",
+      "anticipation"
+    ],
+    "example": "The one camera setting I change before every night shot is - no, look at this photo first. You'll spot it yourself.",
+    "first_frame": "A speaker mid-sentence holding a camera on a city rooftop at dusk, then a hard jump cut to a dark street photo, on-screen text 'is -'.",
+    "categories": [
+      "tutorials",
+      "education",
+      "technology",
+      "entertainment",
+      "comedy"
+    ],
+    "strengths": [
+      "A cut-off sentence is hard to ignore",
+      "Can be played for comedy (a pet, a sibling or a power cut interrupts)",
+      "Fits any topic where the answer is short"
+    ],
+    "weaknesses": [
+      "Feels manipulative if the material before the answer is padding",
+      "Works once per video; repeated interruptions annoy",
+      "Viewers who have seen the trick often read it as time-wasting"
+    ],
+    "common_mistakes": [
+      "Filling the delay with filler instead of something that leads to the answer",
+      "Never completing the sentence out loud, so viewers are unsure what the answer was",
+      "Using it for an answer that turns out to be ordinary"
+    ],
+    "variations": [
+      "Text version: on-screen text types out and stops mid-word",
+      "Comic interruption by another person or a pet, then the speaker resumes",
+      "Self-catch: 'Actually, I'll show you instead.'"
+    ],
+    "payoff_requirement": "Complete the exact sentence within 10-15 seconds, reusing the same words so the loop visibly closes.",
+    "ethics_risk": "medium",
+    "ethics_note": "Interrupt only to show something that builds toward the answer. Don't pad the gap, and always finish the sentence.",
+    "evidence": "O",
+    "evidence_note": "Information-gap theory (Loewenstein 1994); mid-sentence cuts have not been tested directly.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-009",
+    "name": "Unnamed Phenomenon",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "There's a name for [EXPERIENCE THE VIEWER HAS HAD]. [WHAT KNOWING IT CHANGES OR WHO STUDIED IT].",
+    "explanation": "Describes a familiar but unlabelled experience and withholds its name. Recognition ('that happens to me') makes it self-relevant, and knowing a label exists without knowing it is a small, crisp gap. A label is satisfying because it makes a vague experience discussable.",
+    "mechanisms": [
+      "self-relevance",
+      "information-gap",
+      "identity"
+    ],
+    "example": "There's a name for forgetting why you walked into a room, and psychologists have tested whether the doorway itself causes it.",
+    "first_frame": "A person standing in a doorway holding an empty mug, looking around the kitchen blankly, on-screen text 'this has a name'.",
+    "categories": [
+      "education",
+      "science",
+      "facts-trivia",
+      "commentary"
+    ],
+    "strengths": [
+      "Highly relatable; viewers send it to people who 'always do this'",
+      "The payoff (a term) is short and memorable",
+      "Works for psychology, language, sport and gaming slang"
+    ],
+    "weaknesses": [
+      "Pop-psychology labels are often misused or are not real terms",
+      "If the term is famous (deja vu), there is no gap",
+      "The experience must be common in the target audience"
+    ],
+    "common_mistakes": [
+      "Inventing a term or citing a 'syndrome' with no credible source",
+      "Overstating what the research found about the phenomenon",
+      "Putting the term in the on-screen text of frame 1"
+    ],
+    "variations": [
+      "Language: 'There's a word in [LANGUAGE] for [EXPERIENCE], and English doesn't have one.'",
+      "Trade slang: '[TRADE] workers have a word for [SITUATION].'",
+      "Sport or gaming: 'There's a name for that move.'"
+    ],
+    "payoff_requirement": "Say the term by second 5-10, then explain what is actually known about it at its real strength, with the source in the caption.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only use terms that exist in a credible source, and describe research at its true strength (one study is one study).",
+    "evidence": "O",
+    "evidence_note": "Self-reference effect (Symons & Johnson 1997 meta-analysis) and information-gap theory (Loewenstein 1994); the format is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-010",
+    "name": "Unnamed Single Lever",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "One [SMALL UNNAMED CHANGE] - [ITS COST IN TIME OR MONEY] - is why [SPECIFIC IMPROVED OUTCOME].",
+    "explanation": "Announces that a single small change caused a concrete improvement and withholds what the change is. Low cost plus a concrete outcome makes the hidden lever feel valuable and easy to adopt, so the viewer stays to get it. Stating the cost narrows the gap.",
+    "mechanisms": [
+      "information-gap",
+      "utility",
+      "specificity"
+    ],
+    "example": "One extra step - 90 seconds, no new ingredients - is why my rice never clumps anymore.",
+    "first_frame": "A spoon lifting separate, glossy grains of rice from a steaming pot, on-screen text 'one 90-second step'.",
+    "categories": [
+      "tutorials",
+      "education",
+      "sports",
+      "technology",
+      "business"
+    ],
+    "strengths": [
+      "The promise of low effort and a visible result is compelling",
+      "The payoff object (the change) is easy to deliver early",
+      "Fits almost every how-to niche"
+    ],
+    "weaknesses": [
+      "Overused; many viewers expect an obvious tip",
+      "Outcomes slide easily into exaggeration",
+      "Single-cause claims oversimplify results that have several causes"
+    ],
+    "common_mistakes": [
+      "Inflating the outcome ('changed my life')",
+      "Presenting a well-known tip as a secret",
+      "The 'one change' turns out to be three"
+    ],
+    "variations": [
+      "Subtraction: 'I stopped doing one thing and [OUTCOME].'",
+      "Wording: 'Changing one word in my [EMAIL OR PITCH] changed [MEASURED RESULT].'",
+      "Setting: 'One setting buried in [MENU] fixed [PROBLEM].'"
+    ],
+    "payoff_requirement": "Name and show the change within 5 seconds of the hook, and show the evidence of the outcome by the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "The outcome must be real and typical, not your single best result, and a well-known tip should not be called a secret.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-011",
+    "name": "Small Cause, Big Effect",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "This [SMALL OR MUNDANE THING] is the reason [LARGE, SURPRISING OUTCOME]. [CAUSAL CHAIN WITHHELD].",
+    "explanation": "Shows a small cause and names a disproportionately large effect, withholding the chain between them. The mismatch in scale violates expectations, and the viewer stays to see how A could possibly lead to B.",
+    "mechanisms": [
+      "expectation-violation",
+      "information-gap",
+      "contrast"
+    ],
+    "example": "This tiny unit label is the reason a NASA spacecraft was lost at Mars in 1999.",
+    "first_frame": "Close-up of a printed spec sheet with the unit 'lbf s' circled in red, a small render of a spacecraft approaching a red planet in the corner, on-screen text 'lost because of this'.",
+    "categories": [
+      "history",
+      "science",
+      "technology",
+      "business",
+      "education",
+      "documentary"
+    ],
+    "strengths": [
+      "A scale mismatch is one of the clearest gap generators",
+      "Suits history, engineering, sport and business stories",
+      "The small object makes a concrete first frame"
+    ],
+    "weaknesses": [
+      "Real causal chains often have several causes, so single-cause framing can oversimplify",
+      "Needs careful research of the chain",
+      "Can slide into 'butterfly effect' cliché"
+    ],
+    "common_mistakes": [
+      "Claiming sole causation when the official record lists several factors",
+      "Choosing a chain with so many steps the payoff runs past a minute",
+      "Opening on context instead of on the small object"
+    ],
+    "variations": [
+      "Personal project: 'This [MUNDANE ITEM] turned into [WILD END RESULT].'",
+      "Reverse order: show the huge outcome first, then 'it started with this'",
+      "Cost version: 'A [CHEAP PART] cost [BIG CONSEQUENCE].'"
+    ],
+    "payoff_requirement": "Walk the chain in 2-4 clear steps and reach the big outcome by about second 30 of a 45-second video, naming other contributing causes where they exist.",
+    "ethics_risk": "medium",
+    "ethics_note": "Many failures and successes had several causes; say so when the 'one small thing' is one factor among many. Treat accidents with real victims with care.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CUR-012",
+    "name": "The Untold Second Half",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "Everyone knows [FAMOUS PART OF THE STORY]. Fewer people know [HINT AT THE LESSER-KNOWN PART].",
+    "explanation": "Anchors on a story the viewer already knows, then signals an adjacent part they don't. Prior knowledge puts the viewer in the 'know a little' zone where curiosity tends to peak, and the familiar anchor means the first line needs no setup.",
+    "mechanisms": [
+      "information-gap",
+      "novelty",
+      "narrative-transportation"
+    ],
+    "example": "Everyone knows the Titanic hit an iceberg. Fewer people know another ship was close enough to see its distress rockets.",
+    "first_frame": "Illustration of the Titanic listing at night, a second ship's lights circled on the dark horizon, on-screen text 'who was watching?'.",
+    "categories": [
+      "history",
+      "storytelling",
+      "documentary",
+      "facts-trivia",
+      "education",
+      "sports"
+    ],
+    "strengths": [
+      "Borrowed familiarity: no setup is needed",
+      "Works for famous films, games, sports moments and inventions",
+      "Lends itself to a series ('the other half of...')"
+    ],
+    "weaknesses": [
+      "'Almost nobody knows' is often false, and knowledgeable viewers say so",
+      "Lesser-known parts are sometimes lesser-known because they are dull",
+      "Famous topics are crowded with similar videos"
+    ],
+    "common_mistakes": [
+      "Claiming 'nobody knows' about something widely covered",
+      "Retelling the famous part at length before the new part",
+      "Choosing a 'hidden' detail that historians dispute"
+    ],
+    "variations": [
+      "Aftermath: 'What happened to [PERSON] after [FAMOUS MOMENT]?'",
+      "Prequel: 'The story of [FAMOUS THING] starts [NUMBER] years earlier.'",
+      "Word origin: '[COMMON WORD] used to mean [HINT].'"
+    ],
+    "payoff_requirement": "Deliver the lesser-known part within the first 10 seconds and spend the rest of the video on it, not on the famous part.",
+    "ethics_risk": "medium",
+    "ethics_note": "Check that the 'untold' part is documented, not a rumour, and avoid sensationalising tragedies with real victims.",
+    "evidence": "O",
+    "evidence_note": "Curiosity follows an inverted U with prior confidence in trivia studies (Kang et al. 2009), which fits anchoring on partial knowledge; the format itself is untested.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CUR-013",
+    "name": "The Price Mismatch",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "This [ORDINARY-LOOKING ITEM] costs [SURPRISING PRICE OR PRICE COMPARISON]. [HINT AT WHY].",
+    "explanation": "Puts an ordinary-looking object next to a price that doesn't fit it. Value incongruity is readable at a glance and money adds stakes; the viewer stays for the justification, which is usually labour, rarity or a hidden quality.",
+    "mechanisms": [
+      "expectation-violation",
+      "information-gap",
+      "contrast",
+      "specificity"
+    ],
+    "example": "This little jar of red threads costs more per gram than silver, and you can grow it in a pot on a balcony.",
+    "first_frame": "A small glass jar of saffron threads on a kitchen scale beside a silver coin, handwritten price tags on masking tape, on-screen text 'more per gram than silver'.",
+    "categories": [
+      "business",
+      "education",
+      "facts-trivia",
+      "reviews",
+      "product-demo",
+      "science"
+    ],
+    "strengths": [
+      "Money creates instant stakes",
+      "A comparison anchor (silver, a car, a month's rent) translates odd prices",
+      "Works for food, craft, collectibles, tech and sports gear"
+    ],
+    "weaknesses": [
+      "Prices change, so the claim can go stale",
+      "Regional price differences start arguments",
+      "Can read as an advert or as showing off"
+    ],
+    "common_mistakes": [
+      "Quoting one extreme listing as 'the price'",
+      "Not dating the price",
+      "Ignoring the cheaper versions that viewers will point out"
+    ],
+    "variations": [
+      "Reverse: 'This [IMPRESSIVE-LOOKING ITEM] costs [TINY PRICE].'",
+      "Same product, two prices: 'Identical [ITEM], [NUMBER] times the price.'",
+      "Per-unit flip: price per gram, per hour of use, per wear"
+    ],
+    "payoff_requirement": "Explain what drives the price (labour, rarity, process) by mid-video, with the source and date of the price on screen.",
+    "ethics_risk": "medium",
+    "ethics_note": "Use typical, dated, sourced prices; don't cherry-pick extreme listings, and disclose any affiliate or sponsor link.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-014",
+    "name": "The Apparent Paradox",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text"
+    ],
+    "structure": "[TRUE STATEMENT A]. [TRUE STATEMENT B THAT SEEMS TO CONTRADICT A]. Both are true.",
+    "explanation": "Presents two facts that seem incompatible. Berlyne called this conceptual conflict: the incongruity arouses curiosity until it is resolved. The resolution usually hinges on a hidden definition or frame of reference, which teaches a real concept.",
+    "mechanisms": [
+      "expectation-violation",
+      "information-gap",
+      "contrast"
+    ],
+    "example": "Everest is the highest mountain on Earth. But the summit farthest from Earth's centre belongs to a different mountain, more than 2,500 metres shorter.",
+    "first_frame": "Two mountain silhouettes side by side, one labelled '8,849 m', the other '?', with arrows drawn from a globe's centre to each peak, on-screen text 'both true'.",
+    "categories": [
+      "science",
+      "education",
+      "facts-trivia",
+      "history"
+    ],
+    "strengths": [
+      "A strong intellectual hook for science and logic audiences",
+      "The resolution teaches a transferable idea (reference frames, definitions)",
+      "Comment debates before the reveal"
+    ],
+    "weaknesses": [
+      "Hard to state both facts briefly",
+      "Wordplay 'paradoxes' feel cheap",
+      "Needs precise wording to stay true"
+    ],
+    "common_mistakes": [
+      "Using a contested claim as one of the 'true' statements",
+      "Resolving it with jargon instead of a picture",
+      "Dropping the qualifier that keeps a statement true"
+    ],
+    "variations": [
+      "'[THING] is both [A] and [B].'",
+      "Visual paradox: show the object and narrate both facts over it",
+      "Personal paradox: 'I [DID MORE] and got [LESS].' resolved by one mechanism"
+    ],
+    "payoff_requirement": "Resolve the contradiction (name the hidden definition or reference frame) by about 60% of runtime, with a diagram if possible.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Conceptual conflict and incongruity as drivers of curiosity (Berlyne 1960); untested on short-form.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-015",
+    "name": "Solved Everyday Annoyance",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "I finally found out why [COMMON ANNOYANCE THE VIEWER HAS]. It isn't [THE USUAL SUSPECT].",
+    "explanation": "Names a frustration the viewer already has and has wondered about, and announces the answer. The gap already exists in the viewer's head, so the hook activates curiosity rather than creating it; ruling out the obvious culprit makes the true cause feel new.",
+    "mechanisms": [
+      "self-relevance",
+      "information-gap",
+      "utility"
+    ],
+    "example": "I finally figured out why my homemade pizza is always pale underneath, and it isn't the dough.",
+    "first_frame": "A hand lifting a slice of homemade pizza to show a pale, floppy underside, on-screen text 'finally solved'.",
+    "categories": [
+      "tutorials",
+      "education",
+      "science",
+      "technology"
+    ],
+    "strengths": [
+      "Targets exactly the viewers who have the problem",
+      "High save and share potential",
+      "Clear payoff: the cause plus the fix"
+    ],
+    "weaknesses": [
+      "Narrow: viewers without the annoyance scroll on",
+      "The fix has to work in most viewers' setups, not just yours",
+      "Overlaps with generic tips content"
+    ],
+    "common_mistakes": [
+      "Choosing an annoyance few people have",
+      "Ruling out a 'usual suspect' that is actually a major cause",
+      "Showing the fix without the before"
+    ],
+    "variations": [
+      "Device: 'I finally found out why my [DEVICE] keeps [ANNOYING BEHAVIOUR].'",
+      "Second person: 'The reason your [THING] always [PROBLEM] isn't [GUESS].'",
+      "Family argument: 'My whole family argued about why [X]. Here's who was right.'"
+    ],
+    "payoff_requirement": "Name the cause within 5-10 seconds, demonstrate the fix and show the fixed result before the end.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-016",
+    "name": "Not What It Looks Like",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "This is not [THE OBVIOUS IDENTITY OF WHAT IS ON SCREEN]. [PAUSE]. [REAL IDENTITY WITHHELD UNTIL THE CLOSER SHOT].",
+    "explanation": "Shows a clear image and denies its obvious identity. The clash between what the eye reports and what the voice says forces a second look (expectation violation), and the viewer stays for the real identity.",
+    "mechanisms": [
+      "expectation-violation",
+      "visual-salience",
+      "information-gap"
+    ],
+    "example": "This is not snow. Look closer.",
+    "first_frame": "Wide shot at sunrise of a field and fence line covered in a white, shimmering blanket, on-screen text 'not snow'.",
+    "categories": [
+      "science",
+      "documentary",
+      "facts-trivia",
+      "education",
+      "entertainment"
+    ],
+    "strengths": [
+      "Forces a second look in the first seconds",
+      "Nature, food art, miniatures and illusions supply material",
+      "Works muted"
+    ],
+    "weaknesses": [
+      "Needs a genuinely deceptive real image",
+      "Saturated in 'is it cake' style trends",
+      "Edited or AI images destroy trust if discovered"
+    ],
+    "common_mistakes": [
+      "Using an image that is obviously not the thing",
+      "Using AI-generated or doctored footage without disclosure",
+      "Holding a simple reveal for too long"
+    ],
+    "variations": [
+      "Scale denial: 'This is not a mountain range.' (a macro shot of salt crystals)",
+      "Food: 'None of this is [FOOD].'",
+      "Sound: 'That's not a bird.'"
+    ],
+    "payoff_requirement": "Reveal the real identity within 3-6 seconds with a closer shot, a touch or a cut that proves it (here: macro of spider silk strands after a flood).",
+    "ethics_risk": "medium",
+    "ethics_note": "Footage must be real or clearly labelled as edited or AI-made, and the denial must be literally true.",
+    "evidence": "O",
+    "evidence_note": "Surprise and incongruity as drivers of curiosity (Berlyne 1960); untested as a hook format.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "CUR-017",
+    "name": "Reaction Without Stimulus",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[SUBJECT'S STRONG REACTION ON CAMERA] + '[CONTEXT THAT MAKES THE REACTION UNEXPECTED].' [WHAT CAUSED IT IS OFF SCREEN].",
+    "explanation": "Opens on a face reacting strongly to something the viewer cannot see. Faces and emotional expressions draw attention, and a reaction without a visible cause leaves a gap about the stimulus. It inverts suspense: the subject knows and the viewer doesn't.",
+    "mechanisms": [
+      "information-gap",
+      "emotional-arousal",
+      "visual-salience"
+    ],
+    "example": "My grandad has refused every vegan dish for 71 years. This is his face at bite two.",
+    "first_frame": "Close-up of an elderly man mid-chew, eyebrows shooting up, fork still raised; the plate is out of frame. On-screen text 'bite two'.",
+    "categories": [
+      "entertainment",
+      "comedy",
+      "reviews",
+      "storytelling",
+      "product-demo"
+    ],
+    "strengths": [
+      "Faces and emotion are reliable scroll-stoppers",
+      "Builds a natural 'see it for yourself' payoff",
+      "The reaction frame doubles as the cover image"
+    ],
+    "weaknesses": [
+      "Staged reactions are easy to spot and damage trust",
+      "Needs a real, strong reaction caught on camera",
+      "The stimulus must justify the reaction or the payoff feels cheap"
+    ],
+    "common_mistakes": [
+      "Faking or exaggerating the reaction",
+      "Showing the stimulus first and the reaction second, which removes the gap",
+      "Filming and posting people without their consent"
+    ],
+    "variations": [
+      "Animal reaction: a pet's double-take at something off screen",
+      "Crowd reaction: an audience gasp with the stage withheld",
+      "Expert reaction: a chef's or mechanic's face on seeing someone's work"
+    ],
+    "payoff_requirement": "Show the stimulus within 3-8 seconds, then replay the reaction so viewers see cause and effect together.",
+    "ethics_risk": "high",
+    "ethics_note": "Reaction formats invite staging. Reactions must be genuine and the subject must consent; never present acted reactions as real or exaggerate them in the edit.",
+    "evidence": "O",
+    "evidence_note": "Faces and emotional expressions attract attention preferentially in vision research; the hook format is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-018",
+    "name": "The Unnamed Subject",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[SURPRISING ATTRIBUTE OF A PERSON, PLACE OR THING] - and you've [USED OR SEEN] [THEIR WORK]. [IDENTITY WITHHELD].",
+    "explanation": "Describes a subject through surprising attributes and withholds who or what it is. Viewers start guessing, and the link to their own life ('you've used it') adds self-relevance. The name is the payoff, so the gap is clear and short.",
+    "mechanisms": [
+      "information-gap",
+      "self-relevance",
+      "expectation-violation"
+    ],
+    "example": "A dentist helped invent one of the sweetest treats at every fair. You've probably eaten it off a stick.",
+    "first_frame": "A sepia portrait of a man in an 1890s suit with his face cropped out, a vintage dentist's chair beside him, on-screen text 'a dentist invented this'.",
+    "categories": [
+      "history",
+      "facts-trivia",
+      "education",
+      "storytelling",
+      "business"
+    ],
+    "strengths": [
+      "A guessing game without asking a question",
+      "Pairs well with archival images",
+      "Irony (a dentist and candy floss) adds humour"
+    ],
+    "weaknesses": [
+      "Famous subjects are guessed instantly",
+      "Obscure subjects give no 'aha' unless the thing they made is famous",
+      "Attribution needs care: co-inventors are often left out"
+    ],
+    "common_mistakes": [
+      "A frame-1 clue that names the thing",
+      "Giving sole credit when it was shared",
+      "Dragging the clues out past the point of interest"
+    ],
+    "variations": [
+      "Place: 'This town [REMARKABLE FACT]. You've almost certainly [CONNECTION].'",
+      "Company or product origin told without the brand name until the end",
+      "Clue ladder: three clues of increasing obviousness"
+    ],
+    "payoff_requirement": "Name the subject by second 8-15 and add one fact that makes the reveal satisfying (the irony or the contrast).",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-019",
+    "name": "The Hidden Rule",
+    "family": "curiosity",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "There's a rule in [PLACE, ACTIVITY OR COMMUNITY] that [OUTSIDERS DON'T KNOW] - and breaking it [HINT AT THE CONSEQUENCE].",
+    "explanation": "Claims an unseen rule governs a familiar activity and hints at the cost of breaking it. Rules imply insider knowledge and social stakes, so the viewer wants the rule out of curiosity and to avoid embarrassment (loss aversion).",
+    "mechanisms": [
+      "information-gap",
+      "loss-aversion",
+      "identity"
+    ],
+    "example": "Tournament chess has a rule about which hand you use, and breaking it can get you penalised.",
+    "first_frame": "Over-the-shoulder shot at a tournament board: one hand moving a knight while the other hovers over the chess clock, on-screen text 'which hand?'.",
+    "categories": [
+      "sports",
+      "gaming",
+      "education",
+      "facts-trivia",
+      "tutorials"
+    ],
+    "strengths": [
+      "Appeals to beginners (avoid the mistake) and experts (prove they know it)",
+      "Every niche has rules and etiquette: kitchens, gyms, sports, travel",
+      "The payoff is crisp and checkable"
+    ],
+    "weaknesses": [
+      "Regional or outdated rules start disputes",
+      "If the rule is obvious, there's no payoff",
+      "Etiquette 'rules' are often opinions dressed as facts"
+    ],
+    "common_mistakes": [
+      "Presenting a personal etiquette preference as an official rule",
+      "Exaggerating the penalty",
+      "Not naming the rulebook or authority"
+    ],
+    "variations": [
+      "Unwritten etiquette: 'There's an unwritten rule in [PLACE] about [HINT].'",
+      "Travel: 'In [COUNTRY], [ACTION] means something you'd never guess.'",
+      "Game rule: 'There's a rule in [GAME] most players have never read.'"
+    ],
+    "payoff_requirement": "State the rule and its source (rulebook article, official guidance) within 10 seconds, then show it in practice.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CUR-020",
+    "name": "Identical Pair, Different Outcome",
+    "family": "curiosity",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[TWO ITEMS THAT LOOK IDENTICAL]. Same [CONTROLLED INPUTS]. One [GOOD OUTCOME], one [BAD OUTCOME]. The difference [HINT AT WHERE OR WHEN].",
+    "explanation": "Puts two near-identical things side by side with opposite outcomes. The contrast draws the eye, and naming the controlled inputs ('same flour, same oven') leaves one hidden variable as the only gap. Viewers scan the frame for the difference.",
+    "mechanisms": [
+      "contrast",
+      "information-gap",
+      "concreteness"
+    ],
+    "example": "Same flour, same oven, same recipe. One loaf rose, one didn't. The difference happened before the oven was even on.",
+    "first_frame": "Two loaves side by side on a wooden board, one tall and domed, one flat and dense, an identical bag of flour behind each, on-screen text 'same recipe'.",
+    "categories": [
+      "tutorials",
+      "science",
+      "experiments",
+      "education",
+      "sports",
+      "technology"
+    ],
+    "strengths": [
+      "Visual contrast reads instantly, even muted",
+      "Teaches one variable cleanly",
+      "Viewers guess the variable in the comments"
+    ],
+    "weaknesses": [
+      "Requires actually making both versions",
+      "If the difference is visible, there is no gap",
+      "Close to before-and-after content, so it needs the 'same inputs' line to stand apart"
+    ],
+    "common_mistakes": [
+      "Changing more than one variable and crediting the result to one",
+      "Deliberately ruining the 'bad' version",
+      "Giving away the variable in the caption"
+    ],
+    "variations": [
+      "Two people, same workout, different results: the variable is technique",
+      "Two identical-looking products, very different lifespans",
+      "Two screenshots, one setting changed"
+    ],
+    "payoff_requirement": "Name the single difference by mid-video, show it happening side by side, and end on both results again.",
+    "ethics_risk": "medium",
+    "ethics_note": "Change only the variable you claim, and don't sabotage the 'bad' version to make the difference look bigger.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "MYS-001",
+    "name": "Unexplained Event Report",
+    "family": "mystery",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "In [YEAR], in [PLACE], [STRANGE EVENT]. [WHAT MAKES IT HARD TO EXPLAIN].",
+    "explanation": "Reports a real, dated event that resists an easy explanation. A specific date and place signal that it really happened, and the unexplained element opens a suspenseful gap; viewers stay for the evidence and the competing explanations.",
+    "mechanisms": [
+      "information-gap",
+      "novelty",
+      "concreteness",
+      "narrative-transportation"
+    ],
+    "example": "In July 1518, people in Strasbourg started dancing in the streets, and some reportedly kept going for days.",
+    "first_frame": "A woodcut-style illustration of figures dancing in a cobbled square, the camera slowly pushing in, on-screen text 'Strasbourg, 1518'.",
+    "categories": [
+      "history",
+      "documentary",
+      "storytelling",
+      "facts-trivia",
+      "science",
+      "education"
+    ],
+    "strengths": [
+      "Real events carry built-in credibility and stakes",
+      "History, science and nature give a deep supply of cases",
+      "Suits multi-part series"
+    ],
+    "weaknesses": [
+      "Many 'unexplained' events have good explanations, so the framing can mislead",
+      "Needs careful sourcing; secondary retellings drift",
+      "Long, complex cases compress badly into 30 seconds"
+    ],
+    "common_mistakes": [
+      "Calling something unexplained when historians or scientists have a leading explanation",
+      "Ending with only 'nobody knows' and no evidence",
+      "Using AI images or reconstructions presented as historical records"
+    ],
+    "variations": [
+      "Open case: '[NUMBER] years later, [CASE] is still open. Here's what is actually known.'",
+      "Natural recurring event: 'Every [SEASON], [PLACE] [STRANGE EVENT].'",
+      "Recent: an odd news event plus what investigators have found so far"
+    ],
+    "payoff_requirement": "By the last third, set out the leading explanations with their evidence and say plainly what is known, what is debated and what is unknown.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't present solved or well-explained events as unexplained, label reconstructions and AI imagery, and treat real victims and their families with dignity.",
+    "evidence": "O",
+    "evidence_note": "Structural-affect theory of stories (Brewer & Lichtenstein 1982) links withheld outcomes and causes to suspense and curiosity; not tested on short-form.",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "MYS-002",
+    "name": "Found Object Origin Hunt",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "I found [SPECIFIC OBJECT] in [UNEXPECTED PLACE]. [THE CLUE THAT MAKES IT STRANGE]. So I tracked down [WHERE IT CAME FROM OR WHOSE IT WAS].",
+    "explanation": "A physical object with an unknown history becomes a case. The object is concrete and on screen, and an oddly specific clue (a date, a name, a number) narrows the question and promises the investigation will reach somewhere definite.",
+    "mechanisms": [
+      "information-gap",
+      "concreteness",
+      "narrative-transportation",
+      "novelty"
+    ],
+    "example": "Behind the skirting board of my 1930s flat I found a tin with 14 keys and a 1952 tram ticket. It took me a month to find out whose it was.",
+    "first_frame": "A dusty biscuit tin open on bare floorboards, a tangle of old keys and a yellowed tram ticket on top, lit by a phone torch, on-screen text 'found in my wall'.",
+    "categories": [
+      "documentary",
+      "history",
+      "storytelling",
+      "entertainment"
+    ],
+    "strengths": [
+      "Authentic finds are shareable and invite viewers to help",
+      "Each investigation step is a natural mid-video beat",
+      "Works as a series that viewers follow"
+    ],
+    "weaknesses": [
+      "Real finds are rare, which tempts staging",
+      "The answer is often mundane",
+      "Archive research can take weeks"
+    ],
+    "common_mistakes": [
+      "Staging or planting a find",
+      "Implying a dramatic history without evidence",
+      "Publishing private details about living people or their families"
+    ],
+    "variations": [
+      "Note: 'Someone left this on my [CAR OR DOOR]: [CRYPTIC TEXT].'",
+      "Second-hand: 'This came inside a [CHEAP ITEM] from a charity shop.'",
+      "Digital: an old camera roll, hard drive or voicemail tape"
+    ],
+    "payoff_requirement": "Show at least one real investigative step by mid-video, and give an answer (or an honest 'still unknown' with what was ruled out) by the end or in a clearly labelled part 2.",
+    "ethics_risk": "high",
+    "ethics_note": "This format invites staging. Never plant a find or invent its history, get consent before naming families, and say so when the answer is ordinary.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "MYS-003",
+    "name": "What Happens Next Setup",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "movement",
+      "text"
+    ],
+    "structure": "[SUBJECT] is [N] seconds away from [TRIGGER] for the first time. [OUTCOME UNKNOWN TO EVERYONE, WITHHELD UNTIL IT HAPPENS].",
+    "explanation": "Shows a subject on the brink of a first encounter whose result nobody, creator included, can predict, and promises the moment within a stated number of seconds. Anticipation of an uncertain outcome is suspense in its simplest form, and because the promised wait is short, staying costs the viewer almost nothing. Unlike a demonstration, the outcome is not known or described in advance.",
+    "mechanisms": [
+      "anticipation",
+      "information-gap",
+      "motion-salience"
+    ],
+    "example": "My parrot is five seconds away from seeing a mirror for the first time. Nobody knows what she'll do, including me.",
+    "first_frame": "A green parrot on a perch, head cocked, as a hand slides a small mirror in from the edge of the frame, on-screen text 'first time'.",
+    "categories": [
+      "entertainment",
+      "comedy",
+      "science",
+      "experiments",
+      "challenges"
+    ],
+    "strengths": [
+      "Very low ask: the payoff is seconds away",
+      "Works for animals, children, physics and machines",
+      "A surprising outcome loops naturally"
+    ],
+    "weaknesses": [
+      "Lives or dies on the outcome being interesting",
+      "Often overpromised",
+      "Needs real footage of the actual outcome"
+    ],
+    "common_mistakes": [
+      "Promising drama when the reaction is mild",
+      "Cutting footage to manufacture an outcome",
+      "Padding the wait with slow motion"
+    ],
+    "variations": [
+      "Freeze-frame just before the outcome with 'wait for it'",
+      "Countdown: '[NUMBER] seconds before [EVENT].'",
+      "Point of no return: the moment something tips, launches or lets go"
+    ],
+    "payoff_requirement": "Show the outcome within the time promised (ideally under 10 seconds), in footage continuous enough to be believable, then replay the key moment.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't cut or stage footage to manufacture an outcome, and don't frighten or distress animals or people for a reaction.",
+    "evidence": "O",
+    "evidence_note": "Suspense as anticipation of a withheld outcome (Brewer & Lichtenstein 1982); untested on short-form.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "MYS-004",
+    "name": "Viewer Knows, Subject Doesn't",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[SUBJECT] has no idea [WHAT THE VIEWER CAN SEE IS ABOUT TO HAPPEN].",
+    "explanation": "Gives the viewer information the on-screen subject lacks: the party behind the door, the twist on its way. This is suspense in Hitchcock's sense (the viewer knows the event is coming but not exactly when or how the subject will react), and it holds viewers until the subject finds out.",
+    "mechanisms": [
+      "anticipation",
+      "emotional-arousal",
+      "narrative-transportation"
+    ],
+    "example": "My dad has no idea the whole street is waiting behind that door for his 70th.",
+    "first_frame": "A hallway shot: in the background a man carries shopping up the path toward the front door; in the foreground dozens of neighbours crouch in silence holding balloons. On-screen text 'he has no idea'.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "comedy",
+      "challenges"
+    ],
+    "strengths": [
+      "Strong emotional payoff (surprise, joy, laughter)",
+      "The setup frame is visually rich and readable",
+      "Widely shared in family and community circles"
+    ],
+    "weaknesses": [
+      "Needs a real event and careful camera placement",
+      "The same structure powers cruel pranks",
+      "The reaction may be smaller than the build-up"
+    ],
+    "common_mistakes": [
+      "Using it for humiliation pranks",
+      "Staging a 'surprise' the subject knew about",
+      "Long waiting footage before the moment of discovery"
+    ],
+    "variations": [
+      "Comic: 'He doesn't know the cat is behind the curtain.'",
+      "Gift reveal: 'She thinks it's a [SMALL THING].'",
+      "Historical dramatic irony with archive footage (handled with care)"
+    ],
+    "payoff_requirement": "Show the moment of discovery and the genuine reaction within the time the setup implies (usually under 20 seconds).",
+    "ethics_risk": "medium",
+    "ethics_note": "Use it for kind surprises. Don't humiliate or distress people, never fake the subject's ignorance, and get consent before posting.",
+    "evidence": "O",
+    "evidence_note": "Suspense from viewer foreknowledge is central to Zillmann's suspense theory; not tested on short-form.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "MYS-005",
+    "name": "Clue-by-Clue Investigation",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Using only [LIMITED EVIDENCE], I worked out [WHERE, WHEN OR WHO]. Clue one: [FIRST CLUE].",
+    "explanation": "Frames the video as a deduction from limited evidence and starts handing over clues at once. The constraint ('only the shadows') makes the solve impressive, and each clue is a small payoff that moves the gap forward. Viewers play detective alongside.",
+    "mechanisms": [
+      "information-gap",
+      "anticipation",
+      "specificity"
+    ],
+    "example": "Using only a shadow, a shop sign and the shape of a number plate, I found where this 1970s holiday photo was taken. Clue one: the shadow.",
+    "first_frame": "A faded square 1970s photo of a family on a seafront, a red circle drawn around a long shadow on the pavement, on-screen text 'clue 1'.",
+    "categories": [
+      "documentary",
+      "history",
+      "education",
+      "entertainment",
+      "technology"
+    ],
+    "strengths": [
+      "Teaches a method while entertaining",
+      "Viewers send in their own mysteries, which feeds a series",
+      "Each clue is a built-in retention beat"
+    ],
+    "weaknesses": [
+      "Needs real research and sound reasoning",
+      "Dangerous with recent photos of private people",
+      "Weak clue logic gets picked apart in comments"
+    ],
+    "common_mistakes": [
+      "Locating or identifying private individuals",
+      "Skipping the reasoning so the answer feels arbitrary",
+      "Revealing the answer before the clues"
+    ],
+    "variations": [
+      "When: date a photo from the objects in it",
+      "Who made it: identify a maker from marks or stamps",
+      "Viewer-submitted mystery photos, solved on camera"
+    ],
+    "payoff_requirement": "Explain each clue quickly (one every 5-10 seconds) and finish with the answer plus a confirming source (map match, archive record).",
+    "ethics_risk": "medium",
+    "ethics_note": "Only investigate historical, public or consenting subjects. Never locate or identify private people from their photos.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "MYS-006",
+    "name": "Records Don't Match",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[OFFICIAL RECORD, LABEL OR MAP] says [X]. [PHYSICAL EVIDENCE] says [Y]. One of them is wrong.",
+    "explanation": "Sets two sources against each other. Unlike a paradox, one claim must be false, so the conflict poses a clear question (which one, and why?) with an investigative payoff. Physical evidence the viewer can see makes the case concrete.",
+    "mechanisms": [
+      "conflict",
+      "information-gap",
+      "concreteness"
+    ],
+    "example": "The plaque says this bridge was built in 1842. The bolts holding it together weren't made until the 1890s.",
+    "first_frame": "Split view: a weathered bronze plaque reading '1842' and a close-up of a machine-made hex bolt on rusted iron girders, on-screen text 'one of these is wrong'.",
+    "categories": [
+      "history",
+      "documentary",
+      "education",
+      "science"
+    ],
+    "strengths": [
+      "Clear stakes: truth against error",
+      "Evidence the viewer can see",
+      "Teaches source criticism"
+    ],
+    "weaknesses": [
+      "Interpreting evidence correctly needs expertise",
+      "The resolution is often 'it was repaired later'",
+      "Accusatory framing can be unfair to the source"
+    ],
+    "common_mistakes": [
+      "Assuming fraud when renovation or a clerical error explains it",
+      "Misreading the physical evidence",
+      "Accusing an institution of lying without evidence"
+    ],
+    "variations": [
+      "Phantom map feature: an island charted for decades that a ship sailed straight through",
+      "Label against lab test: 'The label says [X]. The test says [Y].'",
+      "Two eyewitness accounts of the same moment"
+    ],
+    "payoff_requirement": "Explain which source is wrong and why, with evidence, by the end; if unresolved, say exactly what would resolve it.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't accuse people or organisations of lying when error or later repair explains the mismatch; show your evidence.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "MYS-007",
+    "name": "Last Known Moment",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This is [ONE OF] the last [PHOTOS, RECORDINGS OR SIGHTINGS] of [SUBJECT] before [DISAPPEARANCE OR CHANGE].",
+    "explanation": "Presents an artefact from just before something changed. The viewer reads the image for clues, and knowing that a loss follows adds emotional weight. Knowing the outcome need not kill interest: in one study, short stories with spoilers were enjoyed as much or more.",
+    "mechanisms": [
+      "emotional-arousal",
+      "information-gap",
+      "narrative-transportation"
+    ],
+    "example": "This is one of the last photos of Shackleton's ship before the ice crushed her. In 2022, she was found three kilometres down.",
+    "first_frame": "A black-and-white photo of a three-masted ship locked in pack ice, the camera pushing slowly toward the masts, on-screen text '1915'.",
+    "categories": [
+      "history",
+      "documentary",
+      "storytelling",
+      "science",
+      "sports"
+    ],
+    "strengths": [
+      "Archive material gives instant gravity",
+      "Combines mystery and emotion",
+      "Works for history, ecology (the last of a species), buildings and discontinued products"
+    ],
+    "weaknesses": [
+      "Easily exploitative when real people died or vanished",
+      "Archive rights can be a problem",
+      "The sombre tone doesn't fit every audience or feed"
+    ],
+    "common_mistakes": [
+      "Treating tragedies as entertainment without context or respect",
+      "Claiming 'the last photo' without verifying it",
+      "Adding colourisation or sound effects without disclosure"
+    ],
+    "variations": [
+      "Last of a kind: 'This is the last [ANIMAL OR MACHINE] of its kind.'",
+      "Place: 'This street, the day before [EVENT].'",
+      "Product: 'The final [PRODUCT] off the line.'"
+    ],
+    "payoff_requirement": "Tell what happened next and what is known now (recovery, findings) by the last third, with dates and sources.",
+    "ethics_risk": "medium",
+    "ethics_note": "Verify 'last' claims (say 'one of the last' if unsure), treat victims and families with dignity, and disclose colourisation or reconstruction.",
+    "evidence": "O",
+    "evidence_note": "Spoilers did not reduce, and sometimes increased, enjoyment of short stories in Leavitt & Christenfeld 2011 (single study, printed stories).",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "MYS-008",
+    "name": "Recurring Anomaly Hunt",
+    "family": "mystery",
+    "modalities": [
+      "audio",
+      "visual",
+      "spoken"
+    ],
+    "structure": "Every [INTERVAL], [STRANGE RECURRING PHENOMENON] happens in [PLACE]. I [SET UP A METHOD] to find the cause.",
+    "explanation": "Describes a repeating personal anomaly and announces a method for catching it. Because it recurs, it can be caught on camera, and the method promises a real answer rather than speculation. Viewers stay for the catch.",
+    "mechanisms": [
+      "information-gap",
+      "anticipation",
+      "concreteness"
+    ],
+    "example": "Every night at 2:40 a.m., my kitchen makes one loud click. I taped three microphones around it to find out what it is.",
+    "first_frame": "A dark kitchen lit by a laptop showing an audio waveform with a single spike labelled '2:40 a.m.', three small microphones taped to the cupboards.",
+    "categories": [
+      "science",
+      "documentary",
+      "entertainment",
+      "experiments",
+      "technology"
+    ],
+    "strengths": [
+      "Everyone has a strange noise or habit at home, so it's relatable",
+      "The method adds a science-literacy angle",
+      "Ordinary answers (a cooling pipe, a pet) are still satisfying"
+    ],
+    "weaknesses": [
+      "The answer may be boring",
+      "Investigation footage is long and needs tight editing",
+      "Paranormal framing tempts exaggeration"
+    ],
+    "common_mistakes": [
+      "Framing it as paranormal for clicks",
+      "Never revealing the cause",
+      "Faking or adding the anomaly in post"
+    ],
+    "variations": [
+      "Pet behaviour: 'Every evening my dog stares at the same corner.'",
+      "Escalation: 'First [ODD THING], then [ODDER THING], then [ODDEST THING].'",
+      "Neighbourhood: a sound the whole street hears"
+    ],
+    "payoff_requirement": "Show the anomaly being captured and its cause identified by the end, with the recording or footage as evidence.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't imply supernatural causes you don't believe in, don't fake the anomaly, and report an ordinary answer honestly.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "MYS-009",
+    "name": "Unopened Container Reveal",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This [BOX, SAFE, ROOM OR CAPSULE] hasn't been opened since [DATE]. [WHO SEALED IT OR WHY NOBODY CAN OPEN IT].",
+    "explanation": "A sealed space with a known closing date implies contents frozen in time. Uncertainty about the contents, plus the certainty that it will be opened, builds suspense, and the opening itself is a strong visual payoff.",
+    "mechanisms": [
+      "anticipation",
+      "information-gap",
+      "stakes"
+    ],
+    "example": "This safe came with our farmhouse. The last owner left in 1987, and nobody has the code.",
+    "first_frame": "A heavy green iron safe in a barn, dust on the dial, a locksmith's tool bag open beside it, on-screen text 'unopened since 1987'.",
+    "categories": [
+      "entertainment",
+      "history",
+      "documentary",
+      "storytelling"
+    ],
+    "strengths": [
+      "The opening moment is an obvious climax",
+      "Works live or as a two-part series",
+      "The time-capsule angle adds nostalgia"
+    ],
+    "weaknesses": [
+      "Contents are usually disappointing",
+      "The format is notorious for staged contents",
+      "Opening can take a long time to film"
+    ],
+    "common_mistakes": [
+      "Hyping 'treasure', then showing old paperwork with no context",
+      "Planting or swapping contents",
+      "Opening someone else's property without permission"
+    ],
+    "variations": [
+      "Slow approach: the camera moving toward a locked door or attic hatch",
+      "Time capsule opened on schedule",
+      "Sealed vintage product opened for the first time (a boxed game, a tin)"
+    ],
+    "payoff_requirement": "Open it on camera within the video (or a clearly labelled part 2) and show the contents unedited, with context for anything found.",
+    "ethics_risk": "high",
+    "ethics_note": "This format invites staging. Never plant or swap contents, don't hype treasure you haven't seen, get the owner's permission, and if it's empty, show it empty.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "MYS-010",
+    "name": "Strange Footage Verified",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This clip of [IMPOSSIBLE-LOOKING EVENT] keeps going round. I tracked down [WHERE, WHEN OR HOW] it was filmed.",
+    "explanation": "Starts from footage viewers may already have seen and doubted. It turns passive scepticism into an investigation with a binary question (real or not?), and each verification step is a beat on the way to a verdict.",
+    "mechanisms": [
+      "information-gap",
+      "conflict",
+      "novelty"
+    ],
+    "example": "This clip of a lake 'boiling' with no heat source keeps showing up on my feed. I found where it was filmed, and what's actually coming up through the water.",
+    "first_frame": "A phone-screen recording of the viral clip, bubbles erupting across a still lake, a magnifying-glass graphic over it, on-screen text 'real?'.",
+    "categories": [
+      "science",
+      "news",
+      "documentary",
+      "technology",
+      "commentary",
+      "education"
+    ],
+    "strengths": [
+      "Rides existing attention on a circulating clip",
+      "Teaches media literacy",
+      "Ends with a clear verdict"
+    ],
+    "weaknesses": [
+      "Using the original clip raises credit and rights questions",
+      "Verification is sometimes inconclusive",
+      "Viral topics go stale quickly"
+    ],
+    "common_mistakes": [
+      "Reusing the original clip without credit or permission",
+      "Declaring it fake without evidence",
+      "Replaying the false claim so often that it becomes the takeaway"
+    ],
+    "variations": [
+      "AI check: 'Is this footage AI? Here are the tells.'",
+      "Old photo authenticity: who took it and when",
+      "Claim in a clip: tracing a viral statement to its original source"
+    ],
+    "payoff_requirement": "Give a clear verdict (real, staged, edited, misattributed or unknown) with the evidence by the end, and keep the verdict on screen so it travels with clips of the video.",
+    "ethics_risk": "medium",
+    "ethics_note": "Credit the original, state the verdict clearly so the false version isn't the takeaway, and don't accuse a creator of faking without evidence.",
+    "evidence": "O",
+    "evidence_note": "Corrections work better when they supply an alternative explanation rather than only 'false' (Lewandowsky et al. 2012); this concerns belief correction, not watch time.",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "MYS-011",
+    "name": "Suspect Lineup",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Someone [DID STRANGE THING]. The suspects: [A], [B] and [C]. [HOW THE CULPRIT WILL BE CAUGHT].",
+    "explanation": "Lists candidates up front and lets the viewer back one. The lineup gives each viewer a personal stake (their guess), turning the reveal into a test of their prediction, and suspects with personalities add comedy.",
+    "mechanisms": [
+      "anticipation",
+      "humor",
+      "information-gap"
+    ],
+    "example": "Something has been eating only the ripe tomatoes in my garden. Suspects: the neighbour's cat, a fox and my own dog. One trail camera.",
+    "first_frame": "Three printed 'mugshot' photos (a ginger cat, a fox, a golden retriever) pinned above a bitten tomato on a garden table, on-screen text 'who did it?'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "storytelling",
+      "documentary"
+    ],
+    "strengths": [
+      "Built-in participation: viewers post their guesses",
+      "Comedy potential with pets and family",
+      "A clear, filmable payoff"
+    ],
+    "weaknesses": [
+      "If one suspect is obviously guilty, there's no suspense",
+      "Needs real evidence for the reveal",
+      "Human suspects can turn into public blame"
+    ],
+    "common_mistakes": [
+      "Naming real people (neighbours, co-workers) as suspects without consent",
+      "Faking the culprit footage",
+      "Listing more suspects than viewers can remember (keep to three)"
+    ],
+    "variations": [
+      "Household: 'Who keeps leaving the freezer open?'",
+      "Ingredient: 'Which ingredient ruined the cake? Suspects: [A], [B], [C].'",
+      "Historical whodunnit with documented suspects"
+    ],
+    "payoff_requirement": "Reveal the culprit with evidence (footage or a test) by the end and acknowledge who guessed right.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't name or shame real people as suspects without their consent, and the evidence footage must be real.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "MYS-012",
+    "name": "Hidden Message Decoded",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "There's a hidden [IMAGE, MESSAGE OR SYMBOL] in [WORK OR OBJECT]. [HOW IT WAS HIDDEN - ANGLE, LIGHT OR CODE].",
+    "explanation": "Claims something was deliberately concealed in a known work and hints at how to see it. Deliberate concealment implies intent and a story behind it, and the method promises a visual 'click' when the message appears.",
+    "mechanisms": [
+      "information-gap",
+      "visual-salience",
+      "novelty"
+    ],
+    "example": "There's a skull hidden in this 1533 painting, and you can only see it from one spot in the room.",
+    "first_frame": "A full painting of two richly dressed men with a strange grey smear across the floor at the bottom, the smear faintly outlined, on-screen text 'look at the floor'.",
+    "categories": [
+      "history",
+      "education",
+      "facts-trivia",
+      "documentary",
+      "gaming"
+    ],
+    "strengths": [
+      "A visual 'aha' moment",
+      "Art, film, logos, banknotes and games supply examples",
+      "Rewatchable: viewers go back to find it themselves"
+    ],
+    "weaknesses": [
+      "Famous examples are well known",
+      "Many 'hidden messages' are pareidolia or fan myths",
+      "Needs high-resolution images and the rights to show them"
+    ],
+    "common_mistakes": [
+      "Presenting fan theories as the creator's intent",
+      "Claiming secret symbolism without documentation",
+      "Using low-resolution images where the detail is invisible on a phone"
+    ],
+    "variations": [
+      "Logo with a hidden shape",
+      "Game Easter egg and how players found it",
+      "Cipher or code decoded step by step on screen"
+    ],
+    "payoff_requirement": "Make the hidden element clearly visible (change the angle, overlay, decode) within 5-10 seconds of the hook, then explain who hid it and why, if that is known.",
+    "ethics_risk": "medium",
+    "ethics_note": "Separate documented intent from fan theory, and don't claim hidden symbolism without evidence.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "MYS-013",
+    "name": "Unattended Camera Timestamp",
+    "family": "mystery",
+    "modalities": [
+      "visual",
+      "text",
+      "audio"
+    ],
+    "structure": "I left a camera running in [PLACE] for [DURATION]. At [TIMESTAMP], [HINT THAT SOMETHING UNEXPECTED APPEARED].",
+    "explanation": "Unattended footage feels unscripted because nobody controlled what appeared in it. A precise timestamp signals that something definite happened at a definite moment, giving the viewer an exact gap to wait for.",
+    "mechanisms": [
+      "anticipation",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "I left a camera by the hollow log at the bottom of my garden for 30 nights. On night 19, at 3:12 a.m., something new showed up.",
+    "first_frame": "A grainy infrared trail-camera frame of a hollow log, the timestamp '03:12 NIGHT 19' burned into the corner, faint movement at the edge of the frame.",
+    "categories": [
+      "documentary",
+      "science",
+      "entertainment",
+      "experiments"
+    ],
+    "strengths": [
+      "Camera-trap texture reads as authentic",
+      "Suits wildlife, pets, homes and time-lapses",
+      "Gives the editor an exact moment to cut to"
+    ],
+    "weaknesses": [
+      "Most footage is empty, so sessions are long",
+      "The payoff depends on luck",
+      "Privacy problems if people walk into shot"
+    ],
+    "common_mistakes": [
+      "Recording neighbours or passers-by without consent",
+      "Hyping a hedgehog as 'something terrifying'",
+      "Faking or editing timestamps"
+    ],
+    "variations": [
+      "Time-lapse: 'I filmed [PLANT OR PROCESS] for [DURATION]. Watch day [N].'",
+      "Pet cam: 'What my dog does at 1 p.m. when nobody's home.'",
+      "Underwater or nest-box camera"
+    ],
+    "payoff_requirement": "Cut to the timestamped moment within 5-10 seconds, show the event unedited, then identify what appeared.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't record people without consent, describe what appears accurately, and keep timestamps genuine.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "MYS-014",
+    "name": "Impossible Disappearance",
+    "family": "mystery",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[THING OR PET] vanished from [SEALED PLACE] - [WHY EVERY EXIT WAS CLOSED]. [HINT THAT IT NEVER LEFT OR TURNED UP SOMEWHERE ODD].",
+    "explanation": "The locked-room puzzle: something disappears under conditions that seem to rule out every exit. The impossibility is a strong expectation violation, and the viewer stays for the mechanism, which is often funny or clever.",
+    "mechanisms": [
+      "expectation-violation",
+      "information-gap",
+      "anticipation"
+    ],
+    "example": "Every window shut, the door locked, and my cat was gone for 26 hours. He never left the flat.",
+    "first_frame": "A small flat's living room with an empty cat bed, every window visibly latched, a hand holding a home-made 'missing cat' flyer, on-screen text 'he never left'.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "comedy",
+      "documentary"
+    ],
+    "strengths": [
+      "A strong puzzle pull",
+      "Answers (inside the sofa lining) are often funny",
+      "Relatable for pet owners and anyone who loses things"
+    ],
+    "weaknesses": [
+      "Needs a real incident",
+      "The answer can be anticlimactic",
+      "Distressing if it involves a real missing person, so avoid that"
+    ],
+    "common_mistakes": [
+      "Using real missing-person cases as puzzles",
+      "Staging a pet's disappearance",
+      "Revealing the location in the opening line"
+    ],
+    "variations": [
+      "Object: 'My keys vanished from a locked car.'",
+      "Digital: 'A file disappeared from a drive nobody touched.'",
+      "Magic explainer: how a stage illusion made something vanish"
+    ],
+    "payoff_requirement": "Reveal where and how by the end, with evidence (footage or a demonstration of the route).",
+    "ethics_risk": "medium",
+    "ethics_note": "Never stage a pet's disappearance, and don't turn real missing-person cases into puzzles.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "MYS-015",
+    "name": "Local Legend Investigation",
+    "family": "mystery",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "Everyone in [PLACE OR COMMUNITY] says [LOCAL LEGEND]. I [GOT ACCESS OR DID THE RESEARCH] to find out if it's true.",
+    "explanation": "Takes a belief shared by a community and promises to test it with the verdict left open. The open verdict creates suspense, and local identity drives sharing within that community, which seeds a natural first audience.",
+    "mechanisms": [
+      "information-gap",
+      "identity",
+      "anticipation",
+      "narrative-transportation"
+    ],
+    "example": "Every kid in my town swore there was a tunnel under the old railway station. I got permission from the council to look.",
+    "first_frame": "A boarded-up Victorian station platform with a rusted iron hatch in the floor, a torch beam on it, a signed permission letter in the presenter's hand, on-screen text 'is the tunnel real?'.",
+    "categories": [
+      "documentary",
+      "history",
+      "storytelling",
+      "entertainment"
+    ],
+    "strengths": [
+      "Built-in local audience that shares",
+      "Combines history and exploration",
+      "The verdict is a clear payoff"
+    ],
+    "weaknesses": [
+      "Access can be hard to get",
+      "The honest answer is often 'no'",
+      "Old structures can be dangerous"
+    ],
+    "common_mistakes": [
+      "Trespassing or entering unsafe buildings",
+      "Pretending to find evidence",
+      "Mocking the people who believe the legend"
+    ],
+    "variations": [
+      "Family legend: 'My family says my great-grandad [CLAIM]. I checked the records.'",
+      "School or workplace legend",
+      "Game legend: 'Players say if you [ACTION] in [GAME], [RESULT].'"
+    ],
+    "payoff_requirement": "Reach a verdict (true, false or partly true) with evidence such as documents or access footage by the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Get permission for access, don't fabricate evidence, and report a 'no' as a no.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "CON-001",
+    "name": "Stop Doing It",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "Stop [COMMON HABIT]. [THE CONSEQUENCE OR A HINT AT THE BETTER WAY].",
+    "explanation": "Opens with a negative command aimed at a habit many viewers have. Being told you're doing something wrong triggers loss aversion and self-relevance, so viewers stay to check whether they're guilty and to get the fix. Negative words raised click-through in a large archive of news-headline A/B tests.",
+    "mechanisms": [
+      "loss-aversion",
+      "self-relevance",
+      "conflict",
+      "utility"
+    ],
+    "example": "Stop rinsing raw chicken in the sink. It doesn't clean it, it sprays it.",
+    "first_frame": "Hands holding a raw chicken under a running tap, droplets spraying onto a nearby chopping board and a bowl of salad leaves, red on-screen text 'STOP'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "science",
+      "sports",
+      "technology",
+      "business"
+    ],
+    "strengths": [
+      "Prompts an instant self-check: 'do I do this?'",
+      "Pairs well with a visible consequence (the splash)",
+      "Useful corrections get saved and shared"
+    ],
+    "weaknesses": [
+      "A scolding tone can repel viewers",
+      "Overused; feeds full of 'stop doing X' breed distrust",
+      "Many corrected habits are harmless and the harm gets overstated"
+    ],
+    "common_mistakes": [
+      "Correcting something harmless and inflating the harm",
+      "Not giving the alternative",
+      "Basing the correction on one study or an anecdote"
+    ],
+    "variations": [
+      "Conditional: 'If you [HABIT], stop.'",
+      "Relief: 'You can stop [CHORE]. It doesn't do anything.'",
+      "Goal-linked: 'Stop [HABIT] if you want [GOAL].'"
+    ],
+    "payoff_requirement": "Show why within 5-10 seconds (the consequence) and give the better method by the end; name the authority behind safety or health corrections.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only correct habits where the evidence supports the correction, state the real size of the risk, and always give the alternative.",
+    "evidence": "M",
+    "evidence_note": "Negative words increased click-through in Upworthy headline experiments (Robertson et al. 2023, Nature Human Behaviour). Text news headlines, not video, and the per-word effect was small.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-002",
+    "name": "Myth-Fact Split Screen",
+    "family": "contrarian",
+    "modalities": [
+      "text",
+      "visual",
+      "spoken"
+    ],
+    "structure": "FACT - [TRUE STATEMENT]. You've probably heard [MYTH]. [WHY THE MYTH IS WRONG]. So - [FACT RESTATED].",
+    "explanation": "A labelled correction that leads with the fact, then names the myth, explains the error and restates the fact. This 'truth sandwich' order is what debunking researchers recommend so the myth is not the thing remembered. Clear labels let the viewer see what is true at a glance, and the clash between the two claims holds attention.",
+    "mechanisms": [
+      "conflict",
+      "contrast",
+      "expectation-violation"
+    ],
+    "example": "FACT: goldfish can learn tasks and remember them for months. The '3-second memory' line isn't backed by the research.",
+    "first_frame": "Split screen: a green 'FACT' label over a goldfish nudging a feeding lever in a tank; a red 'MYTH' label over the words '3-second memory'.",
+    "categories": [
+      "education",
+      "science",
+      "facts-trivia",
+      "history",
+      "tutorials"
+    ],
+    "strengths": [
+      "Scannable without sound",
+      "The structure lowers the chance viewers remember the myth as true",
+      "A repeatable series format"
+    ],
+    "weaknesses": [
+      "Less suspense than leading with the myth",
+      "A common format, so the content has to be fresh",
+      "The myth must be genuinely widespread or there's nothing to correct"
+    ],
+    "common_mistakes": [
+      "Putting the myth in the biggest text so it's what sticks",
+      "Labelling a contested claim a myth",
+      "Saying only 'false' without explaining what is true instead"
+    ],
+    "variations": [
+      "Quick flip: myth shown and stamped 'FALSE' within one second, then the fact",
+      "Three myths about one topic, rapid-fire",
+      "Viewer-submitted myths, one per video"
+    ],
+    "payoff_requirement": "State the fact in the first 3 seconds, explain why the myth is wrong with a source before the end, and finish on the fact.",
+    "ethics_risk": "medium",
+    "ethics_note": "Only label something a myth when the evidence clearly says so, and mark contested claims as contested.",
+    "evidence": "O",
+    "evidence_note": "Fact-myth-fallacy-fact order follows The Debunking Handbook 2020 (Lewandowsky, Cook, Ecker et al.); reviews find backfire from repeating a myth is rare (Ecker et al. 2022). Evidence concerns belief correction, not watch time.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-003",
+    "name": "Outdated School Lesson",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "What you were taught at school about [TOPIC] [IS WRONG OR HAS CHANGED]. [WHAT CHANGED OR WHERE IT WENT WRONG].",
+    "explanation": "Targets something viewers learned as children and believe with confidence. Confident beliefs that turn out wrong produce strong surprise and are especially well corrected afterwards (the hypercorrection effect), and shared schooling makes the hook relevant to almost everyone.",
+    "mechanisms": [
+      "expectation-violation",
+      "identity",
+      "information-gap"
+    ],
+    "example": "The tongue map in your school textbook, sweet at the tip and bitter at the back, came from a misreading of a 1901 German study.",
+    "first_frame": "A textbook diagram of a tongue split into coloured taste zones, a red marker striking through it, on-screen text 'this was wrong'.",
+    "categories": [
+      "education",
+      "science",
+      "history",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "A near-universal shared reference",
+      "The twinge of 'I was taught wrong' drives comments",
+      "Revisions in science and history supply true examples"
+    ],
+    "weaknesses": [
+      "Curricula differ by country and decade",
+      "Some 'school myths' were never actually taught",
+      "Can come across as anti-teacher"
+    ],
+    "common_mistakes": [
+      "Saying 'scientists were wrong' when the lesson was a deliberate simplification",
+      "Calling the update settled when it is still debated",
+      "Blaming teachers for textbook content"
+    ],
+    "variations": [
+      "Textbook revision: 'Textbooks now say [NEW] instead of [OLD].'",
+      "Childhood rule: 'The rule your parents taught you about [X].'",
+      "Reclassification: 'That's no longer called a [CATEGORY].'"
+    ],
+    "payoff_requirement": "Explain the current understanding and when and why it changed by mid-video, with the source.",
+    "ethics_risk": "medium",
+    "ethics_note": "Check the lesson really was widely taught, separate simplifications from errors, and don't overstate how settled the update is.",
+    "evidence": "O",
+    "evidence_note": "Hypercorrection effect: high-confidence errors are more likely to be corrected after feedback (Butterfield & Metcalfe 2001; Metcalfe 2017 review). Supports remembering the correction, not stopping the scroll.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-004",
+    "name": "Reversed Verdict",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[THING PEOPLE CONSIDER GOOD OR BAD] is actually [THE OPPOSITE VERDICT] - [THE CONDITION THAT MAKES IT TRUE].",
+    "explanation": "Flips the popular value judgement on something familiar: the 'lazy' option that's fine, the 'smart' habit that backfires. The reversal violates expectations and conflicts with what viewers believe, which demands a justification they stay for.",
+    "mechanisms": [
+      "expectation-violation",
+      "conflict",
+      "utility"
+    ],
+    "example": "Frozen peas aren't the lazy option. They're frozen within hours of picking, so they can hold up nutritionally against 'fresh' ones that sat in a shop for a week.",
+    "first_frame": "A bag of frozen peas and a bowl of slightly wilted pea pods side by side on a counter, on-screen text 'lazy?' struck through.",
+    "categories": [
+      "education",
+      "science",
+      "commentary",
+      "reviews",
+      "sports",
+      "business"
+    ],
+    "strengths": [
+      "A strong 'wait, really?' reaction",
+      "Viewers feel smart sharing it",
+      "Works for food, money, fitness and tech"
+    ],
+    "weaknesses": [
+      "High risk of oversimplification, especially in health",
+      "Attracts heated comments",
+      "Reversals date quickly as evidence moves"
+    ],
+    "common_mistakes": [
+      "Dropping the qualifier ('can', 'for some nutrients') that makes it true",
+      "Treating one study as proof",
+      "Using a reversal as cover for selling a product"
+    ],
+    "variations": [
+      "Good-is-bad: '[POPULAR HABIT] is quietly making [OUTCOME] worse.'",
+      "Reputation reversal: '[HISTORICAL FIGURE] wasn't [WHAT THEY'RE KNOWN FOR].'",
+      "Underrated: '[DISMISSED THING] beat [PREFERRED THING] in my test.'"
+    ],
+    "payoff_requirement": "Give the specific evidence and the conditions by mid-video, and say plainly where the old verdict still holds.",
+    "ethics_risk": "high",
+    "ethics_note": "Reversals invite overclaiming, especially about health and money. Keep every qualifier, cite the evidence, state where the old verdict still applies and never use it for medical advice.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-005",
+    "name": "Misleading Name Exposed",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[THING] isn't [WHAT ITS NAME OR LABEL SAYS]. [WHAT IT ACTUALLY IS].",
+    "explanation": "Uses the gap between a name and reality: misnomers and marketing labels. Because viewers 'know' the name, the contradiction lands instantly, and the correction is short enough to remember and repeat to someone else.",
+    "mechanisms": [
+      "expectation-violation",
+      "information-gap",
+      "concreteness"
+    ],
+    "example": "Peanuts aren't nuts. They ripen underground, and they're legumes, closer to peas than to walnuts.",
+    "first_frame": "A peanut plant just pulled from the soil with pods hanging from its roots, held beside a jar labelled 'nuts', on-screen text 'not a nut'.",
+    "categories": [
+      "facts-trivia",
+      "education",
+      "science",
+      "business",
+      "reviews"
+    ],
+    "strengths": [
+      "A one-line correction that fits under 15 seconds",
+      "Endless supply in food, animals, language and product labels",
+      "Easy to make visual"
+    ],
+    "weaknesses": [
+      "Many examples are worn out (koala 'bears')",
+      "Can sound pedantic",
+      "Labelling rules differ by country"
+    ],
+    "common_mistakes": [
+      "Mixing botanical and culinary definitions without saying which you mean",
+      "Calling a label illegal or deceptive without checking the regulations",
+      "Using the most recycled examples"
+    ],
+    "variations": [
+      "Marketing label: '[LABEL] on a [PRODUCT] doesn't mean [ASSUMED MEANING].'",
+      "Pair: '[A] isn't a [CATEGORY], but [B] is.' (strawberries and bananas as berries)",
+      "Place or animal names that point to the wrong origin"
+    ],
+    "payoff_requirement": "Give the real classification and why the name stuck within 10 seconds.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "CON-006",
+    "name": "Wrong Person Credited",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[FAMOUS PERSON] didn't [INVENT, SAY OR DO THE FAMOUS THING]. [WHO OR WHAT ACTUALLY DID].",
+    "explanation": "Corrects a misattribution: a quote never said, an invention made by someone else. The attribution is held as common knowledge, so the correction violates expectation, and the real origin is a fresh story to tell.",
+    "mechanisms": [
+      "expectation-violation",
+      "novelty",
+      "narrative-transportation"
+    ],
+    "example": "Marie Antoinette almost certainly never said 'Let them eat cake'. A version of the line appears in a book written when she was a child.",
+    "first_frame": "An 18th-century portrait of a queen with a speech bubble reading 'Let them eat cake' being crossed out, on-screen text 'never said it'.",
+    "categories": [
+      "history",
+      "facts-trivia",
+      "education",
+      "storytelling",
+      "technology"
+    ],
+    "strengths": [
+      "Famous names stop the scroll",
+      "Setting the record straight is satisfying",
+      "History, science and tech have many documented cases"
+    ],
+    "weaknesses": [
+      "Credit is often nuanced (improved versus invented)",
+      "Sources disagree",
+      "Comments fill with corrections of the correction"
+    ],
+    "common_mistakes": [
+      "Replacing one myth with another: many 'real inventor' stories are also oversimplified",
+      "Saying someone 'stole' credit without evidence",
+      "Ignoring shared credit"
+    ],
+    "variations": [
+      "Quote: '[PERSON] never said [QUOTE].'",
+      "Invention: '[PERSON] didn't invent [THING]. They [IMPROVED OR SOLD] it.'",
+      "Discovery: '[THING] was described [NUMBER] years earlier by [PERSON].'"
+    ],
+    "payoff_requirement": "Give the documented origin within 15 seconds with a source, and say how confident historians are.",
+    "ethics_risk": "medium",
+    "ethics_note": "Credit is often shared or uncertain; say so, and don't claim someone stole credit without evidence.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-007",
+    "name": "Viral Tip Fails On Camera",
+    "family": "contrarian",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[POPULAR TIP BEING TRIED AND FAILING ON SCREEN] + '[POPULAR TIP] doesn't work. [THE MEASURED RESULT AND WHAT DOES WORK].'",
+    "explanation": "Opens on visible proof that a widely shared tip fails. Seeing the failure persuades more than being told, and the conflict with a tip the viewer may have tried makes them stay for the explanation and the method that works.",
+    "mechanisms": [
+      "conflict",
+      "expectation-violation",
+      "concreteness",
+      "utility"
+    ],
+    "example": "Salt doesn't make your pasta water boil faster. Same pots, same burner, here's the stopwatch.",
+    "first_frame": "Two identical pots on twin burners, a hand tipping a spoon of salt into one, a stopwatch overlay at 00:00, on-screen text 'faster? no'.",
+    "categories": [
+      "experiments",
+      "tutorials",
+      "science",
+      "reviews",
+      "technology"
+    ],
+    "strengths": [
+      "Proof is shown, not claimed",
+      "Rides the familiarity of a trend",
+      "Sets up a natural follow-up: what actually works"
+    ],
+    "weaknesses": [
+      "One test isn't conclusive",
+      "Fans of the trend push back",
+      "Needs a fair, controlled setup"
+    ],
+    "common_mistakes": [
+      "Doing the tip wrong so it fails",
+      "Mocking the person who shared it",
+      "Not offering what works instead"
+    ],
+    "variations": [
+      "Partial win: 'It works, but only for [CASE].'",
+      "Official rebuttal: 'Even [MANUFACTURER OR AGENCY] says don't [TIP].'",
+      "Three viral tips, one survives"
+    ],
+    "payoff_requirement": "Show the measured result within 10-15 seconds and the method that works by the end; state the limits of your test.",
+    "ethics_risk": "medium",
+    "ethics_note": "Run the tip the way its promoters describe it, don't sabotage it, and say that a single test isn't proof.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-008",
+    "name": "Unpopular Opinion Declaration",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "Unpopular opinion: [CONTRARIAN TAKE ON A POPULAR THING]. [ONE-LINE REASON], and here's my case.",
+    "explanation": "Declares a minority position on something the audience cares about. Disagreement is arousing and identity-relevant: viewers who agree feel seen, and viewers who disagree stay to argue, which drives comments. Unlike a fact correction, it is openly framed as opinion.",
+    "mechanisms": [
+      "conflict",
+      "identity",
+      "emotional-arousal"
+    ],
+    "example": "Unpopular opinion: the crust is the best part of a pizza, and places that skimp on it are cutting the wrong corner.",
+    "first_frame": "A person holding up a single pizza crust like a trophy over a plate of eaten centres, on-screen text 'unpopular opinion'.",
+    "categories": [
+      "commentary",
+      "entertainment",
+      "reviews",
+      "sports",
+      "gaming",
+      "comedy"
+    ],
+    "strengths": [
+      "Strong comment generation",
+      "Cheap to produce",
+      "Builds a distinctive voice"
+    ],
+    "weaknesses": [
+      "Comment sections can turn hostile",
+      "A steady diet of 'hot takes' erodes trust",
+      "Many 'unpopular' opinions are actually popular, which viewers call out"
+    ],
+    "common_mistakes": [
+      "Faking an opinion for engagement",
+      "Attacking groups of people rather than ideas",
+      "Making the claim with no reasoning after it"
+    ],
+    "variations": [
+      "'Hot take:' or 'I'll say it:' openers",
+      "Overrated and underrated: '[POPULAR THING] is overrated. [ALTERNATIVE] is better.'",
+      "Steelman ending: state the best counterargument, then answer it"
+    ],
+    "payoff_requirement": "Give at least one concrete reason or test within 10-20 seconds and acknowledge the strongest counterargument.",
+    "ethics_risk": "high",
+    "ethics_note": "Invites manufactured outrage. Only post opinions you actually hold, argue with ideas rather than groups, and represent the other side fairly.",
+    "evidence": "O",
+    "evidence_note": "High-arousal emotions, including anger, were linked to more sharing of news articles (Berger & Milkman 2012); not specific to opinion hooks or video.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-009",
+    "name": "You Don't Need It",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "You don't need [EXPENSIVE OR ASSUMED REQUIREMENT] to [GOAL]. You need [CHEAPER OR SIMPLER ALTERNATIVE].",
+    "explanation": "Challenges a barrier the viewer assumes stands between them and a goal, often one set by marketing. Removing a cost or prerequisite is high-utility news that violates a belief, and the viewer stays to see the simpler path work.",
+    "mechanisms": [
+      "utility",
+      "expectation-violation",
+      "self-relevance"
+    ],
+    "example": "You don't need a stand mixer for brioche. You need a bowl, a scraper and 12 minutes of slap-and-fold.",
+    "first_frame": "An empty spot on a kitchen counter with a stand mixer's outline marked in tape, a bowl of glossy brioche dough beside it, on-screen text 'no mixer'.",
+    "categories": [
+      "tutorials",
+      "business",
+      "technology",
+      "sports",
+      "reviews",
+      "education"
+    ],
+    "strengths": [
+      "Lowers a real barrier, so it gets saved",
+      "Appeals to budget-conscious viewers",
+      "Easy to prove by doing it on camera"
+    ],
+    "weaknesses": [
+      "Can feel anti-expertise or contrarian for its own sake",
+      "The cheaper path is often slower or harder",
+      "Conflicts with sponsors in the niche"
+    ],
+    "common_mistakes": [
+      "Hiding the trade-off (more time, more skill)",
+      "Claiming an identical result when it isn't",
+      "Mocking people who bought the tool"
+    ],
+    "variations": [
+      "Credential: 'You don't need [QUALIFICATION] to [TASK].'",
+      "Gear: 'You don't need [EXPENSIVE GEAR]. I made this with [CHEAP GEAR].'",
+      "Step: 'You don't need to [TIME-CONSUMING STEP].'"
+    ],
+    "payoff_requirement": "Show the alternative producing a comparable result by the end, and name the trade-off honestly.",
+    "ethics_risk": "medium",
+    "ethics_note": "State the trade-offs, don't claim parity where the expensive option clearly performs better, and disclose sponsorships or affiliate links.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-010",
+    "name": "Intuition-Breaking Comparison",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[A] is [CLOSER IN TIME, BIGGER, OLDER OR FASTER] [B] than [C].",
+    "explanation": "Uses a true comparison that breaks intuitive mental scales of time, size or speed. The claim is easy to check yet feels wrong, which produces expectation violation, and a timeline or scale graphic makes the correction stick.",
+    "mechanisms": [
+      "expectation-violation",
+      "contrast",
+      "concreteness"
+    ],
+    "example": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid of Giza.",
+    "first_frame": "A timeline across the screen with a pyramid icon at the far left, a lunar footprint at the far right and a small portrait marker much nearer the right end, on-screen text 'closer to the Moon'.",
+    "categories": [
+      "history",
+      "science",
+      "facts-trivia",
+      "education"
+    ],
+    "strengths": [
+      "Highly shareable and easy to verify, which builds trust",
+      "Simple timeline or scale visuals",
+      "Teaches why intuitions about scale fail"
+    ],
+    "weaknesses": [
+      "The famous examples are heavily recycled",
+      "Needs exact dates or measurements",
+      "Can feel like trivia without depth"
+    ],
+    "common_mistakes": [
+      "Using approximate figures that break the claim",
+      "Reusing the most famous examples without a new angle",
+      "Not showing the scale visually"
+    ],
+    "variations": [
+      "Size: 'You could fit [NUMBER] [THINGS] inside [Y].'",
+      "Speed: '[SLOW-SEEMING THING] is faster than [FAST-SEEMING THING].'",
+      "Age: '[THING] is older than [THING].' (sharks and trees)"
+    ],
+    "payoff_requirement": "Show the timeline or scale with dates or measurements and a source by the end, plus one line on why intuition fails here.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-011",
+    "name": "Only Half True",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "'[COMMON SAYING OR BELIEF]' is only half true. [THE TRUE HALF] - but [THE FALSE HALF].",
+    "explanation": "Refuses a simple true or false and splits the belief. Granting the true part respects what viewers already know and lowers defensiveness, while the false part still violates expectations; the nuance makes the creator more credible than a blanket debunk.",
+    "mechanisms": [
+      "expectation-violation",
+      "contrast",
+      "utility"
+    ],
+    "example": "'Searing meat seals in the juices' is only half right. Searing builds flavour. It doesn't seal anything.",
+    "first_frame": "A steak hitting a smoking cast-iron pan, with a green tick beside the word 'flavour' and a red cross beside 'seals in juices'.",
+    "categories": [
+      "education",
+      "science",
+      "tutorials",
+      "sports",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Nuanced and credible",
+      "Less defensive pushback than 'you're wrong'",
+      "Teaches the underlying mechanism"
+    ],
+    "weaknesses": [
+      "Less punchy than a full debunk",
+      "Requires an accurate account of the mechanism",
+      "Two-part claims need tight wording"
+    ],
+    "common_mistakes": [
+      "Getting the 'true half' wrong",
+      "Leaving both halves vague",
+      "Over-explaining the true half"
+    ],
+    "variations": [
+      "Right result, wrong reason: '[PRACTICE] works, but not for the reason you think.'",
+      "Conditional: 'True for [CASE], false for [CASE].'",
+      "Old saying taken apart line by line"
+    ],
+    "payoff_requirement": "Explain the mechanism behind both halves within 15-20 seconds, with a quick demonstration if possible.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-012",
+    "name": "Do the Opposite Fix",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "To [GOAL], don't [WHAT INSTINCT SAYS]. [DO THE COUNTERINTUITIVE ACTION]. [WHY INSTINCT FAILS HERE].",
+    "explanation": "Leads with a goal and prescribes the action instinct says not to take. The paradoxical instruction violates expectations and promises a memorable, useful rule; the reason instinct fails is the payoff.",
+    "mechanisms": [
+      "expectation-violation",
+      "utility",
+      "stakes"
+    ],
+    "example": "If a rip current pulls you out, don't swim straight back to the beach. Swim parallel to it.",
+    "first_frame": "Aerial view of a beach with a darker channel of water flowing out through the breaking waves, an arrow pointing along the shoreline, on-screen text 'not toward the beach'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "sports",
+      "science",
+      "motivation"
+    ],
+    "strengths": [
+      "A memorable rule",
+      "Safety and skill content gets saved and shared",
+      "Easy to demonstrate visually"
+    ],
+    "weaknesses": [
+      "Safety advice must be exactly right",
+      "Invites overgeneralising ('always do the opposite')",
+      "Conditions get lost in short cuts"
+    ],
+    "common_mistakes": [
+      "Giving safety advice without an authoritative source",
+      "Leaving out the conditions under which the rule applies",
+      "Implying instinct is always wrong"
+    ],
+    "variations": [
+      "Skill: 'To [IMPROVE AT X], [COUNTERINTUITIVE TECHNIQUE].'",
+      "Money: 'To spend less, [COUNTERINTUITIVE STEP].'",
+      "Cooking: 'To keep [FOOD] crisp, [COUNTERINTUITIVE STEP].'"
+    ],
+    "payoff_requirement": "Explain why instinct fails and demonstrate the correct action by mid-video; cite the official source (coastguard, lifeguard body) for safety advice.",
+    "ethics_risk": "medium",
+    "ethics_note": "Safety and health instructions must match current official guidance and include its conditions; wrong advice here can hurt people.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-013",
+    "name": "Crowd Versus Pros",
+    "family": "contrarian",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Most people [COMMON PRACTICE]. [PROFESSIONALS OR EXPERTS] [DO SOMETHING DIFFERENT].",
+    "explanation": "Contrasts what most people do with what professionals do. The contrast poses a question (why the difference?) and offers an aspirational identity: viewers want to be on the pro side. It corrects a practice without telling the viewer off.",
+    "mechanisms": [
+      "contrast",
+      "identity",
+      "utility",
+      "authority"
+    ],
+    "example": "Most home bakers measure flour in cups. Almost every professional baker weighs it.",
+    "first_frame": "Split screen: a measuring cup scooping into a bag of flour on the left; flour pouring onto a digital scale reading 500 g on the right. On-screen text 'home vs pro'.",
+    "categories": [
+      "tutorials",
+      "education",
+      "sports",
+      "business",
+      "technology",
+      "gaming"
+    ],
+    "strengths": [
+      "Aspirational rather than scolding",
+      "The split-screen visual reads instantly",
+      "Offers a clear upgrade path"
+    ],
+    "weaknesses": [
+      "What pros do isn't always right for amateurs",
+      "Can sound elitist",
+      "Generalisations about 'all professionals' are often false"
+    ],
+    "common_mistakes": [
+      "Claiming all pros do something when practice varies",
+      "Ignoring why amateurs do it differently (cost, space)",
+      "Turning it into an advert for pro equipment"
+    ],
+    "variations": [
+      "'Beginners [X]. Experts [Y].'",
+      "Countries: 'In [COUNTRY A] they [X]; in [COUNTRY B] they [Y].'",
+      "Over time: 'Pros used to [X]. Now they [Y].'"
+    ],
+    "payoff_requirement": "Show the pro method and why it matters (a test or a result) by mid-video, and say when the common method is fine.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't overgeneralise what 'all professionals' do, and say when the common method is perfectly acceptable.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-014",
+    "name": "Old Advice Vindicated",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "Everyone calls [OLD RULE OR GRANDPARENT ADVICE] a myth. [IT'S ACTUALLY RIGHT], and [THE REASON].",
+    "explanation": "Reverses the usual direction of a debunk by defending old advice that modern audiences dismiss. It surprises viewers who feel savvy about 'myths', and it restores something familiar with a fresh reason, which adds warmth.",
+    "mechanisms": [
+      "expectation-violation",
+      "identity",
+      "utility"
+    ],
+    "example": "Your grandmother's habit of salting aubergine before frying isn't superstition. It changes how much oil the slices soak up.",
+    "first_frame": "Two plates of fried aubergine on paper towels, one towel soaked through with oil, the other nearly dry, a handwritten recipe card reading 'salt first!' in the corner.",
+    "categories": [
+      "science",
+      "education",
+      "tutorials",
+      "history",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Warm, nostalgic and surprising at once",
+      "Runs against the flood of myth-busting content",
+      "Invites family stories in the comments"
+    ],
+    "weaknesses": [
+      "Easy to cherry-pick supportive evidence",
+      "Old advice is often right for the wrong reason",
+      "Limited supply of genuine examples"
+    ],
+    "common_mistakes": [
+      "Treating one study or an anecdote as vindication",
+      "Ignoring the parts of the old advice that are wrong",
+      "Making health claims beyond the evidence"
+    ],
+    "variations": [
+      "'Your [PARENT] was right about [X].'",
+      "'Turns out [OLD PRACTICE] has a name in science.'",
+      "Right for the wrong reason: 'The old rule works, but not for the reason they gave.'"
+    ],
+    "payoff_requirement": "Show the mechanism or a test result by mid-video, and say which parts of the old advice don't hold.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't cherry-pick studies, state the strength of the evidence, and avoid medical claims.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-015",
+    "name": "The Number Reframe",
+    "family": "contrarian",
+    "modalities": [
+      "text",
+      "visual",
+      "spoken"
+    ],
+    "structure": "'[ALARMING OR IMPRESSIVE STATISTIC]' sounds [BIG OR SCARY]. Here's what it actually means - [THE SAME NUMBER IN ABSOLUTE OR EVERYDAY TERMS].",
+    "explanation": "Takes a headline number and translates it, for example from relative to absolute risk, or into per-person or per-day terms. The gap between the dramatic framing and the plain meaning surprises viewers and hands them a tool they can reuse on the next headline.",
+    "mechanisms": [
+      "expectation-violation",
+      "utility",
+      "concreteness"
+    ],
+    "example": "'Doubles your risk' can mean going from 1 in 10,000 to 2 in 10,000. Here's how to read the next scary headline.",
+    "first_frame": "A newspaper-style headline reading 'DOUBLES YOUR RISK!' beside a grid of 10,000 tiny dots with just two highlighted.",
+    "categories": [
+      "education",
+      "news",
+      "science",
+      "business",
+      "commentary"
+    ],
+    "strengths": [
+      "Builds statistical literacy",
+      "Applies to any news cycle",
+      "High save rate"
+    ],
+    "weaknesses": [
+      "Can be misused to downplay real risks",
+      "The maths has to be checked carefully",
+      "Number-heavy videos lose casual viewers"
+    ],
+    "common_mistakes": [
+      "Getting the arithmetic wrong",
+      "Using the reframe to dismiss a legitimate concern",
+      "Not linking the original source"
+    ],
+    "variations": [
+      "Per person: '[BIG TOTAL] is only [X] per person.'",
+      "Per day: '[ANNUAL FIGURE] works out to [EVERYDAY TERMS].'",
+      "Base rate: '[NUMBER]% accurate doesn't mean what you think.'"
+    ],
+    "payoff_requirement": "Show the original source and the reframed number with a visual by mid-video, then the general rule viewers can reuse.",
+    "ethics_risk": "medium",
+    "ethics_note": "A reframe can mislead in the other direction. Keep the original source, give both relative and absolute figures, and don't trivialise real risks.",
+    "evidence": "O",
+    "evidence_note": "Confusion between relative and absolute risk is well documented (Gigerenzer et al. 2007, Psychological Science in the Public Interest). This supports the content, not the hook's performance.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CON-016",
+    "name": "Corrected Mental Image",
+    "family": "contrarian",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[THE POPULAR IMAGE OF X] next to 'This is what [X] actually looked like.' [THE EVIDENCE BEHIND THE CORRECTION].",
+    "explanation": "Starts from the picture in everyone's head (from films, cartoons or logos) and replaces it with an accurate one. The contrast is visual and instant, and a corrected image is easier to remember than a corrected sentence.",
+    "mechanisms": [
+      "contrast",
+      "visual-salience",
+      "expectation-violation"
+    ],
+    "example": "Forget the film version. A real velociraptor was about the size of a turkey, and it had feathers.",
+    "first_frame": "On the left a large, scaly film-style raptor silhouette; on the right a feathered, turkey-sized reconstruction standing next to an actual turkey for scale.",
+    "categories": [
+      "science",
+      "history",
+      "education",
+      "facts-trivia",
+      "entertainment"
+    ],
+    "strengths": [
+      "Visual, so it works muted",
+      "Pop-culture tie-ins pull in a wide audience",
+      "Memorable"
+    ],
+    "weaknesses": [
+      "Reconstructions carry uncertainty",
+      "Needs good, licensed visuals",
+      "Film stills are usually copyrighted"
+    ],
+    "common_mistakes": [
+      "Presenting one artist's reconstruction as certain",
+      "Using copyrighted film footage",
+      "Overclaiming details nobody knows (exact colours)"
+    ],
+    "variations": [
+      "History: 'Real [GROUP] didn't look like [POPULAR DEPICTION].'",
+      "Space: 'This is [PLANET] without the enhanced colours.'",
+      "Landmark: 'The real [LANDMARK] is much smaller than the photos suggest.'"
+    ],
+    "payoff_requirement": "Show the accurate image and its evidence (fossils, records, measurements) within 10 seconds, noting what is still uncertain.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CON-017",
+    "name": "Where the Myth Came From",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "[MYTH] isn't true. The strange part is where it started - [HINT AT THE ORIGIN].",
+    "explanation": "Assumes many viewers half-know the myth is false and moves to a fresher question: how did it start? The origin (a misprint, an advert, a joke taken literally) is a story with a specific source, which opens a second gap beyond the debunk itself.",
+    "mechanisms": [
+      "information-gap",
+      "narrative-transportation",
+      "expectation-violation"
+    ],
+    "example": "Einstein never failed maths. The myth seems to have spread from a 1930s newspaper feature, and he denied it himself.",
+    "first_frame": "A yellowed 1930s-style newspaper column with a highlighted line about a famous scientist failing maths, beside a school report card showing top marks.",
+    "categories": [
+      "history",
+      "facts-trivia",
+      "education",
+      "storytelling",
+      "science"
+    ],
+    "strengths": [
+      "A fresh angle on worn-out myths",
+      "Teaches how misinformation spreads",
+      "Story structure carries retention past the debunk"
+    ],
+    "weaknesses": [
+      "Many myth-origin stories are themselves myths",
+      "Needs archival sources",
+      "Some myths have no traceable origin"
+    ],
+    "common_mistakes": [
+      "Repeating a popular 'origin' that is also unverified",
+      "Overstating certainty about who started it",
+      "Spending too long restating the myth"
+    ],
+    "variations": [
+      "Advert origin: '[BELIEF] started as a marketing campaign.'",
+      "Translation: '[MYTH] comes from a translation error.'",
+      "Joke taken literally: a satire piece that became 'fact'"
+    ],
+    "payoff_requirement": "Reveal the documented origin with a dated source by mid-video, and say how certain that origin is.",
+    "ethics_risk": "medium",
+    "ethics_note": "Origin stories are often unverified themselves; state the strength of the evidence and don't replace one myth with another.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CON-018",
+    "name": "The Real Number One",
+    "family": "contrarian",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "The [SUPERLATIVE] [CATEGORY] isn't [THE OBVIOUS ANSWER]. It's [THE UNEXPECTED ANSWER OR A HINT AT IT].",
+    "explanation": "Sets up a ranking with an obvious answer and denies it. Superlatives are easy to grasp, and the obvious answer gives the viewer a belief to have corrected; the real number one then needs a reason, which is the payoff.",
+    "mechanisms": [
+      "expectation-violation",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "The hottest planet isn't the one closest to the Sun. It's the next one out, and the reason is its air.",
+    "first_frame": "A row of planets with the innermost one labelled 'closest' and a thermometer icon hovering over it, then sliding to the second planet, on-screen text 'not this one'.",
+    "categories": [
+      "science",
+      "facts-trivia",
+      "education",
+      "sports",
+      "history"
+    ],
+    "strengths": [
+      "Superlatives stop the scroll",
+      "A clean correction with a clear answer",
+      "Easy series: deadliest, oldest, biggest, fastest"
+    ],
+    "weaknesses": [
+      "Rankings depend on definitions",
+      "Commenters dispute rankings",
+      "The obvious examples (the mosquito) are overused"
+    ],
+    "common_mistakes": [
+      "Ignoring the definition that makes the ranking true",
+      "Using an outdated record",
+      "Stating a ranking without a source"
+    ],
+    "variations": [
+      "'The deadliest [X] in [PLACE] isn't the one you're afraid of.'",
+      "Sport: 'The best [STAT] in [LEAGUE] history doesn't belong to [STAR].'",
+      "Record update: 'The world's [SUPERLATIVE] [THING] is no longer [OLD HOLDER].'"
+    ],
+    "payoff_requirement": "Name the true number one and the reason within 10 seconds, with the definition and source.",
+    "ethics_risk": "medium",
+    "ethics_note": "Rankings depend on definitions and dates; state both and use current, sourced records.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-001",
+    "name": "Countdown Knowledge Quiz",
+    "family": "question",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "[QUESTION ON SCREEN] - [A], [B] or [C]? You have [N] seconds.",
+    "explanation": "Poses a factual question with options and a visible timer. The viewer commits to an answer and then wants to check it; trying to answer before seeing the answer improves attention to and memory for it (the pretesting effect). The timer sets the exact wait and adds mild pressure.",
+    "mechanisms": [
+      "information-gap",
+      "anticipation",
+      "self-relevance"
+    ],
+    "example": "Which planet has the longest day? A) Jupiter, B) Venus, C) Neptune. Five seconds.",
+    "first_frame": "A question card with three options in bold over a dark starfield, a circular five-second timer already ticking in the corner.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "science",
+      "history",
+      "sports",
+      "gaming"
+    ],
+    "strengths": [
+      "Active participation from the first second",
+      "The payoff (the answer) lands within seconds",
+      "Multi-question formats get rewatched"
+    ],
+    "weaknesses": [
+      "Too easy means no gap; too hard and viewers disengage",
+      "A repetitive format that needs strong questions",
+      "Viewers may leave right after the answer"
+    ],
+    "common_mistakes": [
+      "Wrong or ambiguous answers (comments will catch them)",
+      "A timer long enough to get bored",
+      "Not explaining the answer"
+    ],
+    "variations": [
+      "Rapid-fire: five questions in 30 seconds with a running score",
+      "Difficulty ladder: questions get harder, with the viewer's running score shown after each",
+      "False one out: 'Which of these is NOT true?'",
+      "Benchmark: 'This was a real question on a [YEAR] [EXAM]. Could you pass?'"
+    ],
+    "payoff_requirement": "Reveal the answer exactly as the timer ends, with a one-line explanation; in multi-question videos, keep a visible score.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Prequestions and unsuccessful retrieval attempts improve learning of the answer (Richland, Kornell & Kao 2009; review by Pan & Carpenter 2023); curiosity about trivia answers predicts memory for them (Kang et al. 2009). Lab learning studies, not watch behaviour.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-002",
+    "name": "Callout Question",
+    "family": "question",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "Do you [SPECIFIC BEHAVIOUR OR SITUATION]? [IMPLICATION OR PROMISE FOR THOSE WHO SAY YES].",
+    "explanation": "Asks a yes-or-no question about a specific behaviour so the right viewers identify themselves instantly. A question about 'me' draws attention, the specificity filters the audience, and the implication gives the yes-sayers a reason to stay.",
+    "mechanisms": [
+      "self-relevance",
+      "identity",
+      "information-gap"
+    ],
+    "example": "Do you check the minimap less than once every five seconds? That's probably why you keep getting flanked.",
+    "first_frame": "A gameplay frame with the minimap in the corner circled in red while an enemy closes in from behind the player, on-screen text 'do you check this?'.",
+    "categories": [
+      "gaming",
+      "tutorials",
+      "education",
+      "sports",
+      "technology",
+      "business"
+    ],
+    "strengths": [
+      "Precise audience targeting",
+      "Instant relevance for the people it fits",
+      "Works in any niche"
+    ],
+    "weaknesses": [
+      "Viewers who don't match leave at once",
+      "Can feel like a cold sales pitch",
+      "Health and insecurity callouts can be manipulative"
+    ],
+    "common_mistakes": [
+      "A behaviour so vague everyone fits ('Do you want to be happier?')",
+      "Implying a problem that isn't real",
+      "Using fear or insecurity as the lever"
+    ],
+    "variations": [
+      "Question stack: 'Do you [A]? Do you [B]? Then [C].' narrowing to one viewer type",
+      "'If you [BEHAVIOUR], this is for you.'",
+      "'Raise your hand if [SITUATION].'"
+    ],
+    "payoff_requirement": "Give the specific fix or explanation for the viewers who answered yes within 10 seconds.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't invent problems or play on insecurities, and keep implications accurate: no pseudo-diagnosis of health or personality.",
+    "evidence": "M",
+    "evidence_note": "Question headlines, and especially self-referencing ones, drew more clicks in field experiments (Lai & Farbrot 2014); self-reference effect on memory (Symons & Johnson 1997 meta-analysis). Text headlines, not video.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-003",
+    "name": "Would You Rather Dilemma",
+    "family": "question",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "Would you rather [OPTION A WITH A COST] or [OPTION B WITH A DIFFERENT COST]?",
+    "explanation": "Forces a choice between two balanced options. Picking takes no effort, and balanced costs create real internal conflict, so viewers want to compare their pick with others' and argue in the comments.",
+    "mechanisms": [
+      "conflict",
+      "self-relevance",
+      "anticipation"
+    ],
+    "example": "Would you rather cook every meal from scratch for a year, or eat the same three meals every day?",
+    "first_frame": "Split screen: on the left a cluttered kitchen full of raw ingredients and a calendar reading '365'; on the right three identical plated meals. On-screen text 'A or B?'.",
+    "categories": [
+      "entertainment",
+      "comedy",
+      "commentary",
+      "gaming",
+      "sports"
+    ],
+    "strengths": [
+      "Very cheap to produce",
+      "Heavy comment engagement",
+      "Endless variations"
+    ],
+    "weaknesses": [
+      "Shallow, with little lasting value",
+      "A saturated format",
+      "Retention drops after the choice unless something follows"
+    ],
+    "common_mistakes": [
+      "Unbalanced options with an obvious choice",
+      "No twist or analysis after the question",
+      "More than two options"
+    ],
+    "variations": [
+      "Money version with specific amounts and conditions",
+      "Hidden consequence: 'If you picked A, here's what you didn't think about.'",
+      "Expert pick: 'Here's what a [PROFESSIONAL] would choose, and why.'",
+      "Single option: 'Would you try this?'"
+    ],
+    "payoff_requirement": "Add value within 10-20 seconds of the question: a hidden consequence, the creator's pick with reasons, or a perspective viewers hadn't considered.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "QUE-004",
+    "name": "What-If Scenario",
+    "family": "question",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "What would happen if [EXTREME OR IMPOSSIBLE HYPOTHETICAL]?",
+    "explanation": "Poses a physical or historical hypothetical and promises a reasoned answer. Viewers start imagining and guessing, the impossible premise is novel, and the answer teaches real science or history through a thought experiment.",
+    "mechanisms": [
+      "novelty",
+      "information-gap",
+      "anticipation"
+    ],
+    "example": "What would happen if the Moon were suddenly half as far away?",
+    "first_frame": "A night sky over a rocky coastline with an enormous Moon filling a third of the frame and waves surging up the rocks, on-screen text 'half as far?'.",
+    "categories": [
+      "science",
+      "education",
+      "history",
+      "entertainment",
+      "fiction"
+    ],
+    "strengths": [
+      "An unlimited supply of scenarios",
+      "Strong imagery opportunities",
+      "Teaches real mechanisms through play"
+    ],
+    "weaknesses": [
+      "Speculation drifts into fiction presented as fact",
+      "Needs research or expert input to be credible",
+      "Often needs CGI or animation"
+    ],
+    "common_mistakes": [
+      "Presenting speculation as certainty",
+      "Ignoring basic physics",
+      "Scenarios too far-fetched to care about"
+    ],
+    "variations": [
+      "Counterfactual history: 'What if [EVENT] had gone the other way?'",
+      "Body: 'What would happen to your body if [EXTREME CONDITION]?' (with medical care)",
+      "Scale: 'What if [THING] were [SIZE]?'"
+    ],
+    "payoff_requirement": "Give a reasoned answer built on the key mechanism by mid-video, and label what is established science and what is speculation.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "QUE-005",
+    "name": "Rhetorical Frustration Question",
+    "family": "question",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "Ever [SPECIFIC, RELATABLE FRUSTRATION]? [IMPLIED CAUSE, FIX OR POINT COMING].",
+    "explanation": "Asks a question nobody needs to answer because the answer is 'yes'. Rhetorical questions prompt the listener to think harder about the message that follows, which helps when that message is strong and hurts when it is weak, so the follow-up decides whether the hook works.",
+    "mechanisms": [
+      "self-relevance",
+      "information-gap",
+      "humor"
+    ],
+    "example": "Ever opened a new jar of peanut butter and found a pool of oil sitting on top?",
+    "first_frame": "A spoon lifting out of a freshly opened jar of natural peanut butter, a glossy layer of oil on the surface.",
+    "categories": [
+      "tutorials",
+      "education",
+      "comedy",
+      "science",
+      "technology"
+    ],
+    "strengths": [
+      "Instant recognition",
+      "A warm, conversational tone",
+      "Pairs naturally with a fix or a joke"
+    ],
+    "weaknesses": [
+      "Stock openings ('Ever wonder...') feel generic",
+      "Viewers who don't relate leave",
+      "A weak follow-up actively reduces persuasion"
+    ],
+    "common_mistakes": [
+      "A generic frustration ('Ever feel tired?')",
+      "No concrete visual of the frustration",
+      "An obvious or weak explanation afterwards"
+    ],
+    "variations": [
+      "'Isn't it annoying when [X]?'",
+      "'Why does [FRUSTRATION] always happen right when [WORST MOMENT]?'",
+      "Commentary: 'Why do we still [OUTDATED PRACTICE]?'"
+    ],
+    "payoff_requirement": "Deliver a genuinely useful cause, fix or punchline within 5-10 seconds; the strength of this follow-up is what the hook depends on.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Rhetorical questions increase message processing: persuasion rose with strong arguments and fell with weak ones (Petty, Cacioppo & Heesacker 1981; Burnkrant & Howard 1984). Print and audio messages, not video hooks.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-006",
+    "name": "Guess the Number",
+    "family": "question",
+    "modalities": [
+      "text",
+      "visual",
+      "spoken"
+    ],
+    "structure": "How [MUCH, MANY OR LONG] do you think [SPECIFIC THING] [TAKES OR COSTS]? [RANGE OR VISUAL ANCHOR].",
+    "explanation": "Asks for an estimate rather than a known fact. Everyone can guess, so nobody is excluded, and the distance between the guess and the real figure produces surprise. A range or a visual anchor sharpens the reveal.",
+    "mechanisms": [
+      "information-gap",
+      "self-relevance",
+      "expectation-violation"
+    ],
+    "example": "How much water does it take to make one cotton T-shirt? Guess before I start filling these buckets.",
+    "first_frame": "A plain white T-shirt on a hanger in a back garden, a row of empty buckets stretching out of frame behind it, on-screen text 'how many litres?'.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "science",
+      "business",
+      "sports"
+    ],
+    "strengths": [
+      "Inclusive: no prior knowledge needed",
+      "Comments fill with guesses",
+      "Visual quantity reveals (buckets, stacks of coins) are satisfying"
+    ],
+    "weaknesses": [
+      "The number needs solid sourcing",
+      "Estimates vary between sources",
+      "The reveal can feel like a fact dump"
+    ],
+    "common_mistakes": [
+      "Presenting a disputed estimate as exact",
+      "Not visualising the number",
+      "Asking for a number nobody has any intuition about"
+    ],
+    "variations": [
+      "Price guess: 'Guess how much this [ITEM] cost.'",
+      "Personal: 'How many times do you think you [HABIT] a day?'",
+      "Over or under: 'More or less than [NUMBER]?'"
+    ],
+    "payoff_requirement": "Reveal the number with its source and a visual representation by mid-video, then explain why it is so high or low.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-007",
+    "name": "Spot-It Challenge",
+    "family": "question",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "Can you find [TARGET] in this [IMAGE OR SCENE] before [TIME RUNS OUT]?",
+    "explanation": "Turns the screen into a visual search task. The viewer actively scans the frame, which holds attention for the whole search window, and finding (or failing to find) the target prompts a reaction and often a rewatch or pause.",
+    "mechanisms": [
+      "anticipation",
+      "visual-salience",
+      "self-relevance"
+    ],
+    "example": "There's one fox hiding in this snowy forest. Find it before the seven-second timer runs out.",
+    "first_frame": "A wide, highly detailed photo of a snowy birch forest with a seven-second countdown in the corner.",
+    "categories": [
+      "entertainment",
+      "gaming",
+      "challenges",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Drives pausing and rewatching",
+      "Viewers share their time ('found it in 2 seconds')",
+      "Simple production if the image is good"
+    ],
+    "weaknesses": [
+      "Hard to play on small screens",
+      "Fake 'only X% can find it' claims are common and misleading",
+      "The reveal can be anticlimactic"
+    ],
+    "common_mistakes": [
+      "Inventing percentages ('only 1% can find it')",
+      "Images too low-resolution for a phone",
+      "No clear reveal (no zoom or circle)"
+    ],
+    "variations": [
+      "Spot the difference between two images",
+      "Odd one out in a grid of near-identical items",
+      "Find the error in a recipe, diagram or line of code"
+    ],
+    "payoff_requirement": "Reveal the target with a zoom and a circle as the timer ends; optionally explain how the camouflage or trick works.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't invent 'only X% can find it' statistics, and use real images or say clearly that they are edited.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "QUE-008",
+    "name": "What Would You Do",
+    "family": "question",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[REALISTIC SITUATION WITH A MORAL OR SOCIAL TENSION]. What do you do?",
+    "explanation": "Puts the viewer in a realistic situation with no clean right answer and asks them to decide. Moral and social dilemmas engage identity and values, so viewers form strong opinions, comment, and stay to see what others or the creator would do.",
+    "mechanisms": [
+      "conflict",
+      "identity",
+      "self-relevance"
+    ],
+    "example": "A cashier gives you 20 euros too much change and is already serving the next person. Do you go back?",
+    "first_frame": "Close-up of a hand holding a receipt and a crumpled 20-euro note, a busy checkout queue blurred behind, on-screen text 'do you go back?'.",
+    "categories": [
+      "commentary",
+      "entertainment",
+      "storytelling",
+      "business"
+    ],
+    "strengths": [
+      "Strong comment engagement",
+      "Reveals the audience's values, useful for future content",
+      "Easy to film"
+    ],
+    "weaknesses": [
+      "Can stoke unproductive arguments",
+      "Invented 'this happened to me' stories are common in the format",
+      "Shallow if there's no resolution"
+    ],
+    "common_mistakes": [
+      "Fabricating a personal story to frame the dilemma",
+      "Dilemmas with an obvious answer",
+      "Shaming commenters who chose differently"
+    ],
+    "variations": [
+      "Judge my choice: 'Was I wrong to [REAL DECISION I MADE]?'",
+      "Workplace: 'Your manager asks you to [GREY-AREA TASK].'",
+      "Historical: 'You're [HISTORICAL FIGURE] in [YEAR]. Do you [CHOICE]?'"
+    ],
+    "payoff_requirement": "Within the video, add a resolution: what the law or an expert says, what the creator did and why, or the strongest argument on each side.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't present invented scenarios as true stories, and keep identifiable real people out of 'judge them' dilemmas.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-009",
+    "name": "Predict the Outcome",
+    "family": "question",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "Which one [HAPPENS FIRST, WINS OR BREAKS] - [A], [B] or [C]? Lock in your guess.",
+    "explanation": "Asks the viewer to commit to a prediction before a demonstration. Committing gives them a personal stake in the result, so the demonstration becomes a test of their guess; a failed prediction produces surprise that makes the outcome more memorable.",
+    "mechanisms": [
+      "anticipation",
+      "stakes",
+      "information-gap"
+    ],
+    "example": "Which melts first on a 60-degree plate: butter, dark chocolate or coconut oil? Lock in your guess.",
+    "first_frame": "Three equal cubes of butter, dark chocolate and coconut oil on a warm metal plate labelled A, B and C, a probe thermometer reading 60 C, on-screen text 'which melts first?'.",
+    "categories": [
+      "science",
+      "experiments",
+      "education",
+      "sports",
+      "entertainment"
+    ],
+    "strengths": [
+      "Gives every viewer a personal stake",
+      "Turns demonstration content interactive",
+      "Surprising outcomes get shared"
+    ],
+    "weaknesses": [
+      "Needs a real, fair test",
+      "An obvious outcome has no tension",
+      "Slow processes need time-lapse or progress markers"
+    ],
+    "common_mistakes": [
+      "Rigging the outcome",
+      "A slow demonstration with no visible progress",
+      "Not explaining why it happened"
+    ],
+    "variations": [
+      "Sport: freeze a real race before the finish and ask who wins",
+      "Physics: 'Where will the ball land?' with marked zones",
+      "Auction: 'Which of these sold for more?'"
+    ],
+    "payoff_requirement": "Show the outcome on camera by mid-video, explain why it happened and return to the options so viewers can score their guess.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Generating a prediction before seeing an outcome improved learning, partly through surprise (Brod, Hasselhorn & Bjork 2018); a learning context, not watch time.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-010",
+    "name": "Which Type Are You",
+    "family": "question",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Which [TYPE OF PERSON, PLAYER OR COOK] are you - [A], [B], [C] or [D]?",
+    "explanation": "Offers a set of recognisable types and asks viewers to place themselves. Self-categorisation taps identity and social comparison, so viewers comment with their type and tag friends who match another.",
+    "mechanisms": [
+      "identity",
+      "self-relevance",
+      "humor"
+    ],
+    "example": "Which gym-goer are you: the 'one more set', the mirror checker, the chatter or the 20-minute warm-up?",
+    "first_frame": "A four-panel grid of the same person in a gym acting out each type, numbered 1 to 4.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "sports",
+      "gaming",
+      "commentary"
+    ],
+    "strengths": [
+      "Drives tagging and sharing",
+      "Strong comedy potential",
+      "Builds shared community language"
+    ],
+    "weaknesses": [
+      "Stereotypes can offend",
+      "Slides into pseudo-psychology",
+      "Shallow on its own"
+    ],
+    "common_mistakes": [
+      "Presenting the types as scientific personality profiles",
+      "Mean-spirited stereotypes",
+      "More types than fit on one screen"
+    ],
+    "variations": [
+      "'Tell me your [CHOICE] and I'll guess your [TRAIT].' (played for fun only)",
+      "Pop culture: 'Which [CHARACTER] are you when [SITUATION]?'",
+      "Ranking: 'Rank these [TYPES] from best to worst.'"
+    ],
+    "payoff_requirement": "Give each type a punchline or a useful insight within 15-30 seconds, and end with a prompt to share which one they are.",
+    "ethics_risk": "medium",
+    "ethics_note": "Keep types playful rather than psychological: vague descriptions feel personally accurate to almost anyone (the Barnum effect). Avoid stereotypes about protected groups.",
+    "evidence": "O",
+    "evidence_note": "Vague personality descriptions are rated as highly accurate by most people (Forer 1949, the Barnum effect), a reason to keep this format playful.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-011",
+    "name": "Settle the Debate",
+    "family": "question",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "Is [THING] [CATEGORY A] or [CATEGORY B]? [THE CRITERION OR RULING THAT WILL DECIDE IT].",
+    "explanation": "Asks viewers to rule on a classification argument with two camps. The low-stakes disagreement invites quick tribal identification, and promising a criterion or official ruling makes the answer feel earned rather than arbitrary.",
+    "mechanisms": [
+      "conflict",
+      "identity",
+      "information-gap"
+    ],
+    "example": "Is chess a sport? The International Olympic Committee has an answer, and half of you won't like it.",
+    "first_frame": "A chessboard set up on the start line of a running track beside a pair of starting blocks, on-screen text 'sport or not?'.",
+    "categories": [
+      "sports",
+      "comedy",
+      "commentary",
+      "entertainment",
+      "gaming",
+      "education"
+    ],
+    "strengths": [
+      "Polarising but light-hearted",
+      "Heavy comment engagement",
+      "Official rulings give a satisfying, citable answer"
+    ],
+    "weaknesses": [
+      "Classic debates are worn out",
+      "Some have no real answer",
+      "Arguments can get heated"
+    ],
+    "common_mistakes": [
+      "Rehashing a classic debate with no new angle",
+      "Claiming a definitive answer where none exists",
+      "Mocking one side"
+    ],
+    "variations": [
+      "Official ruling: '[COURT OR BODY] actually ruled on whether [X] is [Y].'",
+      "Pronunciation or naming debates",
+      "'Does [THING] count as [CATEGORY]?'"
+    ],
+    "payoff_requirement": "Present the criterion or official ruling with its source by mid-video and give a clear verdict, or explain why it is genuinely ambiguous.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-012",
+    "name": "Intuition Trap Question",
+    "family": "question",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "Quick: [SHORT PUZZLE WITH AN OBVIOUS BUT WRONG ANSWER]. Answer in [N] seconds.",
+    "explanation": "Poses a short reasoning question whose intuitive answer is wrong. Viewers answer in a second, then the reveal shows they were caught; the expectation violation is surprising and pushes rewatches and debate. Research on cognitive reflection shows many people give the intuitive wrong answer to items like this.",
+    "mechanisms": [
+      "expectation-violation",
+      "self-relevance",
+      "information-gap"
+    ],
+    "example": "Quick: a cyclist rides 10 km uphill at 10 km/h, then 10 km back down at 30 km/h. What's her average speed? Three seconds.",
+    "first_frame": "A simple hill graphic with a cyclist icon, '10 km/h' on the climb and '30 km/h' on the descent, a three-second timer in the corner.",
+    "categories": [
+      "education",
+      "science",
+      "facts-trivia",
+      "entertainment",
+      "business"
+    ],
+    "strengths": [
+      "A strong 'gotcha' moment",
+      "Teaches a real reasoning lesson",
+      "Comment debates about the answer"
+    ],
+    "weaknesses": [
+      "Famous puzzles (the bat and ball) are recognised instantly",
+      "Can make viewers feel stupid",
+      "Wording must be airtight"
+    ],
+    "common_mistakes": [
+      "Ambiguous wording that makes the 'wrong' answer defensible",
+      "Copying famous test items word for word",
+      "Mocking people who got it wrong"
+    ],
+    "variations": [
+      "Visual trap: an illusion posed as a question",
+      "Probability trap: a coin or birthday-style puzzle",
+      "Money trap: a discount or interest puzzle"
+    ],
+    "payoff_requirement": "Reveal the right answer (here 15 km/h) with a simple visual explanation within 10-15 seconds of the question.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Cognitive Reflection Test (Frederick 2005): many people give the intuitive wrong answer to items of this type. Not tested as a hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-013",
+    "name": "Perception Self-Test",
+    "family": "question",
+    "modalities": [
+      "visual",
+      "audio",
+      "text"
+    ],
+    "structure": "[STIMULUS SHOWN OR PLAYED IN THE VIDEO]. Can you [SEE, HEAR OR TELL] [X]? [WHAT YOUR ANSWER REVEALS ABOUT PERCEPTION].",
+    "explanation": "The video itself is the test: an illusion, a tone, a colour. The answer can't be learned without experiencing the stimulus, so viewers stay through it, and because the result is personal they compare it with others in the comments.",
+    "mechanisms": [
+      "self-relevance",
+      "expectation-violation",
+      "visual-salience",
+      "audio-salience"
+    ],
+    "example": "Which of these two squares is darker? Decide before I slide them together.",
+    "first_frame": "Two grey squares labelled A and B on a background that fades from black to white, one square on the dark side and one on the light side, on-screen text 'which is darker?'.",
+    "categories": [
+      "science",
+      "education",
+      "entertainment",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Can't be skipped without missing the experience",
+      "Personal results drive comments",
+      "Teaches perception science"
+    ],
+    "weaknesses": [
+      "Screens and speakers vary, so results are unreliable across devices",
+      "Hearing and vision tests carry health implications",
+      "Classic illusions are widely known"
+    ],
+    "common_mistakes": [
+      "Presenting it as a medical test",
+      "Inventing population statistics ('only 5% can hear this')",
+      "Audio compression that ruins a sound test"
+    ],
+    "variations": [
+      "Audio: a rising tone, with a clear device caveat",
+      "Ambiguous image: 'What colour is this?'",
+      "Taste or smell test with household items, done along with the video"
+    ],
+    "payoff_requirement": "Reveal the trick (slide the squares together, show the spectrum) within 10 seconds, explain the mechanism and add device or medical caveats.",
+    "ethics_risk": "medium",
+    "ethics_note": "This is not a medical test: say so, point viewers with hearing or vision concerns to a professional, and don't invent percentages.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-014",
+    "name": "Blind Pick Reveal",
+    "family": "question",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Pick one - [OPTION 1], [OPTION 2] or [OPTION 3]. [WHAT EACH PICK DETERMINES, REVEALED ONE BY ONE].",
+    "explanation": "Asks viewers to choose between options that look identical or unexplained, then reveals what each one meant. Choosing before knowing creates a stake (like opening a gift), and each reveal is a small payoff that holds viewers through every option.",
+    "mechanisms": [
+      "anticipation",
+      "self-relevance",
+      "information-gap"
+    ],
+    "example": "Pick a cup: 1, 2 or 3. One of them is the coffee that costs 40 pounds a bag.",
+    "first_frame": "Three identical white mugs on a wooden table numbered 1, 2 and 3, steam rising from each, on-screen text 'pick one'.",
+    "categories": [
+      "entertainment",
+      "reviews",
+      "product-demo",
+      "gaming",
+      "comedy"
+    ],
+    "strengths": [
+      "Viewers stay for every reveal, not just their own",
+      "Fits blind taste tests, reviews and loot openings",
+      "Simple to film"
+    ],
+    "weaknesses": [
+      "Can feel random",
+      "Reveals must mean something",
+      "Gimmicky if overused"
+    ],
+    "common_mistakes": [
+      "Underwhelming reveals",
+      "Too many options",
+      "Rigging the 'best' option for a sponsor"
+    ],
+    "variations": [
+      "Doors or cards: 'Pick a door and I'll cook whatever's behind it.'",
+      "Blind ranking: rate items before learning price or brand",
+      "Viewer-chosen path: comments pick the option for the next part"
+    ],
+    "payoff_requirement": "Reveal every option in turn within the video, saving the most interesting for last, and say what each pick meant.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "QUE-015",
+    "name": "Real or Fake Test",
+    "family": "question",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "One of these [IMAGES, CLIPS OR OBJECTS] is real. The other is [AI-MADE, FAKE OR A REPLICA]. Which one?",
+    "explanation": "Asks viewers to judge authenticity between two candidates. It taps a live concern (AI images, counterfeits) and lets viewers test a skill they want; the reveal plus the concrete tells teaches them to tell the difference.",
+    "mechanisms": [
+      "self-relevance",
+      "information-gap",
+      "novelty"
+    ],
+    "example": "One of these two photos of a spice market is a real photograph. The other was made by an image generator. Which one?",
+    "first_frame": "Two side-by-side photos of a busy spice market with similar lighting and colours, labelled A and B, on-screen text 'one is AI'.",
+    "categories": [
+      "technology",
+      "education",
+      "news",
+      "entertainment",
+      "reviews"
+    ],
+    "strengths": [
+      "Timely and useful",
+      "Teaches media literacy",
+      "Viewers rewatch to find the tells"
+    ],
+    "weaknesses": [
+      "AI tells change fast, so the video dates",
+      "Viewers may doubt that the 'real' one is real",
+      "Reposts can spread the fake without the answer"
+    ],
+    "common_mistakes": [
+      "Not labelling the fake clearly at the end, so it circulates unlabelled",
+      "Using real people's likenesses in the fake",
+      "Claiming tells that work on every image"
+    ],
+    "variations": [
+      "Counterfeit goods: real versus fake trainers or banknote security features",
+      "Antiques: original versus replica",
+      "Sound: real instrument versus synthesiser"
+    ],
+    "payoff_requirement": "Reveal which is real with two or three concrete tells by mid-video, and keep a visible 'AI' or 'FAKE' label on the fake from then on.",
+    "ethics_risk": "medium",
+    "ethics_note": "Label the fake permanently on screen, never generate fakes of real people, and note that tells change and people are often poor at spotting fakes.",
+    "evidence": "O",
+    "evidence_note": "People struggled to tell AI-generated faces from real ones (Nightingale & Farid 2022, PNAS); the hook format itself is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  }
+]

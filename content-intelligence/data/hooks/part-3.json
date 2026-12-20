@@ -1,0 +1,3728 @@
+[
+  {
+    "id": "EDU-001",
+    "name": "Numbered List Promise",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[NUMBER] [ITEMS] that [SPECIFIC OUTCOME] for [AUDIENCE OR SITUATION].",
+    "explanation": "A countable promise tells the viewer exactly how much value is coming and lets them track progress, so the remaining items feel like an unfinished set worth staying for. The specific outcome and audience do the self-selection work in the first second. Small numbers (3 to 5) fit short videos, and the number itself works as a visible progress bar.",
+    "mechanisms": [
+      "utility",
+      "specificity",
+      "anticipation",
+      "self-relevance"
+    ],
+    "example": "3 knots that cover a whole camping trip: one for the tarp, one for hanging food, one for joining two ropes.",
+    "first_frame": "Overhead shot of three tied ropes (a taut-line hitch, a bowline and a sheet bend) laid on a weathered picnic table, each with a chalked number 1, 2, 3 beside it; text 'THE ONLY 3 CAMPING KNOTS'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "facts-trivia",
+      "sports"
+    ],
+    "strengths": [
+      "Sets a clear contract the viewer can check, which builds trust when it is kept",
+      "Easy to segment visually: one item per beat, one number per cut",
+      "Works for almost any topic and reuses well as a series format"
+    ],
+    "weaknesses": [
+      "Viewers may leave after the item they wanted, so retention drops at each item boundary",
+      "Number-led openings blur together in a feed; the outcome has to carry the hook",
+      "Lists of 7 or more rarely fit under 60 seconds without rushing each item"
+    ],
+    "common_mistakes": [
+      "Padding the list with a weak filler item to reach a round number",
+      "Saving every good item for the end, so item #1 disappoints and viewers swipe",
+      "The number on screen doesn't match the number delivered after editing"
+    ],
+    "variations": [
+      "Countdown order (3 to 1) with the strongest item last, but a strong item first too",
+      "Ranked within one category, from 'avoid' to 'buy once'",
+      "'The only [N] [ITEMS] you need': a minimalist cut-down promise",
+      "Running counter pinned on screen (1/3, 2/3, 3/3)"
+    ],
+    "payoff_requirement": "Deliver item #1 in full before second 5, give each item a visible number, and deliver exactly the promised count with each outcome shown, not just named.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Practitioner consensus. Keeping lists short is consistent with working-memory limits of about four chunks (Cowan 2001), but no study tests list hooks on short-form platforms.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EDU-002",
+    "name": "Costly Mistakes Warning",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[NUMBER] [ACTIVITY] mistakes that cost you [CONCRETE LOSS IN MONEY, TIME OR DAMAGE], and what to do instead.",
+    "explanation": "Framing knowledge as avoiding a loss draws on negativity bias: potential losses tend to grab attention more than equal gains. Each mistake works as a self-check ('am I doing this?'), which turns passive viewing into self-assessment. Pairing every mistake with its concrete cost makes the stakes specific instead of vague.",
+    "mechanisms": [
+      "loss-aversion",
+      "self-relevance",
+      "utility",
+      "concreteness"
+    ],
+    "example": "Two chain mistakes that wear out a £40 bike cassette years early: oiling over grit, and never checking for chain stretch.",
+    "first_frame": "Macro shot of a black, grit-caked bike chain on a rear cassette, a gloved finger pointing at the gunk between two teeth; text '2 MISTAKES = NEW CASSETTE'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "technology",
+      "business",
+      "sports"
+    ],
+    "strengths": [
+      "Loss framing gives a stronger reason to stay than a generic 'tips' promise",
+      "Built-in self-assessment keeps viewers checking each item against their own habits",
+      "Comment sections fill with people admitting which mistake they make"
+    ],
+    "weaknesses": [
+      "Can feel scolding, which drives away beginners who feel judged",
+      "Viewers who don't make mistake #1 may assume the rest don't apply and leave",
+      "Needs real expertise; a 'mistake' that is actually debatable invites pile-on corrections"
+    ],
+    "common_mistakes": [
+      "Naming the mistake but never showing the fix, so the video is only a warning",
+      "Inflating the cost ('this will wreck your engine') beyond what is true",
+      "Listing mistakes only experts make to an audience of beginners"
+    ],
+    "variations": [
+      "Single-mistake version: 'The [ACTIVITY] mistake that [COST]'",
+      "Ranked by cost, cheapest to most expensive",
+      "'Mistakes I made in my first [TIME] of [ACTIVITY]' with the creator's own receipts",
+      "Wrong-then-right pairs filmed in the same spot for each mistake"
+    ],
+    "payoff_requirement": "Name and show mistake #1 with its consequence and its fix before second 8; every mistake listed must come with a correct alternative.",
+    "ethics_risk": "medium",
+    "ethics_note": "Stated costs must be realistic. Exaggerating damage or money lost to frighten viewers, especially as a lead-in to selling a product or course, is misleading.",
+    "evidence": "O",
+    "evidence_note": "Mechanism: negativity bias (Baumeister et al. 2001) and loss aversion (Kahneman & Tversky 1979). The hook structure itself is untested.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EDU-003",
+    "name": "Nobody Tells You",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text"
+    ],
+    "structure": "What nobody tells you about [MILESTONE OR ROLE] until [MOMENT WHEN IT'S TOO LATE TO PREPARE].",
+    "explanation": "The claim that useful knowledge is usually left unsaid creates an information gap plus a feeling of insider access, and the 'until' clause sets up a future cost the viewer can still avoid. It targets people standing just before a milestone (first flat, first job, first baby, first marathon), so self-selection is strong. It works because people sense they lack tacit knowledge others only got by experience.",
+    "mechanisms": [
+      "information-gap",
+      "self-relevance",
+      "loss-aversion",
+      "utility"
+    ],
+    "example": "What nobody tells you about renting your first flat until move-out day: photograph every wall, socket and skirting board before you unpack a single box.",
+    "first_frame": "A phone held up in an empty, freshly painted living room, its screen showing a camera roll full of close-up photos of scuffed skirting boards and wall marks; text 'NOBODY TELLS YOU THIS ABOUT YOUR DEPOSIT'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "business",
+      "storytelling"
+    ],
+    "strengths": [
+      "Strong self-selection by life stage; the right viewer feels singled out",
+      "Hindsight knowledge feels exclusive even when it is simple",
+      "Invites experienced viewers to add their own items in the comments"
+    ],
+    "weaknesses": [
+      "The phrase is heavily used; the milestone and specifics must do the work",
+      "If the advice is common knowledge, the 'nobody tells you' claim feels false and viewers say so",
+      "Narrow audiences at one life stage cap reach"
+    ],
+    "common_mistakes": [
+      "Delivering generic advice ('budget carefully') that everyone has heard",
+      "Spending too long describing the milestone before the first item",
+      "Using it for things that are, in fact, widely told (e.g. 'drink more water')"
+    ],
+    "variations": [
+      "'What I wish I knew before [DECISION]': hindsight with the creator's own cost",
+      "'The part of [MILESTONE] no one prepares you for': one item, quieter tone",
+      "'[N] months into [ROLE], here's what surprised me'",
+      "Checklist version ending with the one thing to do this week before the milestone"
+    ],
+    "payoff_requirement": "Deliver the first non-obvious item by second 5; at least one item must be genuinely unfamiliar to most beginners, and the video should end with an action they can take before the milestone.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Mechanism: information-gap theory of curiosity (Loewenstein 1994). The structure itself is untested.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-004",
+    "name": "Single Tip Payload",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Change [ONE SETTING OR HABIT] and [SPECIFIC VISIBLE IMPROVEMENT]. [CHANGE SHOWN BEING MADE].",
+    "explanation": "The hook and the value are almost the same sentence, so the cost of watching is tiny and the payoff lands before the viewer can decide to leave. A single, specific change is easy to remember and act on, which makes the video easy to save or send. It suits under-15-second videos where a list would feel rushed.",
+    "mechanisms": [
+      "utility",
+      "specificity",
+      "concreteness"
+    ],
+    "example": "Turn your camera grid on and put the horizon on the bottom line, not the middle: two-thirds of your sunset photo becomes sky.",
+    "first_frame": "A phone held up against a beach sunset with the camera grid showing, a finger tilting the frame so the horizon drops onto the lower grid line; text 'ONE SETTING'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "technology"
+    ],
+    "strengths": [
+      "Value arrives in seconds, which suits viewers in a hurry",
+      "Highly rewatchable and saveable because it is one concrete action",
+      "Easy to batch into a series without each video feeling the same"
+    ],
+    "weaknesses": [
+      "Little room for context, so nuanced topics get oversimplified",
+      "Low ceiling on watch time; the video ends quickly by design",
+      "Tips that already circulate widely feel like reposts"
+    ],
+    "common_mistakes": [
+      "Building up the tip for 5 or more seconds, which breaks the instant-value promise",
+      "Choosing a tip whose effect is invisible on camera",
+      "Tacking three more tips onto the end, which turns it into a cluttered list"
+    ],
+    "variations": [
+      "'Do this before you [ROUTINE TASK] tomorrow'",
+      "Settings-path format: on-screen path 'Settings > [MENU] > [TOGGLE]'",
+      "Text-only version: the change written as one instruction for silent viewing",
+      "'The [TOOL] tip I use every single day'"
+    ],
+    "payoff_requirement": "State and show the change by second 3 and show its visible effect by second 8.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EDU-005",
+    "name": "How-To Without Barrier",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "How to [SPECIFIC OUTCOME] without [THING PEOPLE ASSUME YOU NEED].",
+    "explanation": "Many viewers put off a task because they believe they lack a tool, skill or budget; removing that assumed barrier makes the outcome suddenly feel within reach. The 'without' clause poses a small puzzle (how is that possible?) that the method resolves. It is a how-to with a built-in reason to watch now instead of 'someday'.",
+    "mechanisms": [
+      "utility",
+      "expectation-violation",
+      "self-relevance"
+    ],
+    "example": "How to find the joist behind plasterboard without a stud finder: slide a strong magnet slowly across the wall until it snaps onto a screw head.",
+    "first_frame": "A hand sliding a small silver magnet across a white plasterboard wall, the magnet stuck fast at one point with a pencil cross beside it; text 'NO STUD FINDER?'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "technology"
+    ],
+    "strengths": [
+      "Speaks to a real, common excuse, so the target viewer recognises themselves",
+      "The method is often surprising, which adds novelty to a practical tip",
+      "Easy to verify on camera, which builds credibility"
+    ],
+    "weaknesses": [
+      "The workaround is often worse than the proper tool, and experts will say so",
+      "Only works if the assumed barrier is genuinely common",
+      "Can drift into unsafe improvisation (electrics, gas, car repair)"
+    ],
+    "common_mistakes": [
+      "Hiding that the result is a stopgap rather than equal to the proper method",
+      "Picking a barrier nobody actually has",
+      "Showing the method but not a test of the result"
+    ],
+    "variations": [
+      "'...in [TIME] instead of [USUAL TIME]'",
+      "'...with what's already in your kitchen drawer'",
+      "'...if you've never [PREREQUISITE SKILL] before'",
+      "Cost-barrier version: 'without paying for [SERVICE]'"
+    ],
+    "payoff_requirement": "Start the method by second 4, prove on camera that the result works (a test, not a claim), and say plainly if it is a temporary fix.",
+    "ethics_risk": "medium",
+    "ethics_note": "Never present an unsafe workaround (electrical, gas, structural, medical) as equal to the proper method; say when it is a stopgap and when a professional is needed.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-006",
+    "name": "Named Framework Rule",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "The [NAME OR NUMBER] rule for [RECURRING DECISION]: [THE RULE IN ONE LINE].",
+    "explanation": "Packaging advice as a named rule compresses several steps into one memorable chunk that is easy to recall later and repeat to others. The name opens a small gap (what does 3-2-1 stand for?) that the next sentence closes. A framework signals that the advice is a system, not a passing opinion.",
+    "mechanisms": [
+      "utility",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "The 3-2-1 rule for never losing your photos: 3 copies, on 2 different kinds of storage, with 1 kept somewhere other than your home.",
+    "first_frame": "A laptop, an external hard drive and a phone showing a cloud-backup screen lined up on a desk, each with a large sticky note numbered 3, 2 and 1; text 'THE 3-2-1 RULE'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "technology",
+      "business"
+    ],
+    "strengths": [
+      "Memorable and repeatable, which helps saves and shares",
+      "The name works as a title and as on-screen text",
+      "Signals structure and competence quickly"
+    ],
+    "weaknesses": [
+      "Coined frameworks feel like gimmicks if the name adds nothing",
+      "Oversimplifies decisions that depend on context",
+      "Well-known frameworks need a fresh application to avoid feeling recycled"
+    ],
+    "common_mistakes": [
+      "A 'framework' that is just a vague slogan",
+      "Presenting a rule you coined as an established standard",
+      "Explaining the acronym but never applying it to a real case"
+    ],
+    "variations": [
+      "Acronym version, revealing one letter per beat",
+      "Formula version: '[OUTCOME] = [FACTOR A] x [FACTOR B]'",
+      "Rule-of-thumb number: 'the [NUMBER]-minute rule for [TASK]'",
+      "'Steal my [SYSTEM] for [RECURRING TASK]' with the system drawn as a diagram"
+    ],
+    "payoff_requirement": "State the full rule by second 6, then apply it to one concrete example; if the framework is your own, say so instead of implying it is a standard.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Chunking (Miller 1956) suggests compact labels aid recall; the hook effect itself is untested.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-007",
+    "name": "Everyday Analogy Explainer",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "spoken"
+    ],
+    "structure": "[ABSTRACT CONCEPT] is basically [FAMILIAR OBJECT OR SITUATION]. [ONE PART MAPPED TO ONE PART].",
+    "explanation": "Pairing a hard concept with a mundane object creates a small incongruity (how is RAM a kitchen counter?) that resolves into understanding. Mapping abstract relations onto something familiar lowers the effort to understand, so viewers get a quick 'click'. The familiar object also gives frame 1 something concrete to show instead of a diagram.",
+    "mechanisms": [
+      "concreteness",
+      "novelty",
+      "utility",
+      "contrast"
+    ],
+    "example": "Your computer's RAM is your kitchen counter and the storage drive is the pantry: more counter space means more dishes on the go without running back to the pantry.",
+    "first_frame": "A cluttered kitchen counter covered in chopping boards and bowls, a card reading 'RAM' propped against a jar, and an open pantry door behind labelled 'SSD'.",
+    "categories": [
+      "education",
+      "technology",
+      "science",
+      "business"
+    ],
+    "strengths": [
+      "Makes technical topics watchable for non-experts",
+      "Physical props give strong, concrete visuals",
+      "A good analogy gets quoted and shared on its own"
+    ],
+    "weaknesses": [
+      "Every analogy breaks somewhere, and experts will point out where",
+      "A forced mapping confuses more than it helps",
+      "Can feel patronising to an expert audience"
+    ],
+    "common_mistakes": [
+      "Stretching one analogy over too many features until it collapses",
+      "Not saying where the analogy stops being accurate",
+      "Choosing a 'familiar' object the target audience doesn't actually know"
+    ],
+    "variations": [
+      "Analogy chain: one object per part of the system (counter, pantry, chef)",
+      "Scale analogy: 'If [SMALL THING] were the size of [OBJECT], [OTHER THING] would be [DISTANCE] away'",
+      "Reverse order: open on the everyday scene and reveal the concept label in the second shot",
+      "Physical demo of the analogy (sand through funnels of different widths for bandwidth)"
+    ],
+    "payoff_requirement": "State the analogy by second 3, map at least two parts explicitly by second 15, and say where the analogy stops being accurate.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Analogies support understanding of new concepts (Gentner 1983, structure-mapping theory; Gick & Holyoak 1980). Not tested as a scroll-stopping device.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EDU-008",
+    "name": "Symptom Diagnosis Fix",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "If your [THING] [LOOKS OR BEHAVES LIKE THIS VISIBLE SYMPTOM], it's [CAUSE]. Here's the fix.",
+    "explanation": "Opening on a recognisable symptom lets viewers diagnose themselves at a glance: anyone whose plant, bread or car shows that sign feels the video is about them. The conditional 'if' filters the audience instantly and the named cause is an early mini-payoff, while the fix is the reason to stay. It mirrors how people look for help, starting from what they can see.",
+    "mechanisms": [
+      "self-relevance",
+      "utility",
+      "visual-salience",
+      "concreteness"
+    ],
+    "example": "If your monstera's leaves are yellowing from the bottom up while the soil still feels damp, you're overwatering. Here's the finger test that fixes it.",
+    "first_frame": "Close-up of a potted monstera with its lowest leaf half yellow, a finger pushing into dark, wet soil; text 'YELLOW FROM THE BOTTOM?'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "science",
+      "technology"
+    ],
+    "strengths": [
+      "Instant audience filter: the symptom itself is the hook",
+      "Matches how people search, so it also works as searchable content",
+      "Solves a current problem, which gives viewers a reason to save it"
+    ],
+    "weaknesses": [
+      "Viewers without the symptom swipe at once, which caps reach",
+      "Many symptoms have several causes; a single diagnosis can be wrong",
+      "Needs footage of the real symptom, which can be hard to get honestly"
+    ],
+    "common_mistakes": [
+      "Giving one cause for a symptom that has several, without saying so",
+      "Describing the symptom in words instead of showing it in frame 1",
+      "Diagnosing symptoms in people, which becomes health advice the creator can't give"
+    ],
+    "variations": [
+      "Two-symptom contrast: 'yellow from the bottom means water; brown crispy tips mean [OTHER CAUSE]'",
+      "Sound symptom: 'If your [MACHINE] makes this noise...' with the sound played",
+      "Software version: a screenshot of the error message, then the fix",
+      "Three symptoms, each with its cause, as a quick checklist"
+    ],
+    "payoff_requirement": "Show the symptom in frame 1, name the cause by second 4 and demonstrate the fix by second 15; mention other likely causes if there are any.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't diagnose human health conditions, and don't replace a professional check for safety-critical systems (gas, brakes, wiring); say when a symptom has other causes.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-009",
+    "name": "Reference Card Save",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "Every [VALUE TYPE] you need for [RECURRING TASK], on one screen. [REASON TO KEEP IT FOR NEXT TIME].",
+    "explanation": "Frame 1 shows a complete, well-designed reference (temperatures, conversions, shortcuts) that is clearly useful and too dense to absorb in one look. That density is the hook: viewers pause, screenshot or save it to use later. It trades watch time for lasting usefulness and suits topics people look up again and again.",
+    "mechanisms": [
+      "utility",
+      "visual-salience",
+      "specificity"
+    ],
+    "example": "Safe internal temperatures for meat on one card: chicken 74°C, pork 63°C with a 3-minute rest, minced beef 71°C. Keep it for the next barbecue.",
+    "first_frame": "A laminated, colour-coded temperature chart taped to a kitchen cupboard door, with icons for chicken, pork and beef beside large numbers, and a hand in the foreground pushing a probe thermometer into a chicken thigh.",
+    "categories": [
+      "education",
+      "tutorials",
+      "facts-trivia",
+      "technology"
+    ],
+    "strengths": [
+      "Strong reason to save or screenshot because the value outlasts the video",
+      "Works silently; the card carries everything",
+      "Evergreen: people look for the same reference year after year"
+    ],
+    "weaknesses": [
+      "Low watch time if the whole card appears at once and nothing else happens",
+      "Errors on a reference card get copied and spread, so accuracy is critical",
+      "Easily screenshotted and reposted without credit"
+    ],
+    "common_mistakes": [
+      "Cramming in so much text that it can't be read on a phone",
+      "Taking values from an unverified source, or mixing °F and °C without labels",
+      "Showing the card for a second, too briefly to read"
+    ],
+    "variations": [
+      "Row-by-row reveal, explaining one row per beat",
+      "Keyboard-shortcut card for one app, each key demonstrated",
+      "Conversion card (cups to grams for flour versus sugar)",
+      "Personal-system card: a packing checklist for a 3-day trip"
+    ],
+    "payoff_requirement": "Every value must be accurate and taken from an authority where one exists; keep the card on screen long enough to read (or reveal it row by row) and show at least one row in use.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Practical usefulness was associated with more sharing of news articles (Berger & Milkman 2012); not tested for reference-card videos.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EDU-010",
+    "name": "Skill Level Ladder",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[SKILL] at level 1, level 5 and level 10: [BEGINNER VERSION], then [INTERMEDIATE VERSION], then [EXPERT VERSION].",
+    "explanation": "Showing the same task at rising levels gives viewers a progression to follow and a reason to stay: each rung promises something better than the last. Viewers place themselves on the ladder, which adds self-assessment, and the top level gives an aspirational payoff. The escalation also creates natural pacing beats.",
+    "mechanisms": [
+      "anticipation",
+      "self-relevance",
+      "contrast",
+      "utility"
+    ],
+    "example": "Free kicks at level 1, 5 and 10: a toe-poke, then laces through the middle of the ball, then a curled side-foot strike over the wall.",
+    "first_frame": "A football on a five-a-side pitch in front of a row of training mannequins, a player's boot drawn back for a toe-poke; label 'LEVEL 1' and a vertical level bar with 1 lit.",
+    "categories": [
+      "education",
+      "tutorials",
+      "sports",
+      "gaming"
+    ],
+    "strengths": [
+      "Built-in escalation creates pacing and a reason to reach the end",
+      "Viewers at every skill level find a rung that applies to them",
+      "Easy to repeat as a series across skills"
+    ],
+    "weaknesses": [
+      "Level 1 can read as mocking beginners",
+      "The top level must be genuinely impressive or the climb feels pointless",
+      "The creator has to perform every level well, which needs real skill"
+    ],
+    "common_mistakes": [
+      "Levels that differ only cosmetically, with no new technique at each step",
+      "Lingering on level 1 so viewers leave before the good part",
+      "Not explaining what changes between levels"
+    ],
+    "variations": [
+      "'Beginner vs intermediate vs pro' labels instead of numbers",
+      "Gear ladder: the same result with £10, £100 and £1,000 of equipment",
+      "Reverse ladder: open on the expert version, then show the route to it",
+      "Gaming version: the same movement trick done by a casual, a regular and a top player"
+    ],
+    "payoff_requirement": "Show level 1 within 2 seconds, name the one change at each level, and finish on a top level that is visibly better; three levels should be done by around second 45.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EDU-011",
+    "name": "There's A Word For It",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "There's a word for [EXPERIENCE OR OBJECT EVERYONE KNOWS BUT CAN'T NAME]: [TERM]. [WHAT IT MEANS AND WHY].",
+    "explanation": "Naming something the viewer has experienced but couldn't label gives a moment of recognition plus a small information gap (what is the word?). Learning the term feels like gaining a tool for conversation, which encourages sending it to someone who does the same thing. The relatable description filters for self-relevance before the term arrives.",
+    "mechanisms": [
+      "information-gap",
+      "self-relevance",
+      "novelty"
+    ],
+    "example": "There's a name for forgetting why you walked into a room the moment you step through the door: researchers call it the doorway effect.",
+    "first_frame": "A person standing in a kitchen doorway, one foot over the threshold, looking around blankly with one hand raised mid-gesture; text 'THERE'S A WORD FOR THIS'.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "science",
+      "history"
+    ],
+    "strengths": [
+      "Recognition plus a new label is a quick, satisfying payoff",
+      "Very easy to share ('this is you')",
+      "Builds into a long-running vocabulary series"
+    ],
+    "weaknesses": [
+      "Many viral 'words for X' are invented internet terms, so accuracy is easy to get wrong",
+      "The payoff is front-loaded, so retention can fall once the term is said",
+      "Claims about 'untranslatable' foreign words are often exaggerated"
+    ],
+    "common_mistakes": [
+      "Presenting an internet-coined or misattributed word as an established term",
+      "Describing the experience too vaguely for anyone to recognise",
+      "Stopping at the definition with nothing on why it happens or where the word comes from"
+    ],
+    "variations": [
+      "Object version: 'The plastic tip on a shoelace has a name: an aglet'",
+      "Jargon version: 'Chefs have a word for [THING YOU DO AT HOME]'",
+      "Etymology twist: the surprising origin of a word used every day",
+      "Two-term contrast: '[TERM A] vs [TERM B]: the difference most people mix up'"
+    ],
+    "payoff_requirement": "Reveal the term by second 5, show it is real (its field or origin), and spend the rest explaining why the experience happens or where the word comes from.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Mechanism: information gap (Loewenstein 1994). The structure itself is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-012",
+    "name": "Versus Decision Guide",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[OPTION A] or [OPTION B] for [SPECIFIC USE]? Use [OPTION A] when [CONDITION], [OPTION B] when [OTHER CONDITION].",
+    "explanation": "Many viewers have stood in a shop or recipe unsure which of two similar options to pick, and naming both in frame 1 brings back that moment of friction. The promise is a rule that ends the confusion for good. Unlike a review, it doesn't crown a winner; it gives a decision rule tied to the viewer's situation.",
+    "mechanisms": [
+      "utility",
+      "contrast",
+      "self-relevance",
+      "specificity"
+    ],
+    "example": "Baking soda or baking powder? If the recipe has an acid like buttermilk, yoghurt or lemon, it's soda; if not, it's powder, because powder carries its own acid.",
+    "first_frame": "Two measuring spoons over a mixing bowl, one heaped with baking soda and one with baking powder, each tagged in large letters 'SODA' and 'POWDER'; text 'WHICH ONE?'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "science",
+      "technology",
+      "business"
+    ],
+    "strengths": [
+      "Targets a real, repeated point of confusion",
+      "A clear two-way visual in frame 1",
+      "Decision rules are easy to remember and save"
+    ],
+    "weaknesses": [
+      "Only works where the confusion is genuinely common",
+      "Real decisions often involve more than two options or more nuance",
+      "Can slide into a disguised product review with affiliate bias"
+    ],
+    "common_mistakes": [
+      "Declaring one option 'better' when it depends on the use",
+      "A rule with so many exceptions nobody can remember it",
+      "Picking two options nobody actually confuses"
+    ],
+    "variations": [
+      "Three-way version for closely related options (table, sea and kosher salt)",
+      "On-screen decision tree with a single yes/no question",
+      "Both options doing the same job side by side, then the rule",
+      "Money version: two account or plan types and the one question that decides"
+    ],
+    "payoff_requirement": "State the decision rule by second 8 and show one case for each option; disclose any sponsorship if a branded option appears.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-013",
+    "name": "Do This First",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "Before you [COMMON ACTION], [OVERLOOKED PREPARATION STEP], otherwise [SPECIFIC CONSEQUENCE].",
+    "explanation": "It targets people about to do a common task and inserts a missing step zero, which feels urgent because it must happen before they start. The 'otherwise' consequence adds loss-avoidance, and the timing cue ('before you') makes it immediately actionable. It differs from a mistakes list by focusing on sequence: one step, placed first.",
+    "mechanisms": [
+      "utility",
+      "loss-aversion",
+      "self-relevance",
+      "specificity"
+    ],
+    "example": "Before you paint a room, wipe the walls with sugar soap and let them dry, otherwise the paint sits on a film of grease and flakes around the light switches.",
+    "first_frame": "A hand in a yellow rubber glove wiping a grey smudge from around a white light switch with a sponge, a paint tin and roller on the floor below; text 'BEFORE YOU PAINT'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "technology"
+    ],
+    "strengths": [
+      "Precise timing makes the viewer act on it right away",
+      "One step plus one consequence fits in 15 seconds",
+      "Easy to tie to a seasonal moment (before winter, before a trip)"
+    ],
+    "weaknesses": [
+      "Only a small audience is at the exact moment of need",
+      "The consequence must be believable and visible or the step feels optional",
+      "Can feel like nagging if the step is minor"
+    ],
+    "common_mistakes": [
+      "Stacking five 'before you' steps, which loses the single-step clarity",
+      "Exaggerating the consequence",
+      "Not showing the step being done properly"
+    ],
+    "variations": [
+      "'Before you buy [ITEM], check [ONE SPEC]'",
+      "'The first thing to do when you get [NEW DEVICE, PET OR HOME]'",
+      "Night-before version: 'Do this the night before [EVENT]'",
+      "Order-matters version: '[STEP B] before [STEP A], never the reverse'"
+    ],
+    "payoff_requirement": "Name and show the step by second 4, and show why it matters (the consequence or the mechanism) by second 12.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EDU-014",
+    "name": "Hidden Feature Reveal",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "The [OVERLOOKED PART] on your [EVERYDAY OBJECT] is there to [SURPRISING FUNCTION].",
+    "explanation": "Pointing at a part of an object the viewer owns and has always ignored creates a novelty jolt plus an information gap (what is it for?). Because the object is already in their home or pocket, they can check it immediately, which makes the reveal feel personally useful. The 'it was there all along' quality makes it easy to share.",
+    "mechanisms": [
+      "novelty",
+      "information-gap",
+      "self-relevance",
+      "concreteness"
+    ],
+    "example": "The little push-in tabs on the ends of many foil and cling-film boxes are there to lock the roll in place, so it stops jumping out when you pull.",
+    "first_frame": "Extreme close-up of a thumb pressing a perforated cardboard tab on the end of a foil box, the roll visible through the cut-out; text 'WHAT IS THIS TAB FOR?'.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "technology",
+      "product-demo"
+    ],
+    "strengths": [
+      "Checkable at home, which drives comments ('just looked, it's true')",
+      "Works on cheap, universal objects, so the potential audience is huge",
+      "Short and highly visual"
+    ],
+    "weaknesses": [
+      "Many 'hidden features' only exist on some brands or models, inviting 'mine doesn't have that' replies",
+      "Popular ones have been posted many times",
+      "Little depth; hard to stretch beyond 20 seconds"
+    ],
+    "common_mistakes": [
+      "Repeating a 'purpose' that is actually an internet myth without checking the manufacturer's explanation",
+      "Not saying which models or brands have the feature",
+      "Framing the shot so the feature is hidden until late"
+    ],
+    "variations": [
+      "Software version: a buried shortcut or gesture in a common app",
+      "Car version: the small arrow by the fuel gauge that shows which side the filler cap is on",
+      "Clothing version: what the spare fabric swatch or button bag is for",
+      "Series: 'Hidden features in your [ROOM], part [N]'"
+    ],
+    "payoff_requirement": "Show the feature in use by second 5 and say which products have it; if the purpose is disputed, say so.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EDU-015",
+    "name": "Scoped Briefing",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "All you need to know about [TOPIC] before [SPECIFIC UPCOMING MOMENT], and what you can safely ignore.",
+    "explanation": "A tight scope promise (just enough for this moment, nothing more) appeals to viewers who feel overwhelmed by a topic and only need to get through one event. The 'what you can ignore' half is the differentiator: permission to skip details relieves anxiety. Because it is anchored to a moment, viewers approaching that moment feel urgency.",
+    "mechanisms": [
+      "utility",
+      "self-relevance",
+      "specificity",
+      "anticipation"
+    ],
+    "example": "All you need before your first bouldering session: rent shoes snug, start on the easiest colour, and climb down instead of jumping off the top. Grades and chalk can wait.",
+    "first_frame": "A wall of colourful climbing holds with a pair of rental climbing shoes held up close to the camera; text 'FIRST SESSION: ONLY THIS MATTERS'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "sports",
+      "business",
+      "technology"
+    ],
+    "strengths": [
+      "Reduces overwhelm, which suits nervous beginners",
+      "Tied to moments people look up (first day, first trip, exam week)",
+      "The 'ignore' list is unusual and memorable"
+    ],
+    "weaknesses": [
+      "Telling people what to ignore can be wrong for some situations",
+      "Narrow timing means a small audience at any one moment",
+      "Experienced viewers may find it basic"
+    ],
+    "common_mistakes": [
+      "Claiming 'all you need' and then leaving out a safety-critical point",
+      "Overrunning the scope with nice-to-know extras",
+      "Not naming the moment, so the scope feels arbitrary"
+    ],
+    "variations": [
+      "'The 20% of [SKILL] that covers your first [GOAL]'",
+      "Night-before-the-exam briefing on one topic",
+      "Travel version: 'Before you land in [CITY]: transport card, tipping, one phrase'",
+      "Ignore-list-first version: open with what not to worry about"
+    ],
+    "payoff_requirement": "Deliver the first must-know point by second 5, stay within the stated scope, include any safety-critical items, and name what can be ignored.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-016",
+    "name": "Situational Rescue Fix",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Out of [NEEDED ITEM] halfway through [TASK]? Use [SUBSTITUTE] in [RATIO OR METHOD].",
+    "explanation": "It speaks to someone stuck right now and offers an immediate workaround, so the value is urgent and concrete. The exact ratio or method shows the substitution has been worked out, not guessed. Viewers who aren't stuck today save it for the day they will be.",
+    "mechanisms": [
+      "utility",
+      "self-relevance",
+      "specificity",
+      "concreteness"
+    ],
+    "example": "Out of eggs halfway through brownie batter? One tablespoon of ground flaxseed plus three tablespoons of water, left for five minutes, replaces one egg.",
+    "first_frame": "An empty egg carton open on a counter beside a bowl of half-mixed brownie batter, a hand reaching for a jar of ground flaxseed; text 'NO EGGS?'.",
+    "categories": [
+      "education",
+      "tutorials",
+      "science",
+      "technology"
+    ],
+    "strengths": [
+      "Urgent, specific value at the moment of need",
+      "Strong reason to save it for later emergencies",
+      "Easy to build into a series (no X? use Y)"
+    ],
+    "weaknesses": [
+      "Substitutes usually change the result, so the trade-off must be stated",
+      "Only a small audience is stuck at that exact moment",
+      "A wrong ratio ruins the viewer's project and their trust"
+    ],
+    "common_mistakes": [
+      "Not testing the substitute on camera",
+      "Hiding the trade-off in texture, strength or taste",
+      "Suggesting a substitute that needs another item viewers are just as unlikely to have"
+    ],
+    "variations": [
+      "Clothing version: 'Zip pull snapped? A paperclip through the slider gets you home'",
+      "Gaming version: 'Out of [RESOURCE] before the boss? Here's the closest refill'",
+      "Tool version: 'No spirit level? A level app or a glass of water on the shelf'",
+      "Ranked substitutes: best, okay and last-resort options for one missing item"
+    ],
+    "payoff_requirement": "Give the substitute and exact amount by second 5, show the result on camera, and say how it differs from the original.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EDU-017",
+    "name": "Distilled Research Summary",
+    "family": "educational",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "I read [NUMBER] [SOURCE TYPE] on [TOPIC] so you don't have to. Here's [WHAT THEY ALL AGREE ON].",
+    "explanation": "The viewer gets the benefit of hours of effort in under a minute, and the stated effort signals that the summary has been filtered rather than improvised. 'What they agree on' promises convergent, higher-confidence advice instead of one person's opinion. It works where a topic is noisy and viewers feel unable to sort good advice from bad.",
+    "mechanisms": [
+      "utility",
+      "specificity",
+      "authority"
+    ],
+    "example": "I read The Elements of Style, On Writing Well and Stephen King's On Writing back to back. All three push the same rule: cut every word that isn't doing work.",
+    "first_frame": "Three worn paperbacks stacked on a desk, bristling with sticky tabs, next to a page of handwritten notes with one word circled twice: 'CUT'.",
+    "categories": [
+      "education",
+      "business",
+      "science",
+      "reviews",
+      "commentary"
+    ],
+    "strengths": [
+      "Strong value exchange: hours of reading for seconds of viewing",
+      "Convergent advice feels more trustworthy than a single opinion",
+      "Named sources can be checked, which builds credibility"
+    ],
+    "weaknesses": [
+      "Viewers may doubt the reading actually happened",
+      "Summaries flatten nuance and the places where sources disagree",
+      "Each video needs real reading time, which limits output"
+    ],
+    "common_mistakes": [
+      "Inflating the number of sources, or passing off skimming or AI summaries as reading",
+      "Hiding where the sources disagree",
+      "Not naming the sources, so the claim can't be checked"
+    ],
+    "variations": [
+      "'I watched [N] hours of [MATCH FOOTAGE OR TALKS] and noticed [PATTERN]'",
+      "Disagreement version: 'Where the experts split, and why'",
+      "One-book version: 'The one idea from [BOOK] worth your time'",
+      "Manual version: 'I read the full manual for [DEVICE]; here are the 3 settings it buries'"
+    ],
+    "payoff_requirement": "Name the sources on screen and deliver the core shared point by second 8; any claim about how many sources were read must be literally true.",
+    "ethics_risk": "medium",
+    "ethics_note": "The effort claim is part of the hook, so it must be true: don't present skimming or AI summaries as having read the sources, and don't misstate what the sources say.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EDU-018",
+    "name": "Copy-This Script",
+    "family": "educational",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "When [SPECIFIC AWKWARD SITUATION], say exactly this: '[WORD-FOR-WORD LINE]'.",
+    "explanation": "Many people know what they want but not the words to say it; a word-for-word line removes that barrier and can be used straight away. The awkward situation in the setup triggers recognition (I've been there), and exact wording is more actionable than general advice. Viewers come back to copy the words, which makes it highly saveable.",
+    "mechanisms": [
+      "utility",
+      "self-relevance",
+      "specificity"
+    ],
+    "example": "When your manager asks you to take on another project and your week is already full, say: 'Happy to. Which of my current three should I pause so this gets proper time?'",
+    "first_frame": "Over-the-shoulder shot of a laptop showing a chat message from 'Manager' reading 'Can you pick up the Q3 report too?', the cursor blinking in an empty reply box; text 'SAY THIS'.",
+    "categories": [
+      "education",
+      "business",
+      "tutorials",
+      "motivation"
+    ],
+    "strengths": [
+      "Immediately actionable; the viewer can use it within the hour",
+      "Strong save-and-send behaviour ('sending this to my sister')",
+      "Minimal production: a situation and a line"
+    ],
+    "weaknesses": [
+      "Scripts sound unnatural if copied without adapting the tone",
+      "Workplace and family dynamics vary; one line won't fit every case",
+      "Easy to drift into manipulation tactics"
+    ],
+    "common_mistakes": [
+      "A line that sounds passive-aggressive or robotic",
+      "Not explaining why the wording works, so viewers can't adapt it",
+      "Framing pressure or guilt tactics as communication advice"
+    ],
+    "variations": [
+      "Email template on screen: a subject line plus three sentences",
+      "Two columns: what people usually say vs the line to use instead",
+      "Negotiation version: the one sentence to say after a job offer",
+      "'Steal my [MESSAGE TEMPLATE] for [RECURRING SITUATION]'"
+    ],
+    "payoff_requirement": "Show the exact wording on screen by second 6, then explain in a line or two why it works and when not to use it.",
+    "ethics_risk": "medium",
+    "ethics_note": "Scripts must be honest communication, not pressure, guilt or deception tactics; avoid 'say this to make them...' manipulation framing.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-019",
+    "name": "Decode The Object",
+    "family": "educational",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "What every [NUMBER, SYMBOL OR CODE] on your [EVERYDAY OBJECT] actually means, from [FIRST ELEMENT] to [LAST ELEMENT].",
+    "explanation": "Everyday objects carry codes most people have seen thousands of times without reading; decoding them turns a familiar object into something new. Viewers can check their own object at once, which makes the explanation personal and verifiable. Decoding left to right also gives natural pacing beats.",
+    "mechanisms": [
+      "novelty",
+      "concreteness",
+      "utility",
+      "information-gap"
+    ],
+    "example": "What the numbers on your tyre mean: 205 is the width in millimetres, 55 is the sidewall height as a percentage of that width, and 16 is the wheel size in inches.",
+    "first_frame": "Tight shot of a tyre sidewall with the code '205/55 R16 91V' lit by a torch, each group of characters underlined in a different colour.",
+    "categories": [
+      "education",
+      "facts-trivia",
+      "technology",
+      "science"
+    ],
+    "strengths": [
+      "Uses objects nearly everyone owns, so it reaches broad audiences",
+      "Self-verifiable: viewers go and look at their own tyre, label or receipt",
+      "Left-to-right decoding gives one beat per code"
+    ],
+    "weaknesses": [
+      "Codes vary by country and maker, so the explanation can be wrong for some viewers",
+      "Limited depth once the code is decoded",
+      "Text-heavy close-ups can be hard to read on small screens"
+    ],
+    "common_mistakes": [
+      "Not saying which country's or manufacturer's system is being decoded",
+      "Decoding the easy part and skipping the confusing bit viewers actually wondered about",
+      "Shooting the object so the code isn't legible"
+    ],
+    "variations": [
+      "Laundry care symbols on a clothing label",
+      "Food packaging dates: best before vs use by",
+      "A utility bill or payslip decoded line by line",
+      "Trail markers or road markings decoded for walkers or new drivers"
+    ],
+    "payoff_requirement": "Decode the first element by second 4, cover every element the opening promised, and name the region or standard the decoding applies to.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EDU-020",
+    "name": "Follow-Along Drill",
+    "family": "educational",
+    "modalities": [
+      "movement",
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "Do this with me right now: [SHORT ACTION] for [DURATION OR REPS], and notice [WHAT YOU'LL FEEL OR HEAR].",
+    "explanation": "Asking the viewer to take part turns watching into doing, which holds attention because they are moving or speaking along with the video. The short, fixed duration lowers the commitment, and the promised noticeable effect gives a reason to finish. It suits mobility, breathing, pronunciation and rhythm exercises.",
+    "mechanisms": [
+      "utility",
+      "self-relevance",
+      "anticipation"
+    ],
+    "example": "Do this with me at your desk: 10 slow chin tucks, holding each for two seconds, and notice how the back of your neck feels at the end.",
+    "first_frame": "A person sitting at a desk facing the camera, mid chin-tuck with two fingers on their chin, a large on-screen counter reading '1/10' in the corner.",
+    "categories": [
+      "education",
+      "tutorials",
+      "sports",
+      "motivation"
+    ],
+    "strengths": [
+      "Active participation holds attention through the whole drill",
+      "The counter or timer gives a clear finish line",
+      "Viewers come back to repeat it, which can drive rewatches"
+    ],
+    "weaknesses": [
+      "Viewers in public or on the move often can't join in, so they skip",
+      "Physical drills carry injury risk if form isn't shown clearly",
+      "Hard to pace for everyone: too fast for beginners, too slow for others"
+    ],
+    "common_mistakes": [
+      "Promising a medical or lasting result from one short drill",
+      "Filming form from an angle where it can't be seen clearly",
+      "Talking over the count so viewers lose the rhythm"
+    ],
+    "variations": [
+      "Language version: repeat this sound after me three times, slower then faster",
+      "Breathing version: a square that expands and contracts for 4-4-4-4 breathing",
+      "Music version: clap this rhythm with me, then double the speed",
+      "Desk-safe version labelled for people watching at work"
+    ],
+    "payoff_requirement": "Start the first rep by second 3, keep a visible counter or timer, show correct form, and avoid promising medical outcomes.",
+    "ethics_risk": "medium",
+    "ethics_note": "Physical drills must show safe form, tell viewers to stop if it hurts, and must not promise cures or lasting results from a single session.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EMO-001",
+    "name": "POV Role-Play Moment",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "text",
+      "movement"
+    ],
+    "structure": "POV: you're [SPECIFIC ROLE] and [SPECIFIC RELATABLE MOMENT THAT JUST HAPPENED].",
+    "explanation": "Second-person framing casts the viewer as the protagonist: the camera acts as their eyes while the creator plays the other people in the scene. Dropping the viewer into a precise, familiar moment invites narrative transportation and instant recognition. It works when the role is specific enough for the right audience to think 'that's exactly my life'.",
+    "mechanisms": [
+      "narrative-transportation",
+      "self-relevance",
+      "identity"
+    ],
+    "example": "POV: you're the only one in the group who can split a restaurant bill, and everyone just slid it across the table to you.",
+    "first_frame": "Camera at eye level across a restaurant table; three friends look straight into the lens with expectant smiles while one pushes a long paper bill towards the camera.",
+    "categories": [
+      "entertainment",
+      "comedy",
+      "storytelling",
+      "fiction"
+    ],
+    "strengths": [
+      "Puts the viewer in the scene from frame 1 with no setup",
+      "Cheap to film; one person can play every other character",
+      "Specific roles build loyal niche audiences"
+    ],
+    "weaknesses": [
+      "The 'POV:' label is extremely common, so the role and moment must be sharper than average",
+      "Often misused for third-person scenes, which confuses viewers",
+      "Relies on acting; flat performances kill it"
+    ],
+    "common_mistakes": [
+      "Labelling a video 'POV' when the camera isn't the viewer's perspective",
+      "A role so broad it singles out no one ('you're someone who likes coffee')",
+      "Spending the opening on setup instead of starting at the peak moment"
+    ],
+    "variations": [
+      "Job POV: 'POV: you're a [JOB] and [CUSTOMER MOMENT]'",
+      "Historical POV: 'POV: you're a [ROLE] in [PLACE] in [YEAR]'",
+      "Animal POV filmed at pet height",
+      "Future POV: 'POV: it's 2050 and you're explaining [CURRENT THING] to a kid'"
+    ],
+    "payoff_requirement": "The moment named in the text must play out on screen within the first 3 seconds, and the scene needs a beat of recognition or resolution before it ends.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Mechanism: narrative transportation (Green & Brock 2000). The POV format itself is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EMO-002",
+    "name": "In-Group Recognition Callout",
+    "family": "emotional",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "If you've ever been a [SPECIFIC IDENTITY OR GROUP], you know [INSIDER DETAIL ONLY THEY WOULD RECOGNISE].",
+    "explanation": "Naming a group the viewer belongs to grabs attention in the way hearing your own name does, and an insider detail then proves the creator is one of them. Belonging and recognition are rewarding, so members stay and tag others from the group. The more specific the detail, the stronger the in-group signal.",
+    "mechanisms": [
+      "identity",
+      "self-relevance",
+      "specificity"
+    ],
+    "example": "If you've ever been a barista, you know the milk is ready from the sound alone, before the thermometer says a thing.",
+    "first_frame": "Close-up of a steam wand in a stainless-steel milk jug, the barista's palm flat against the side of the jug, eyes closed, listening; text 'BARISTAS KNOW'.",
+    "categories": [
+      "entertainment",
+      "comedy",
+      "storytelling",
+      "sports",
+      "business"
+    ],
+    "strengths": [
+      "Strong tagging and sharing within the group",
+      "Builds a community identity around the account",
+      "Works with very small, specific niches"
+    ],
+    "weaknesses": [
+      "Excludes everyone outside the group by design",
+      "Generic details ('you love coffee') read like horoscope statements",
+      "Can tip into us-versus-them content"
+    ],
+    "common_mistakes": [
+      "Using a detail that applies to everyone, so it isn't insider at all",
+      "Mocking the group in a way members don't find affectionate",
+      "A gatekeeping tone that makes members feel tested"
+    ],
+    "variations": [
+      "'Tell me you're a [GROUP] without telling me' with a visual answer",
+      "Generational version: things everyone born in [DECADE] did",
+      "Regional version: a phrase only people from [TOWN] use",
+      "Job version: the sentence every [JOB] has heard from a customer"
+    ],
+    "payoff_requirement": "Deliver the insider detail by second 3 and add at least one more, more specific detail; every detail must ring true to people in the group.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Own-name attention capture (Moray 1959) and social identity theory (Tajfel & Turner 1979) support the mechanism; the structure is untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EMO-003",
+    "name": "Universal Micro-Moment",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "text",
+      "movement"
+    ],
+    "structure": "That [SPECIFIC FEELING] when [TINY EVERYDAY MOMENT ALMOST EVERYONE HAS HAD].",
+    "explanation": "Naming a fleeting feeling that most people have had but rarely mention produces a jolt of recognition ('I thought that was just me'). Unlike an identity callout it needs no group; it relies on a near-universal experience described with unusual precision. That precision is what turns a vague relatable line into a shareable one.",
+    "mechanisms": [
+      "self-relevance",
+      "specificity",
+      "emotional-arousal"
+    ],
+    "example": "That half-second of panic when you pat your left pocket, feel nothing, and only then remember you moved your phone to the right one.",
+    "first_frame": "A person mid-stride on a pavement freezing, both hands slapping their jeans pockets, eyes wide; text 'THE HALF-SECOND'.",
+    "categories": [
+      "entertainment",
+      "comedy",
+      "storytelling"
+    ],
+    "strengths": [
+      "Very broad appeal; almost anyone recognises it",
+      "Low production: one facial expression and one line",
+      "Comment sections fill with people adding their own versions"
+    ],
+    "weaknesses": [
+      "Hard to stand out; many micro-moments are already well worn",
+      "Too vague and it fits everyone and no one, like a horoscope",
+      "Short payoff, so it doesn't suit long formats"
+    ],
+    "common_mistakes": [
+      "Describing the moment generically ('when you're tired')",
+      "Over-explaining after the recognition beat",
+      "Acting it so broadly it stops looking real"
+    ],
+    "variations": [
+      "Silent version: the moment acted with only on-screen text",
+      "A chain of three related micro-moments that escalate",
+      "Slow-motion replay with the inner monologue as voiceover",
+      "'Nobody talks about [MICRO-MOMENT]' framing"
+    ],
+    "payoff_requirement": "Act the moment within 2 seconds with a clearly recognisable reaction, and end on a beat that resolves or tops it.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Practitioner consensus. Vague statements that feel personal resemble the Barnum effect (Forer 1949), which is why precision matters here.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EMO-004",
+    "name": "Nostalgia Artifact Reveal",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[PHYSICAL OBJECT FROM A PAST ERA] in hand, then [THE SPECIFIC SHARED MEMORY IT TRIGGERS].",
+    "explanation": "A recognisable object from the viewer's childhood triggers autobiographical memory almost instantly, before any words are processed. Nostalgia is a self-relevant, social emotion that tends to make people reminisce and reach out to others, which shows up as long comment threads of shared memories. The object must be specific to an era and audience to land.",
+    "mechanisms": [
+      "emotional-arousal",
+      "identity",
+      "visual-salience",
+      "self-relevance"
+    ],
+    "example": "A cassette and a pencil: if you know why these two go together, you rewound albums by hand to save your Walkman's batteries.",
+    "first_frame": "A hand holding a clear cassette tape with a yellow pencil pushed through one spool, against a patterned 1990s bedroom carpet; no text for the first second.",
+    "categories": [
+      "entertainment",
+      "history",
+      "storytelling",
+      "gaming",
+      "technology"
+    ],
+    "strengths": [
+      "Recognition is instant and visual, so it works silently",
+      "Strong comment engagement from shared memories",
+      "Renews itself: every generation has its own artifacts"
+    ],
+    "weaknesses": [
+      "Only works for the age group that recognises the object",
+      "Nostalgia content is plentiful; common artifacts are overused",
+      "Feels like empty pandering without a fresh detail or story"
+    ],
+    "common_mistakes": [
+      "Choosing an object too generic to trigger a specific memory",
+      "Talking over the reveal instead of letting the object land",
+      "Getting era details wrong, which that age group spots instantly"
+    ],
+    "variations": [
+      "Sound version: a startup chime or ringtone from the era",
+      "Generational divide: handing the object to a teenager to figure out",
+      "Place version: a shop interior or classroom layout from the era",
+      "Food version: the packaging of a discontinued snack"
+    ],
+    "payoff_requirement": "Reveal the object clearly in frame 1, name the shared memory by second 4, and add one specific detail or story that rewards people who remember.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Nostalgia's social and self-related functions are documented (Wildschut et al. 2006); not tested as a hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-005",
+    "name": "Awe Scale Shift",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "spoken",
+      "movement"
+    ],
+    "structure": "This is [FAMILIAR REFERENCE]. Now [CUT OR ZOOM TO SOMETHING VASTLY LARGER, OLDER OR MORE COMPLEX].",
+    "explanation": "Awe is triggered by perceived vastness that forces people to update their sense of scale. Anchoring on something familiar first, then jumping by orders of magnitude, makes the vastness felt rather than stated. High-arousal positive emotions such as awe have been linked to more sharing of content.",
+    "mechanisms": [
+      "emotional-arousal",
+      "contrast",
+      "visual-salience",
+      "novelty"
+    ],
+    "example": "This is a full-size football pitch. The container ship sliding past behind it is longer than three of them laid end to end.",
+    "first_frame": "Drone shot looking straight down at a single football pitch beside a harbour, its white lines crisp, with the bow of a container ship just entering the top of the frame.",
+    "categories": [
+      "science",
+      "education",
+      "documentary",
+      "facts-trivia",
+      "entertainment"
+    ],
+    "strengths": [
+      "Strong, shareable emotional response",
+      "Visual-led, so it works silently and across languages",
+      "Endless subjects: space, geology, engineering, biology"
+    ],
+    "weaknesses": [
+      "Needs accurate scale figures; errors get corrected loudly",
+      "Footage or graphics for big scale jumps can be expensive",
+      "Overused space comparisons can feel familiar"
+    ],
+    "common_mistakes": [
+      "Stating the scale in words without showing it",
+      "Opening on the vast thing, which removes the anchor that makes it feel big",
+      "Using rounded-to-wrong or unsourced numbers"
+    ],
+    "variations": [
+      "Time scale: compress a long span into a familiar unit (Earth's history as one calendar year)",
+      "Small scale: zoom into something tiny inside something familiar",
+      "Count scale: 'Every dot on this screen is one [THING]'",
+      "Human-effort scale: the size of something built entirely by hand"
+    ],
+    "payoff_requirement": "Show the anchor in frame 1, complete the scale jump by second 5, and use accurate, sourced figures for every comparison.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Awe is defined by perceived vastness and a need for accommodation (Keltner & Haidt 2003); awe-inspiring news articles were more likely to be widely shared (Berger & Milkman 2012). Not tested on short-form hooks.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-006",
+    "name": "Shared Grievance Validation",
+    "family": "emotional",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "Why does every [PRODUCT, PLACE OR SYSTEM] [SPECIFIC MILDLY INFURIATING DESIGN]?",
+    "explanation": "Voicing a small, widely shared annoyance validates viewers who thought it was only them, and the mild frustration raises arousal enough to prompt comments ('and don't get me started on...'). It creates a sense of complaining together against a common enemy, ideally a design or system rather than a person. Its force comes from how specific the annoyance is.",
+    "mechanisms": [
+      "emotional-arousal",
+      "self-relevance",
+      "conflict",
+      "identity"
+    ],
+    "example": "Why does every hotel room have exactly one socket by the bed, and it's behind the headboard?",
+    "first_frame": "A person lying across a hotel bed, arm stretched behind a heavy wooden headboard, phone cable dangling, cheek pressed to the wall; text 'EVERY. HOTEL.'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "commentary",
+      "technology",
+      "business"
+    ],
+    "strengths": [
+      "High comment engagement as viewers add their own grievances",
+      "Relatable to broad audiences",
+      "Can carry a useful payoff if there is a real explanation or fix"
+    ],
+    "weaknesses": [
+      "Negativity can come to define an account's tone if overused",
+      "Grievances aimed at people or groups slide into outrage bait",
+      "Without a twist, explanation or fix, it is only complaining"
+    ],
+    "common_mistakes": [
+      "Aiming at a person, a worker or a group rather than a design or system",
+      "Inflating mild annoyance into anger to farm comments",
+      "Choosing a grievance few people share"
+    ],
+    "variations": [
+      "Grievance plus explanation: why it is actually designed that way",
+      "Grievance plus fix: the cheap item that solves it",
+      "A rapid list of tiny grievances in one place (airports, supermarkets)",
+      "Role swap: the same grievance from the staff side of the counter"
+    ],
+    "payoff_requirement": "Land the grievance visually by second 3, then add something beyond the complaint (an explanation, a fix or a comic escalation) before the end.",
+    "ethics_risk": "medium",
+    "ethics_note": "Frustration lifts engagement, which tempts creators towards rage bait; aim grievances at designs and systems, not people or groups, and don't manufacture outrage.",
+    "evidence": "O",
+    "evidence_note": "Berger & Milkman (2012) found anger, a high-arousal emotion, was associated with more sharing of news articles; mild-annoyance hooks themselves are untested.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EMO-007",
+    "name": "First-Time Reaction",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "movement",
+      "audio"
+    ],
+    "structure": "[PERSON OR ANIMAL] experiencing [MEANINGFUL THING] for the very first time.",
+    "explanation": "Watching someone meet something for the first time lets the viewer feel it vicariously, often by catching the emotion from their face. The reaction (delight, tears, confusion) is unknown, so viewers wait for it. Genuine first experiences carry a warm, high-arousal emotion people like to pass on.",
+    "mechanisms": [
+      "emotional-arousal",
+      "anticipation",
+      "novelty"
+    ],
+    "example": "Our rescue greyhound, who spent four years in a racing kennel, seeing the sea for the first time.",
+    "first_frame": "A grey greyhound on a lead standing at the top of a sandy path, ears up, staring at the sea, with the owner's hand holding the lead in the foreground.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "documentary"
+    ],
+    "strengths": [
+      "Strong emotional payoff with wide appeal",
+      "The unknown reaction creates natural suspense",
+      "Needs little editing when the moment is real"
+    ],
+    "weaknesses": [
+      "Real first moments can't be repeated, so a missed shot is lost",
+      "Audiences are alert to staged 'first time' reactions",
+      "Filming people in vulnerable moments raises consent issues"
+    ],
+    "common_mistakes": [
+      "Staging or re-enacting a 'first time' and presenting it as real",
+      "Cutting away before the reaction has fully played",
+      "Swamping it with sad music that tells viewers what to feel"
+    ],
+    "variations": [
+      "A toddler tasting lemon or snow for the first time, cut with care for the child's dignity",
+      "An adult hearing clearly with a new hearing aid, with explicit consent",
+      "A pet meeting a new animal sibling",
+      "Someone visiting their grandparents' home country for the first time"
+    ],
+    "payoff_requirement": "Show the moment of contact within 3 seconds and let the reaction play in full; if the video says it is the first time, it must be.",
+    "ethics_risk": "medium",
+    "ethics_note": "'First time' claims are easy to fake: never stage one and present it as real. Get informed consent, especially with medical devices, children or people in emotional states, and don't exploit vulnerable moments for views.",
+    "evidence": "O",
+    "evidence_note": "Emotional contagion (Hatfield, Cacioppo & Rapson 1993) supports the vicarious mechanism; untested as a hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-008",
+    "name": "Reunion Countdown",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "[PERSON OR ANIMAL] hasn't seen [PERSON OR ANIMAL] in [SPECIFIC LONG TIME]. [THEY DON'T KNOW WHO IS BEHIND THE DOOR].",
+    "explanation": "Stating how long two people or animals have been apart sets up a known emotional outcome that hasn't happened yet, so viewers wait for the moment of recognition. Dramatic irony (the viewer knows; the subject doesn't) drives the anticipation. The length of the separation sets the emotional stakes.",
+    "mechanisms": [
+      "anticipation",
+      "emotional-arousal",
+      "stakes",
+      "narrative-transportation"
+    ],
+    "example": "My sister has spent 14 months on a research ship in Antarctica. Mum thinks she's still there. She's behind the shed door.",
+    "first_frame": "A garden shed with its door slightly ajar and a hand visible on the inside handle, while an older woman pegs washing on a line in the foreground, unaware; text '14 MONTHS'.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "documentary"
+    ],
+    "strengths": [
+      "A clear, powerful emotional payoff everyone understands",
+      "Built-in suspense with a defined moment",
+      "Strong sharing among families"
+    ],
+    "weaknesses": [
+      "Surprises can distress people (older relatives, people with heart conditions, anxious pets)",
+      "One-off moments; hard to build a repeatable format",
+      "Audiences increasingly suspect staging"
+    ],
+    "common_mistakes": [
+      "Dragging out the wait so long that viewers leave before the reunion",
+      "Staging a reunion and presenting it as a genuine surprise",
+      "Posting raw distress the person wouldn't have agreed to share"
+    ],
+    "variations": [
+      "Pet version: a dog hearing its owner's voice through the door after months away",
+      "A long-distance couple at an airport arrivals gate",
+      "Reunion with a place: walking back into a childhood home",
+      "Reunion with an object: a lost item returned years later"
+    ],
+    "payoff_requirement": "State the separation by second 2 and show the reunion within 10 to 15 seconds; let the reaction play without cutting away.",
+    "ethics_risk": "medium",
+    "ethics_note": "Surprise reunions can cause real distress; consider health, get consent before posting, and never present a staged reunion as spontaneous.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-009",
+    "name": "Tender Detail Close-Up",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "The way [CHILD, ANIMAL OR PERSON] [SMALL SPECIFIC TENDER BEHAVIOUR].",
+    "explanation": "A tight close-up of a tiny, tender behaviour (a paw tucked over a nose, a baby gripping a finger) uses baby-schema features that capture attention automatically. The behaviour is small and quiet, so it stands out against loud feed content. 'The way...' framing invites viewers to notice and share the detail.",
+    "mechanisms": [
+      "visual-salience",
+      "emotional-arousal",
+      "concreteness"
+    ],
+    "example": "The way our hedgehog curls one paw over her nose when she's asleep.",
+    "first_frame": "Extreme close-up of a sleeping pygmy hedgehog in a fleece pouch, one tiny paw curled over its nose, in soft window light.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "documentary"
+    ],
+    "strengths": [
+      "Instant, wordless appeal that crosses languages",
+      "A calm contrast to loud content in the feed",
+      "Easy to capture with patience and a phone"
+    ],
+    "weaknesses": [
+      "Very common genre; the behaviour has to be unusual",
+      "Low information limits depth and watch time",
+      "Footage of children raises privacy concerns"
+    ],
+    "common_mistakes": [
+      "Wide shots where the tiny behaviour gets lost",
+      "Disturbing or posing the animal to get the shot",
+      "Loud music that fights the quiet mood"
+    ],
+    "variations": [
+      "Slow-motion replay of the behaviour",
+      "A bedtime sequence of three tender behaviours",
+      "An older couple's small habitual gesture towards each other",
+      "Detail plus explanation: why the animal does it, as an educational payoff"
+    ],
+    "payoff_requirement": "Show the behaviour clearly in frame 1 or within 2 seconds; any explanation of why the animal does it must be accurate.",
+    "ethics_risk": "low",
+    "ethics_note": "Don't stress, pose or provoke animals for footage, and consider a child's privacy and future consent before posting them.",
+    "evidence": "M",
+    "evidence_note": "Infant faces capture attention automatically (Brosch, Sander & Scherer 2007), and baby-schema features raise cuteness ratings and caretaking motivation (Glocker et al. 2009). Evidence is strongest for human infant faces, weaker for animals, and untested on short-form hooks.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "EMO-010",
+    "name": "Empathy Direct Address",
+    "family": "emotional",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "If you're [IN A SPECIFIC HARD SITUATION] right now, [VALIDATING LINE THAT NAMES THE HIDDEN FEELING].",
+    "explanation": "Speaking directly to someone in a specific hard moment makes them feel seen, because the line names a feeling they assumed was private. The specificity filters for the people who need it and signals understanding rather than generic positivity. The relief of being understood keeps them watching and prompts saves and sends to friends in the same spot.",
+    "mechanisms": [
+      "self-relevance",
+      "emotional-arousal",
+      "identity"
+    ],
+    "example": "If you're three months into your first job and still re-reading every email before you hit send, that isn't a sign you're bad at it. It's what caring looks like at month three.",
+    "first_frame": "A person at a home desk at night, lit by a laptop, the cursor hovering over 'Send' on a short email; text 'IF THIS IS YOU RIGHT NOW'.",
+    "categories": [
+      "motivation",
+      "storytelling",
+      "education",
+      "business"
+    ],
+    "strengths": [
+      "Deep connection with a targeted audience",
+      "Strong save-and-send behaviour among people in the same situation",
+      "Builds trust and long-term followers"
+    ],
+    "weaknesses": [
+      "Feels performative or generic if the situation isn't specific",
+      "People in real distress need more than a video, and creators can't provide it",
+      "Overuse makes an account feel like it is farming sympathy"
+    ],
+    "common_mistakes": [
+      "A vague situation ('if you're struggling') that fits everyone",
+      "Following the validation with a sales pitch",
+      "Giving clinical or mental-health advice the creator isn't qualified to give"
+    ],
+    "variations": [
+      "Permission version: 'It's okay to [FEEL OR DO THING PEOPLE ARE ASHAMED OF]'",
+      "'You're not behind' reframe for one life stage",
+      "Voice-note style, filmed as if talking to one friend",
+      "Reply to one viewer's hard moment, shared with their permission"
+    ],
+    "payoff_requirement": "Name the situation in the first line and the hidden feeling by second 6, and end with something concrete (a perspective, a next step or a real resource), not just reassurance.",
+    "ethics_risk": "medium",
+    "ethics_note": "Vulnerable audiences are easy to exploit: don't use empathy as a lead-in to sales pressure, don't give clinical advice, and point to real support services on mental-health topics.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-011",
+    "name": "Unsung Hero Tribute",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This is [PERSON IN AN OVERLOOKED ROLE]. For [LONG SPECIFIC TIME] they've quietly [SPECIFIC ACT OF CARE OR SKILL].",
+    "explanation": "Showing someone's quiet, sustained goodness or skill evokes elevation and admiration, uplifting emotions that make people want to pass the story on. The overlooked role (cleaner, crossing patrol, groundskeeper) adds contrast between how little attention they usually get and how much they do. The specific long duration makes the dedication concrete.",
+    "mechanisms": [
+      "emotional-arousal",
+      "contrast",
+      "specificity",
+      "narrative-transportation"
+    ],
+    "example": "This is Doreen. For 22 years she's been the school crossing patrol on Mill Lane, and she knows the name of every child who crosses.",
+    "first_frame": "A woman in a hi-vis coat holding a circular stop sign in the middle of a residential road, smiling and high-fiving a child carrying a book bag.",
+    "categories": [
+      "storytelling",
+      "documentary",
+      "motivation",
+      "news"
+    ],
+    "strengths": [
+      "Uplifting emotion people want to share",
+      "Can bring real recognition or support to the subject",
+      "Comment sections are overwhelmingly positive"
+    ],
+    "weaknesses": [
+      "Needs the subject's consent and comfort with attention",
+      "Risk of exploitative framing when the role is low-paid",
+      "Can look like the creator is using the subject to polish their own image"
+    ],
+    "common_mistakes": [
+      "Filming or posting the subject without asking",
+      "Centring the creator's kindness instead of the subject",
+      "Exaggerating hardship to deepen the emotion"
+    ],
+    "variations": [
+      "First-person invisible labour: 'What [ROLE] actually looks like at 3 a.m.'",
+      "Thank-you montage from people they've helped",
+      "Workplace version: the colleague who quietly keeps everything running",
+      "Historical version: the overlooked person behind a famous achievement"
+    ],
+    "payoff_requirement": "Introduce the person and their specific act by second 5, show them doing it, keep the focus on them, and keep facts about their service accurate.",
+    "ethics_risk": "medium",
+    "ethics_note": "Get the subject's informed consent, don't frame poverty or hardship for clicks, and don't make the video about the creator's generosity.",
+    "evidence": "O",
+    "evidence_note": "Elevation and admiration as responses to witnessing virtue and skill (Algoe & Haidt 2009); untested as a hook.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EMO-012",
+    "name": "Letter To Past Self",
+    "family": "emotional",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "To me at [SPECIFIC AGE OR MOMENT]: [SPECIFIC REASSURANCE OR TRUTH I NEEDED THEN].",
+    "explanation": "Addressing a younger self lets viewers overhear reassurance meant for someone in their shoes, which feels less preachy than direct advice. Old photos or footage set up a then-and-now contrast and an implied story of growth. Viewers who are at that earlier stage project themselves onto the past self.",
+    "mechanisms": [
+      "emotional-arousal",
+      "narrative-transportation",
+      "self-relevance",
+      "contrast"
+    ],
+    "example": "To me at 19, crying in the test-centre car park after failing my driving test for the third time: you pass on the fifth, and nobody has asked about it since.",
+    "first_frame": "A hand holding a creased photo of a teenager beside a learner car with L plates, in front of the same car park today; text 'TO ME AT 19'.",
+    "categories": [
+      "storytelling",
+      "motivation",
+      "entertainment"
+    ],
+    "strengths": [
+      "Gentle, indirect advice that avoids lecturing",
+      "Authentic when real photos and footage are used",
+      "Viewers at that stage feel personally addressed"
+    ],
+    "weaknesses": [
+      "Needs real past material and a willingness to be vulnerable",
+      "Feels self-indulgent without a lesson others can use",
+      "Widely used format; the moment has to be distinctive"
+    ],
+    "common_mistakes": [
+      "Generic reassurance ('everything will be okay') with no concrete detail",
+      "Implying the creator's later success is typical or guaranteed",
+      "Using staged 'old' photos"
+    ],
+    "variations": [
+      "Letter to future self, opened on camera a year later",
+      "Letter to a moment rather than an age ('to me the night before the interview')",
+      "Parent version: to myself on the first night home with a newborn",
+      "Text-only version over old phone footage"
+    ],
+    "payoff_requirement": "Name the age or moment and one concrete detail by second 3, and give at least one specific, honest truth rather than generic reassurance.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-013",
+    "name": "Last-Time Realisation",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "One day you'll [ORDINARY ROUTINE ACT] for the last time, and you won't know it's the last time.",
+    "explanation": "It makes viewers miss the present before it is gone: an ordinary routine suddenly seems precious because it is finite. The bittersweet feeling is intense and reflective, and viewers often send it to the person involved. The routine must be specific and visible for the realisation to land.",
+    "mechanisms": [
+      "emotional-arousal",
+      "loss-aversion",
+      "self-relevance"
+    ],
+    "example": "One day you'll carry your kid up to bed asleep for the last time, and you won't know it was the last time.",
+    "first_frame": "A parent climbing a dimly lit staircase carrying a sleeping five-year-old in pyjamas, the child's arm hanging loose over their shoulder.",
+    "categories": [
+      "storytelling",
+      "motivation",
+      "entertainment"
+    ],
+    "strengths": [
+      "Powerful resonance, especially with parents and adult children",
+      "Strong sharing to family members",
+      "Simple to film"
+    ],
+    "weaknesses": [
+      "Heavy emotion feels manipulative if overused",
+      "Can upset viewers who are grieving",
+      "The core line is a familiar sentiment; it needs a fresh, specific act"
+    ],
+    "common_mistakes": [
+      "Piling on sad music and slow motion until it tips into melodrama",
+      "Following it with a product pitch",
+      "Picking an act that isn't universal for the audience"
+    ],
+    "variations": [
+      "Pet version: the last walk on a favourite route",
+      "Friendship version: the last time the whole group was in one room",
+      "Positive close: a prompt to notice the next ordinary moment",
+      "Montage of several 'last times' from a family video archive"
+    ],
+    "payoff_requirement": "Show the specific act in frame 1 and close on a reflective or actionable note (notice it, call someone) instead of leaving viewers only sad.",
+    "ethics_risk": "medium",
+    "ethics_note": "Grief and parental emotion are easy to exploit; don't pair this hook with sales or engagement bait, and don't let music push the feeling beyond what is honest.",
+    "evidence": "O",
+    "evidence_note": "Anticipatory nostalgia (missing the present before it is gone) has been measured as a construct (Batcho & Shikh 2016); untested as a hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-014",
+    "name": "Cozy Contrast",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "audio"
+    ],
+    "structure": "It's [HARSH CONDITION OUTSIDE] and I'm [SMALL, WARM COMFORT INSIDE].",
+    "explanation": "Comfort shown against a hostile backdrop (a storm, a freezing night, a frantic city) feels safer by contrast. The calm, low-energy mood stands out in a feed of high-energy videos, and viewers linger in it as a small escape. It sells a feeling, not information, so light and sound carry it.",
+    "mechanisms": [
+      "contrast",
+      "emotional-arousal",
+      "visual-salience",
+      "audio-salience"
+    ],
+    "example": "It's minus 12 and snow is blowing sideways past the cabin, and the bread has just come out of the wood stove.",
+    "first_frame": "A frosted cabin window with snow driving sideways outside and, on the sill inside, a steaming round loaf on a wooden board lit by orange firelight.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "documentary"
+    ],
+    "strengths": [
+      "A calm contrast to loud feed content can make viewers linger",
+      "Rewatchable; viewers return for the mood",
+      "Works without speech, so it crosses languages"
+    ],
+    "weaknesses": [
+      "Low tension; nothing pulls viewers forward",
+      "Depends heavily on light, sound and colour",
+      "Many accounts make similar content"
+    ],
+    "common_mistakes": [
+      "Not showing the harsh outside, which removes the contrast",
+      "Talking constantly over what should be an atmospheric moment",
+      "Wind noise or hum in the audio breaking the mood"
+    ],
+    "variations": [
+      "City version: a quiet balcony breakfast above a rush-hour junction",
+      "Rainy-day reading nook with the rain audible on the glass",
+      "Night-shift version: a hot meal in a quiet staff room at 4 a.m.",
+      "Commute version: a warm train carriage passing flooded fields"
+    ],
+    "payoff_requirement": "Establish both the harsh outside and the comfort inside in the first shot, keep the sound clean throughout, and include one small progression (bread sliced, tea poured) for a soft ending.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-015",
+    "name": "Underdog Mismatch",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[UNDERDOG WITH A CLEAR DISADVANTAGE] against [FAVOURITE WITH A CLEAR ADVANTAGE]. [WHAT THE UNDERDOG HAS TO DO].",
+    "explanation": "A visible gap in size, experience or resources makes viewers root for the weaker side, a tendency documented in studies of underdog appeal. Rooting turns an uncertain outcome into an emotional investment, so viewers stay to see if the underdog pulls it off. Unlike a plain contest, the hook is the felt imbalance, which must be visible in frame 1.",
+    "mechanisms": [
+      "stakes",
+      "contrast",
+      "identity",
+      "anticipation"
+    ],
+    "example": "Our under-11 girls' team only formed in March. The county champions haven't lost all season. It's gone to penalties.",
+    "first_frame": "Wide shot of a small girl in an oversized goalkeeper shirt standing in a full-size goal, facing a much taller striker placing the ball on the penalty spot.",
+    "categories": [
+      "sports",
+      "storytelling",
+      "gaming",
+      "entertainment",
+      "challenges"
+    ],
+    "strengths": [
+      "Rooting interest builds investment fast",
+      "The uncertain outcome holds attention to the end",
+      "Satisfying either way when the effort is shown with dignity"
+    ],
+    "weaknesses": [
+      "Needs a real contest with a genuine outcome",
+      "A loss can feel flat unless the effort itself is the payoff",
+      "Exaggerating the gap feels manipulative"
+    ],
+    "common_mistakes": [
+      "Inflating how weak the underdog is",
+      "Giving away the result in the caption or cover image",
+      "Belittling the favourite to make the underdog look better"
+    ],
+    "variations": [
+      "Gaming version: a low-ranked player drawn against a top seed",
+      "Self as underdog: 'Six weeks of practice against my brother's ten years'",
+      "Business version: a corner shop going up against a supermarket on one price check",
+      "Animal version: the smallest puppy of the litter at feeding time"
+    ],
+    "payoff_requirement": "Show the mismatch in frame 1 and deliver the honest outcome before the end, whether the underdog wins or loses.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't exaggerate the disadvantage or present a rigged contest as real; under-18 participants need guardian consent.",
+    "evidence": "O",
+    "evidence_note": "Observers tend to support underdogs (Vandello, Goldschmied & Richards 2007); not tested as a hook.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "EMO-016",
+    "name": "Future-Self Fork",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "A year from now you'll either be [SPECIFIC FUTURE SCENE IF YOU START] or [SPECIFIC FUTURE SCENE IF YOU DON'T]. [ONE SMALL FIRST STEP TODAY].",
+    "explanation": "A vivid, concrete future self makes long-term choices feel personal rather than abstract, and the two contrasting scenes add a loss-aversion edge. The small first step keeps it from being empty motivation. It works best when both futures are realistic and specific.",
+    "mechanisms": [
+      "self-relevance",
+      "loss-aversion",
+      "contrast",
+      "anticipation"
+    ],
+    "example": "Next December you'll either be ordering coffee in Spanish on your trip to Seville, or still saying you'll start in January. Ten minutes a day starts tonight.",
+    "first_frame": "Split frame: on the left, a hand holding a small coffee at a café counter in a sunny Spanish square; on the right, the same person on a sofa in a dark room scrolling a phone; text 'NEXT DECEMBER'.",
+    "categories": [
+      "motivation",
+      "education",
+      "business",
+      "sports"
+    ],
+    "strengths": [
+      "Concrete future images motivate more than abstract goals",
+      "Ends in a clear, small, immediate action",
+      "Works across fitness, money, learning and careers"
+    ],
+    "weaknesses": [
+      "A guilt-tripping tone alienates viewers",
+      "Easily slides into unrealistic promises",
+      "Generic futures ('rich and happy') carry no force"
+    ],
+    "common_mistakes": [
+      "Promising outcomes that aren't realistic in the time frame ('fluent in three months', 'abs by summer')",
+      "Making the 'didn't start' future shameful rather than honest",
+      "No first step, so the motivation goes nowhere"
+    ],
+    "variations": [
+      "Money version: two balances after 10 years from a small monthly difference, with stated, realistic assumptions",
+      "Age-progressed photo of yourself asking what you did today",
+      "Reverse: the future self speaks to present you",
+      "Habit-stacking version: the first step attached to something already done daily"
+    ],
+    "payoff_requirement": "Both futures must be realistic for the stated time frame; deliver the concrete first step by the midpoint and show how small it is.",
+    "ethics_risk": "medium",
+    "ethics_note": "Motivational hooks must not promise unrealistic results or shame viewers; any financial projection needs stated, realistic assumptions and no guaranteed returns.",
+    "evidence": "O",
+    "evidence_note": "Seeing age-progressed images of oneself increased hypothetical saving allocations (Hershfield et al. 2011); not tested as a short-form hook.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "EMO-017",
+    "name": "Companion Invitation",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "spoken",
+      "audio"
+    ],
+    "structure": "Come [DO ORDINARY ROUTINE] with me. [ONE SPECIFIC DETAIL THAT SETS THE MOOD AND THE TASK].",
+    "explanation": "Inviting the viewer into a routine (a commute, a slow Sunday, a late study session) creates a sense of company, the one-sided closeness known as a parasocial relationship. Low stakes and a familiar rhythm make it soothing rather than gripping, and viewers return for the person and the mood. It works when the creator's presence and setting are pleasant to spend time with.",
+    "mechanisms": [
+      "narrative-transportation",
+      "self-relevance",
+      "identity"
+    ],
+    "example": "Come open the bakery with me. It's 4:30 a.m., the ovens are cold, and there are 300 croissants to bake before the doors open at seven.",
+    "first_frame": "A dark bakery kitchen, a hand flicking on overhead strip lights to reveal steel tables and racks of unbaked croissant trays, a wall clock reading 4:30.",
+    "categories": [
+      "entertainment",
+      "storytelling",
+      "documentary",
+      "business"
+    ],
+    "strengths": [
+      "Builds loyal, returning viewers who come for the person",
+      "Natural series format across days",
+      "Low pressure suits late-night viewing"
+    ],
+    "weaknesses": [
+      "Weak at stopping strangers; works better for existing followers",
+      "Depends heavily on the creator's personality and setting",
+      "Mundane routines bore if nothing changes"
+    ],
+    "common_mistakes": [
+      "Nothing specific in the first line (just 'come with me')",
+      "No small progression or ending, so the video just stops",
+      "An obviously staged 'aesthetic' routine that viewers can see through"
+    ],
+    "variations": [
+      "Study-with-me with a visible timer, for viewers who work better with company",
+      "Commute-with-me on a scenic route",
+      "Unusual-job version: a lighthouse keeper's or zookeeper's morning",
+      "Reset-with-me: tidying one messy room in real time"
+    ],
+    "payoff_requirement": "Establish the routine and one specific detail by second 3, and give the video a clear arc: a start, one small task done and a soft ending.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Parasocial interaction (Horton & Wohl 1956) describes the mechanism; untested as a hook.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "EMO-018",
+    "name": "Worthless But Priceless",
+    "family": "emotional",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "This [ORDINARY OBJECT] is worth [TINY MONEY VALUE]. [WHY IT IS IRREPLACEABLE TO ME].",
+    "explanation": "The gap between an object's market value and its emotional value creates instant contrast and an implied story the viewer wants to hear. Most viewers own an object like this, so it invites reflection and comments about their own. It moves quickly from a concrete object to a personal story.",
+    "mechanisms": [
+      "contrast",
+      "emotional-arousal",
+      "narrative-transportation",
+      "concreteness"
+    ],
+    "example": "This chipped mug would sell for 40p in a charity shop. It's the only thing I took from my grandad's flat, because he drank his tea from it every morning for 30 years.",
+    "first_frame": "Two hands holding a chipped brown mug with a faded lighthouse print, steam rising, a charity-shop price sticker reading '40p' stuck on its side.",
+    "categories": [
+      "storytelling",
+      "entertainment",
+      "history"
+    ],
+    "strengths": [
+      "Strong contrast in a single sentence",
+      "Invites viewers to share their own objects in the comments",
+      "Easy to film: one object, one story"
+    ],
+    "weaknesses": [
+      "Grief content feels exploitative if repeated for views",
+      "Depends on storytelling quality to justify the object",
+      "Narrow payoff; little to learn"
+    ],
+    "common_mistakes": [
+      "Revealing the meaning too late, after a long description of the object",
+      "Inventing or embellishing the backstory",
+      "Showing other people's private letters or photos without consent"
+    ],
+    "variations": [
+      "Reverse: 'This [EXPENSIVE OBJECT] means nothing to me; this [CHEAP ONE] means everything'",
+      "Appraisal framing: an expert values it at almost nothing, then the story",
+      "A drawer of worthless objects, one line of story each",
+      "Viewer-submitted objects as a series"
+    ],
+    "payoff_requirement": "Show the object and its trivial value in frame 1, deliver the emotional reason by second 6, and keep the story true.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "HUM-001",
+    "name": "Absurd World Rule",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "In a world where [ONE ABSURD RULE], [ORDINARY SCENE] goes like this.",
+    "explanation": "A single impossible rule is applied to a completely normal scene, and the humour comes from following its logical consequences with a straight face. The premise is understood in one line, so the viewer knows the game immediately and stays to see how far the rule is pushed. Incongruity that resolves into 'oh, of course that would happen' is the engine.",
+    "mechanisms": [
+      "humor",
+      "novelty",
+      "expectation-violation"
+    ],
+    "example": "In a world where you have to haggle for everything, even the bus: 'Two pounds forty? I'll give you one-ninety and a compliment on your driving.'",
+    "first_frame": "A person at the front of a bus leaning over the ticket machine, holding out coins and gesturing like a market trader, while the driver shakes his head with arms folded; text 'A WORLD WHERE YOU HAGGLE FOR EVERYTHING'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "fiction"
+    ],
+    "strengths": [
+      "One clear premise is grasped in a second",
+      "Endless scenes from a single rule make it a ready-made series",
+      "Logical escalation gives the sketch a built-in structure"
+    ],
+    "weaknesses": [
+      "A weak premise dies instantly; there is no story to fall back on",
+      "Needs acting and timing",
+      "Topical premises date quickly"
+    ],
+    "common_mistakes": [
+      "Explaining the premise at length instead of dropping straight into a scene",
+      "Breaking the world's own rule halfway through",
+      "Stopping after one joke instead of escalating the rule's consequences"
+    ],
+    "variations": [
+      "Time-travel version: 'If [MODERN THING] existed in [ERA]'",
+      "Job swap: 'If [JOB A] were run like [JOB B]' (a dentist run like a pit crew)",
+      "Role reversal: kids putting their parents to bed",
+      "Montage: the same rule in three increasingly absurd settings"
+    ],
+    "payoff_requirement": "Establish the rule in the first line, land the first joke by second 4, and escalate the rule's consequences at least twice.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Incongruity-resolution model of humour (Suls 1972); untested as a hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "HUM-002",
+    "name": "Serious Format Trivial Subject",
+    "family": "humor",
+    "modalities": [
+      "audio",
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "Tell [TRIVIAL DOMESTIC EVENT] with the music, narration and graphics of [SERIOUS GENRE LIKE TRUE CRIME, NATURE DOCUMENTARY OR SPORTS COMMENTARY].",
+    "explanation": "The genre's music, narration and graphics signal importance while the subject is trivial, and the gap between form and content is the joke. Viewers recognise genre conventions within a second, so the parody lands almost immediately. Committing to the genre's tone all the way through is what sustains it.",
+    "mechanisms": [
+      "humor",
+      "contrast",
+      "expectation-violation"
+    ],
+    "example": "True-crime narration: 'The last yoghurt was in the fridge at 10:42 p.m. By 7 a.m., only the lid remained. Three flatmates. Three alibis.'",
+    "first_frame": "A fridge shelf in moody blue light holding a peeled yoghurt lid on a saucer, a strip of yellow tape stretched across the shelf; text 'CASE 0417: THE YOGHURT'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "fiction",
+      "documentary"
+    ],
+    "strengths": [
+      "Genre cues are instantly recognisable, so the joke lands fast",
+      "Highly reusable as a recurring format",
+      "Production craft (lighting, music, graphics) becomes part of the humour"
+    ],
+    "weaknesses": [
+      "Needs convincing mimicry of the genre's conventions",
+      "Wears thin if nothing escalates inside the genre",
+      "Recognisable theme music is usually copyrighted"
+    ],
+    "common_mistakes": [
+      "Winking at the camera, which breaks the commitment",
+      "Choosing a subject that is already dramatic, so there is no contrast",
+      "Using copyrighted genre music without rights"
+    ],
+    "variations": [
+      "Nature-documentary narration of a commuter, a toddler or an office",
+      "Infomercial parody: 'Are you tired of [TRIVIAL PROBLEM]? Introducing [ABSURD PRODUCT]'",
+      "Live sports commentary on two pigeons fighting over a chip",
+      "A formal ranking system (tier list, star ratings) applied to trivial items"
+    ],
+    "payoff_requirement": "Establish the genre and the trivial subject in the first 2 seconds, then escalate within the genre (a twist, a suspect, a replay) so it doesn't plateau.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "HUM-003",
+    "name": "Misdirection Pull-Back",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken"
+    ],
+    "structure": "Open tight on [SHOT AND NARRATION IMPLYING SITUATION X], then pull back to reveal [THE REAL, MUNDANE OR ABSURD SITUATION Y].",
+    "explanation": "Framing and narration lead viewers to build one interpretation, and a wider shot then forces a sudden reinterpretation. Incongruity followed by resolution is a classic humour pattern. The opening looks serious or impressive, which earns the first seconds, and the reveal has to arrive fast.",
+    "mechanisms": [
+      "expectation-violation",
+      "humor",
+      "visual-salience",
+      "information-gap"
+    ],
+    "example": "Tight on a sweating, focused face: 'Eight months of training. This is the moment.' Pull back: he is coaxing a cat through its new cat flap with a slice of ham.",
+    "first_frame": "Extreme close-up of a man's face, sweat on his brow, eyes locked forward, lit like a film poster; text '8 MONTHS OF TRAINING'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "fiction"
+    ],
+    "strengths": [
+      "Strong surprise with very little production",
+      "The reveal is a natural rewatch trigger",
+      "Crosses languages when the reveal is visual"
+    ],
+    "weaknesses": [
+      "Viewers who know the pattern start expecting a reveal",
+      "Single-joke structure; hard to sustain past 20 seconds",
+      "The reveal must be funny, not merely different"
+    ],
+    "common_mistakes": [
+      "Holding the setup so long that viewers leave before the reveal",
+      "Giving the reveal away in the caption or cover image",
+      "A reveal that only confuses instead of reinterpreting the setup"
+    ],
+    "variations": [
+      "Tonal fake-out: solemn music and 'I need to tell you something', leading to a trivial confession",
+      "Sound reveal: dramatic audio that turns out to be a kettle",
+      "Scale reveal: a 'huge' structure that turns out to be a tabletop model",
+      "Double reveal: a second pull-back that flips it again"
+    ],
+    "payoff_requirement": "Deliver the reveal by second 5 at the latest, and make sure it reinterprets the setup rather than just changing the subject.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "evidence_note": "Incongruity-resolution model of humour (Suls 1972); untested as a hook.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "HUM-004",
+    "name": "Rule-Of-Three Break",
+    "family": "humor",
+    "modalities": [
+      "text",
+      "spoken",
+      "visual"
+    ],
+    "structure": "Things I [PACKED, BOUGHT OR NEED] for [SITUATION]: [NORMAL ITEM], [NORMAL ITEM] and [ABSURD ITEM THAT BREAKS THE PATTERN].",
+    "explanation": "Two normal items set up a pattern and the third violates it: the brain predicts more of the same and gets an incongruity instead. The predictable rhythm makes the break land sharply, and the whole joke fits in one line. It suits on-screen text and quick spoken openings.",
+    "mechanisms": [
+      "pattern-interrupt",
+      "expectation-violation",
+      "humor"
+    ],
+    "example": "Packing for a three-day hike: water filter, head torch, a whole rotisserie chicken in a gift bag.",
+    "first_frame": "Flat-lay on a wooden floor of a rucksack, a water filter and a head torch in a neat row, ending with a whole rotisserie chicken in a sparkly gift bag.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "sports",
+      "gaming"
+    ],
+    "strengths": [
+      "The fastest joke structure: it lands in one line",
+      "Works as text overlay without sound",
+      "Easy to attach to any topic, including educational content"
+    ],
+    "weaknesses": [
+      "The rhythm is familiar, so the break must genuinely surprise",
+      "One joke; needs a follow-up beat to fill a video",
+      "If the third item is unrelated to the context, it reads as random"
+    ],
+    "common_mistakes": [
+      "Making the third item random rather than loosely tied to the context",
+      "Explaining the joke",
+      "Pacing the list so slowly that the rhythm breaks before the punchline"
+    ],
+    "variations": [
+      "Object version: three items laid out, the third absurd",
+      "Escalating three: each item more extreme than the last",
+      "CV version: three skills, the third oddly specific",
+      "Callback: the absurd item returns at the end of the video"
+    ],
+    "payoff_requirement": "Land the third item by second 3, then use, justify or escalate it so the video continues past the joke.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "HUM-005",
+    "name": "Tiny Problem Epic Reaction",
+    "family": "humor",
+    "modalities": [
+      "movement",
+      "visual",
+      "audio"
+    ],
+    "structure": "Something tiny goes wrong: [EVERYDAY SETBACK]. I react as if it were a catastrophe: [WILDLY DISPROPORTIONATE REACTION, PLAYED SINCERELY].",
+    "explanation": "Exaggeration creates incongruity between the size of the problem and the size of the reaction. The setback is familiar, so viewers recognise their own private overreactions, which makes it relatable as well as funny. The performer's sincerity sells it; the genre around them stays ordinary.",
+    "mechanisms": [
+      "humor",
+      "contrast",
+      "self-relevance"
+    ],
+    "example": "The last tortilla chip snaps off in the dip, and I sink to my knees in slow motion as a choir swells.",
+    "first_frame": "Close-up of a tortilla chip snapping in a bowl of guacamole, the broken half sinking, a hand frozen in mid-air above it.",
+    "categories": [
+      "comedy",
+      "entertainment"
+    ],
+    "strengths": [
+      "Relatable and physical, so it works silently",
+      "Setups come free from daily life",
+      "Performer-driven; builds a recognisable persona"
+    ],
+    "weaknesses": [
+      "Depends on acting commitment and comic timing",
+      "Feels try-hard if the reaction isn't sincere",
+      "Overreaction videos are common"
+    ],
+    "common_mistakes": [
+      "An overreaction with no recognisable setback to anchor it",
+      "Breaking character and laughing",
+      "Lingering on the reaction after the joke has landed"
+    ],
+    "variations": [
+      "A solemn funeral for an everyday object (a lost sock, a broken mug)",
+      "Victory version: a triumphant celebration for parallel parking first time",
+      "A tearful farewell monologue to an inanimate object",
+      "Breaking-news text banner announcing the tiny setback"
+    ],
+    "payoff_requirement": "Show the setback within 1 second and the reaction by second 3, then escalate or add a twist before the end.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "HUM-006",
+    "name": "Deadpan Understatement",
+    "family": "humor",
+    "modalities": [
+      "spoken",
+      "visual"
+    ],
+    "structure": "Show [CHAOTIC OR DISASTROUS SCENE] while a flat, calm voice says: [UNDERSTATED LINE THAT IGNORES THE CHAOS].",
+    "explanation": "The gap between chaos on screen and a calm voice is the joke; understatement is the inverse of exaggeration. Viewers do the work of noticing what the narrator won't say, which is satisfying. It suits creators with a dry persona and works best when the disaster is plainly visible.",
+    "mechanisms": [
+      "humor",
+      "contrast",
+      "expectation-violation"
+    ],
+    "example": "Smoke alarm beeping, black smoke rising from what used to be pancakes: 'The recipe said medium heat. I took that as a suggestion.'",
+    "first_frame": "A hazy kitchen with a blackened frying pan on the hob, the creator facing the camera in an apron with no expression, a smoke alarm flashing on the ceiling.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "storytelling"
+    ],
+    "strengths": [
+      "A distinctive persona viewers return for",
+      "Cheap: the disaster provides the visual, the voice provides the joke",
+      "Doesn't depend on trends, so it ages well"
+    ],
+    "weaknesses": [
+      "Dry humour can be missed by viewers watching without sound",
+      "Needs a real visual disaster to understate",
+      "A monotone can feel low-energy in a fast feed"
+    ],
+    "common_mistakes": [
+      "Cracking a smile, which breaks the deadpan",
+      "Creating a genuinely dangerous situation (a real fire) for the joke",
+      "Narration that explains the joke instead of understating it"
+    ],
+    "variations": [
+      "Text-only deadpan captions over chaotic footage",
+      "Pet chaos narrated as a calm 'status update'",
+      "Customer-service voice describing a DIY disaster",
+      "Understated product review of something that has clearly failed"
+    ],
+    "payoff_requirement": "Show the chaos in frame 1 and land the first understated line by second 3, then add one or two more that escalate.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "HUM-007",
+    "name": "Expectation Versus Reality Split",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "text"
+    ],
+    "structure": "Expectation: [IDEALISED VERSION OF ACTIVITY]. Reality: [HONEST, MESSY VERSION OF THE SAME ACTIVITY], shown side by side or back to back.",
+    "explanation": "Pairing a polished ideal with a messy reality exposes the gap between aspiration and lived experience. Viewers recognise their own failed attempts, so the humour is warm rather than mocking. Nothing is hidden: the joke is the open juxtaposition, readable in a single frame without sound.",
+    "mechanisms": [
+      "contrast",
+      "humor",
+      "self-relevance"
+    ],
+    "example": "Expectation: a calm family picnic on a hilltop at golden hour. Reality: the same blanket in a gale, one child eating sand, a wasp in the lemonade.",
+    "first_frame": "Split screen: on top, a sunlit picnic blanket with neatly arranged sandwiches; below, the same blanket blown into a hedge and a toddler sitting in sand clutching half a sandwich.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "storytelling",
+      "sports",
+      "gaming"
+    ],
+    "strengths": [
+      "Readable in one frame and works silently",
+      "Relatable self-deprecation builds warmth",
+      "Adapts to any hobby or life stage"
+    ],
+    "weaknesses": [
+      "A very familiar format; the reality needs a specific, funny detail",
+      "One contrast; needs escalation to fill more than 15 seconds",
+      "Can drift into mocking other people's failures"
+    ],
+    "common_mistakes": [
+      "A reality shot that isn't worse or funnier, just different",
+      "Using someone else's failure without their consent",
+      "Staging the reality so crudely it isn't believable"
+    ],
+    "variations": [
+      "Three-way: how it was advertised, how I pictured it, how it went",
+      "Schedule version: the plan for the day vs the hour-by-hour truth",
+      "Gaming version: the tutorial clip vs my first attempt",
+      "Recipe-card photo vs my plate"
+    ],
+    "payoff_requirement": "Show both halves (or the first cut) by second 2, include at least one specific comic detail in the reality, and escalate if the video runs past 15 seconds.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "HUM-008",
+    "name": "Every Type Of Person",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "spoken",
+      "movement",
+      "text"
+    ],
+    "structure": "Every [KIND OF PERSON] at [SPECIFIC PLACE OR SITUATION], all played by me: [TYPE 1], [TYPE 2], [TYPE 3].",
+    "explanation": "One performer plays a gallery of recognisable characters in a shared setting, and viewers spot themselves and people they know. Each character is a quick, self-contained joke, so curiosity about the next type holds attention. Tagging friends ('this is you') drives sharing.",
+    "mechanisms": [
+      "humor",
+      "self-relevance",
+      "identity",
+      "specificity"
+    ],
+    "example": "Every person at a self-checkout: the one who scans like a speedrunner, the one who argues out loud with 'unexpected item in bagging area', and the one who just walks to a staffed till.",
+    "first_frame": "The creator at a supermarket self-checkout in sunglasses and a sweatband, scanning items at a blur; caption 'THE SPEEDRUNNER'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "sports",
+      "gaming",
+      "business"
+    ],
+    "strengths": [
+      "Self-recognition plus tagging drives shares",
+      "Each type is a micro-joke that resets attention",
+      "Works in any niche (gyms, offices, game lobbies)"
+    ],
+    "weaknesses": [
+      "Costume and character changes take editing time",
+      "Easy to fall back on lazy stereotypes",
+      "Popular settings are hard to find fresh types for"
+    ],
+    "common_mistakes": [
+      "Types based on race, gender, disability or nationality rather than behaviour",
+      "So many types that none gets enough time",
+      "Opening with the weakest type"
+    ],
+    "variations": [
+      "'Types of [PEOPLE] when [EVENT HAPPENS]'",
+      "Pet version: every kind of dog at the vet",
+      "Escalation: types ranked from normal to unhinged",
+      "Part two built from the types viewers say were missing"
+    ],
+    "payoff_requirement": "Introduce the first type by second 2 with a sharp behavioural detail; give each type 3 to 6 seconds and put strong types first and last.",
+    "ethics_risk": "medium",
+    "ethics_note": "Base types on behaviour, not on race, gender, disability, religion or nationality stereotypes that demean groups.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "HUM-009",
+    "name": "Said Versus Thought Track",
+    "family": "humor",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "Out loud: '[POLITE OR NORMAL LINE]'. Inner voice on screen: '[HONEST, ABSURD OR PANICKED THOUGHT]'.",
+    "explanation": "Two simultaneous channels contradict each other, usually speech and on-screen text, exposing the gap everyone feels between social politeness and private thought. That gap is a recognisable truth, so the joke is funny and relatable at once. It can run as a gag through a whole scene.",
+    "mechanisms": [
+      "humor",
+      "contrast",
+      "self-relevance"
+    ],
+    "example": "Out loud: 'No, honestly, I love it, it's so you!' On screen: 'WHY IS IT A JUMPER WITH MY OWN FACE ON IT.'",
+    "first_frame": "The creator holding up a knitted jumper printed with their own face, smiling broadly, with a text box above their head reading 'INNER VOICE: WHY'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "storytelling",
+      "business"
+    ],
+    "strengths": [
+      "A relatable social truth that people want to share",
+      "The text layer works for silent viewers",
+      "Fits workplace, family and dating situations"
+    ],
+    "weaknesses": [
+      "Text-heavy; hard to read on small screens at speed",
+      "Common format; needs a specific, surprising inner line",
+      "Feels mean if aimed at an identifiable real person"
+    ],
+    "common_mistakes": [
+      "Inner thoughts that are merely negative rather than funny",
+      "Text that disappears before it can be read",
+      "Many exchanges with no escalation"
+    ],
+    "variations": [
+      "Translation gag: 'What [GROUP] says vs what it means' (an estate-agent dictionary)",
+      "Body vs brain: what my body did vs what my brain asked for",
+      "Two-frame split: the same person as outer self and inner self",
+      "Job version: what the customer hears vs what staff mean by 'let me check in the back'"
+    ],
+    "payoff_requirement": "Show the first said-versus-thought contrast by second 3, keep the text up long enough to read, and escalate the inner voice across exchanges.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "HUM-010",
+    "name": "Pet Or Object Voiceover",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "spoken",
+      "audio"
+    ],
+    "structure": "[REAL FOOTAGE OF A PET OR OBJECT] with a voiceover in its 'own voice', explaining [ITS BEHAVIOUR] as [A MISMATCHED PERSONALITY].",
+    "explanation": "Giving an animal or object an inner voice with a specific, mismatched personality (a cat as a weary lawyer, a robot vacuum as an anxious intern) turns ordinary footage into a character. The footage supplies real, unpredictable behaviour while the voice supplies the joke. Personification makes viewers invest in the character and return for it.",
+    "mechanisms": [
+      "humor",
+      "narrative-transportation",
+      "novelty"
+    ],
+    "example": "Our Labrador, caught beside a shredded cushion, in the voice of a smooth defence barrister: 'My client was not in the room at the time of the incident.'",
+    "first_frame": "A Labrador sitting upright beside a shredded sofa cushion, foam stuffing stuck to its nose, looking guiltily away from the camera.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "fiction"
+    ],
+    "strengths": [
+      "Real animal behaviour supplies endless free footage",
+      "A consistent voice character builds a recurring series",
+      "Wide, all-ages appeal"
+    ],
+    "weaknesses": [
+      "Voice performance quality decides everything",
+      "A crowded genre, especially with pets",
+      "Jokes depend on footage that happens to catch good behaviour"
+    ],
+    "common_mistakes": [
+      "A generic silly voice with no specific personality",
+      "Provoking or staging animal distress to get footage",
+      "Lines that don't match what the animal is doing on screen"
+    ],
+    "variations": [
+      "Object version: a houseplant's diary of being forgotten on the windowsill",
+      "Two-character dialogue between pets",
+      "Courtroom or interview format with the pet as the witness",
+      "Appliance version: the dishwasher's opinion of how it has been loaded"
+    ],
+    "payoff_requirement": "Land the first in-character line by second 3, synced to a visible behaviour, and keep the persona consistent throughout.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "HUM-011",
+    "name": "Literal Interpretation Gag",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "When [INSTRUCTION, IDIOM OR SIGN] says '[FAMILIAR PHRASE]' and someone takes it completely literally.",
+    "explanation": "Everyday language is full of figures of speech, and acting one out literally creates an incongruity that viewers resolve the instant they recognise the phrase. The joke rests on a familiar phrase and an unexpected but logical reading of it. It is a visual pun, so it often works silently if the phrase is on screen.",
+    "mechanisms": [
+      "humor",
+      "expectation-violation",
+      "novelty"
+    ],
+    "example": "The recipe said 'let the dough rest', so I tucked it into a tiny bed with a blanket and a night light.",
+    "first_frame": "A ball of bread dough tucked into a doll's bed under a folded tea towel, a small night light glowing beside it on the kitchen counter; text 'LET THE DOUGH REST'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "fiction"
+    ],
+    "strengths": [
+      "A fast, recognisable joke anchored in shared language",
+      "The visual pun works silently",
+      "Adapts to any field's jargon (cooking, office, sport)"
+    ],
+    "weaknesses": [
+      "Idioms don't translate, which limits international reach",
+      "Puns divide audiences",
+      "Each gag is one beat; a video needs several or an escalation"
+    ],
+    "common_mistakes": [
+      "Choosing a phrase the audience doesn't know",
+      "Over-explaining the pun",
+      "A literal reading that is confusing rather than clever"
+    ],
+    "variations": [
+      "Office jargon acted out ('let's circle back' as a lap of the meeting room)",
+      "A child following a parent's instructions word for word",
+      "Sports-commentary phrases taken literally",
+      "Garden-path line: a spoken sentence that flips meaning on its last word"
+    ],
+    "payoff_requirement": "Show the phrase and the literal reading by second 3, and deliver at least two literal gags or one that escalates.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "HUM-012",
+    "name": "Absurd Escalation Timeline",
+    "family": "humor",
+    "modalities": [
+      "text",
+      "visual",
+      "spoken"
+    ],
+    "structure": "[DATE OR DAY 1]: [SMALL, REASONABLE START]. [LATER DATE]: [ESCALATED STEP]. [LATEST DATE]: [ABSURD CURRENT STATE].",
+    "explanation": "Each time-stamped jump shows a small, reasonable step that adds up to an absurd result, so viewers stay to see how far it went. The creep mirrors how hobbies and habits really spiral, which makes it relatable. The first timestamp promises a journey and the final jump delivers the incongruity.",
+    "mechanisms": [
+      "humor",
+      "anticipation",
+      "contrast"
+    ],
+    "example": "March: I bought one houseplant. June: I bought it a humidifier. October: there's a misting rota, a grow-light spreadsheet, and the plants have the best bedroom.",
+    "first_frame": "A single small pothos in a terracotta pot on a bare windowsill; text 'MARCH: JUST ONE'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "storytelling",
+      "gaming",
+      "sports"
+    ],
+    "strengths": [
+      "Built-in progression gives viewers a reason to stay",
+      "Relatable 'how did I get here' humour",
+      "Every timestamp is a natural cut point"
+    ],
+    "weaknesses": [
+      "Needs footage or staging for several stages",
+      "The escalation must accelerate or it feels flat",
+      "Can read as a straight transformation video without a comic angle"
+    ],
+    "common_mistakes": [
+      "Each step no funnier than the last",
+      "Steps that skip the logic, so it feels random rather than a creeping spiral",
+      "Too many timestamps, which slows the pace"
+    ],
+    "variations": [
+      "Group-chat version: a family chat thread escalating over one week",
+      "Single-day version stamped by the hour",
+      "Rewind version: open on the absurd present, then 'how it started'",
+      "Delivery boxes piling up in the hallway as the visual timeline"
+    ],
+    "payoff_requirement": "Show the first timestamp in frame 1, include at least three escalation steps, and reach the most absurd state by around second 30.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "HUM-013",
+    "name": "Deliberately Terrible Tutorial",
+    "family": "humor",
+    "modalities": [
+      "spoken",
+      "visual",
+      "text"
+    ],
+    "structure": "How to [TASK] like a professional. Step 1: [OBVIOUSLY WRONG METHOD, DELIVERED WITH FULL CONFIDENCE].",
+    "explanation": "It parodies tutorial conventions (confident tone, step numbers, close-ups) while every step is wrong. Viewers enjoy knowing better than the presenter, and the comments fill with mock corrections. The confident packaging is what makes the incompetence funny.",
+    "mechanisms": [
+      "humor",
+      "expectation-violation",
+      "contrast"
+    ],
+    "example": "How to wrap a present like a professional. Step 1: use the entire roll.",
+    "first_frame": "A small box completely mummified in a whole roll of shiny wrapping paper on a table, the creator presenting it with a confident two-handed flourish; text 'PRO TIP #1'.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "tutorials",
+      "fiction"
+    ],
+    "strengths": [
+      "The tutorial format is so familiar that the parody is instant",
+      "Mock corrections in the comments drive engagement",
+      "Low production; the failure is the content"
+    ],
+    "weaknesses": [
+      "Viewers who miss the joke may take it as real advice",
+      "Comment corrections can turn genuinely hostile",
+      "Wears thin without escalation"
+    ],
+    "common_mistakes": [
+      "Parodying a task where copied advice could hurt someone (electrics, food safety, medicine)",
+      "Playing it so straight that it reads as a genuinely bad tutorial",
+      "No escalation from step to step"
+    ],
+    "variations": [
+      "'Life hacks' that make life harder",
+      "Over-engineered tutorial: 47 steps for a slice of toast",
+      "Fake-credential parody ('as a professional sock folder of 20 years')",
+      "A tutorial going wrong in real time, narrated calmly"
+    ],
+    "payoff_requirement": "Make the parody unmistakable by step 1 (by second 3) and escalate the wrongness; never parody safety-critical tasks in a way that could be copied.",
+    "ethics_risk": "medium",
+    "ethics_note": "Wrong advice delivered confidently can be copied by people who miss the joke; avoid safety-critical topics and make the parody unmistakable.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "HUM-014",
+    "name": "Overkill Solution",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken"
+    ],
+    "structure": "[TINY TRIVIAL PROBLEM], so I [BUILT OR USED AN ABSURDLY POWERFUL OR ELABORATE METHOD].",
+    "explanation": "The mismatch between grand means and a trivial end is the joke, and viewers stay to see whether the absurd method actually works. It combines comedy with a demonstration payoff, so there is suspense as well as humour. Over-engineering also signals skill, which earns respect alongside the laugh.",
+    "mechanisms": [
+      "humor",
+      "contrast",
+      "novelty",
+      "anticipation"
+    ],
+    "example": "My toddler won't eat peas, so I built a three-metre chain-reaction machine to deliver one pea to her spoon.",
+    "first_frame": "A living room filled with a chain-reaction machine of dominoes, toy cars and marble runs, ending at a child's high chair with a small spoon; one green pea waits on the starting ramp.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "technology",
+      "experiments",
+      "product-demo"
+    ],
+    "strengths": [
+      "Comedy plus a satisfying mechanical payoff",
+      "Showcases maker or coding skill",
+      "Highly rewatchable when the mechanism is visual"
+    ],
+    "weaknesses": [
+      "Time-consuming to build",
+      "Needs a funny plan for when the method fails",
+      "Some overkill (fire, power tools) creates real safety risk"
+    ],
+    "common_mistakes": [
+      "Overkill that is merely expensive, not inventive",
+      "Hiding the tiny problem until late, so the mismatch never lands",
+      "Dangerous setups viewers might copy"
+    ],
+    "variations": [
+      "Industrial tool for a kitchen job (a leaf blower to dry one sock)",
+      "A full spreadsheet model or app built to decide what's for dinner",
+      "Military-style briefing, with maps, for a trip to the corner shop",
+      "Gaming version: a 40-minute build to automate a two-second task"
+    ],
+    "payoff_requirement": "State the trivial problem and show the overkill method by second 3, then show it running and the outcome, success or funny failure.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "HUM-015",
+    "name": "Feels Illegal But Allowed",
+    "family": "humor",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "Feels [ILLEGAL, RUDE OR FORBIDDEN], is completely [ALLOWED AND HARMLESS]: [SPECIFIC SMALL ACT].",
+    "explanation": "The joke pairs a felt rule-break with harmlessness: benign violation theory proposes that things are funny when they seem wrong and safe at the same time. Viewers recognise the guilty thrill of small, permitted transgressions. Each item works as a quick shared confession.",
+    "mechanisms": [
+      "humor",
+      "self-relevance",
+      "expectation-violation"
+    ],
+    "example": "Feels illegal, completely allowed: going to the cinema alone at 11 a.m. on a Tuesday and having the whole screen to yourself.",
+    "first_frame": "A person slouched in the middle seat of an otherwise empty cinema with a huge popcorn bucket, glancing left and right as if they might be caught.",
+    "categories": [
+      "comedy",
+      "entertainment",
+      "storytelling"
+    ],
+    "strengths": [
+      "Relatable guilty pleasures prompt viewers to comment their own",
+      "Light, warm tone",
+      "Fits single-item or list formats"
+    ],
+    "weaknesses": [
+      "Some 'harmless' acts are actually rude or against the rules, which flips the reaction",
+      "A common premise; needs fresh, specific acts",
+      "Limited depth"
+    ],
+    "common_mistakes": [
+      "Including acts that are actually illegal, unsafe or unfair to others",
+      "Generic acts with no specific detail",
+      "Acting the guilt so broadly that it loses the relatable feel"
+    ],
+    "variations": [
+      "Work version: things that feel like a sackable offence but are fine (leaving exactly on time)",
+      "Childhood version: things that felt forbidden as a kid and are allowed now",
+      "Travel version: things that feel wrong in an airport but are allowed",
+      "Reverse: things that feel fine but are quietly rude"
+    ],
+    "payoff_requirement": "Show the first harmless 'violation' by second 2; every act must actually be allowed and harmless.",
+    "ethics_risk": "low",
+    "evidence": "M",
+    "evidence_note": "Benign violation theory: things are judged funny when they are a violation and benign at once (McGraw & Warren 2010). The structure maps directly onto it; not tested on short-form video.",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "CHL-001",
+    "name": "Real-Time Countdown Task",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text",
+      "audio"
+    ],
+    "structure": "I have [SHORT TIME] to [DIFFICULT TASK]. [VISIBLE TIMER STARTS].",
+    "explanation": "A visible running clock turns any task into a race with an uncertain finish, and viewers stay to see whether the creator beats it. The deadline creates pacing and urgency without extra editing tricks. It works best when the task is clearly hard but just possible in the time.",
+    "mechanisms": [
+      "stakes",
+      "anticipation",
+      "motion-salience"
+    ],
+    "example": "I have 15 minutes to make a three-course meal from what's in my student fridge: half a cabbage, four eggs and a jar of kimchi.",
+    "first_frame": "A digital kitchen timer reading 15:00 in the foreground, an open, nearly empty fridge behind it holding half a cabbage, four eggs and a jar of kimchi.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "tutorials",
+      "gaming",
+      "sports"
+    ],
+    "strengths": [
+      "Universally understood stakes",
+      "The timer provides structure and pacing for free",
+      "Genuine uncertainty keeps viewers to the end"
+    ],
+    "weaknesses": [
+      "Real-time footage has to be cut hard, which can make the timer look fake",
+      "Too easy means no tension; too hard means no satisfying finish",
+      "A common format in cooking and gaming"
+    ],
+    "common_mistakes": [
+      "Cuts that obviously skip time while the on-screen clock runs smoothly",
+      "A time limit that is obviously generous",
+      "Holding the result back for a separate video"
+    ],
+    "variations": [
+      "Speed-learning: 60 seconds to learn a phrase in Japanese",
+      "Shot-clock version: a fixed time for each step",
+      "Shrinking timer: each round gets less time",
+      "Viewer race: 'Start now and see if you finish before me'"
+    ],
+    "payoff_requirement": "Start the timer within 2 seconds, keep the clock honest across cuts, and show the final result against the clock before the video ends.",
+    "ethics_risk": "medium",
+    "ethics_note": "Editing can fake a timer; keep the clock continuous or show cut points honestly, and don't claim a real-time result that wasn't.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CHL-002",
+    "name": "Single-Resource Constraint",
+    "family": "challenge",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "[TASK] using only [ONE LIMITED RESOURCE SUCH AS A BUDGET, TOOL, INGREDIENT OR CONTROL].",
+    "explanation": "Taking away the normal resources forces creative solutions, and viewers stay to see how the limit is worked around. A constraint makes the result easy to judge and turns every step into a small problem to solve. Budget versions add a running total that works like a score.",
+    "mechanisms": [
+      "novelty",
+      "stakes",
+      "specificity",
+      "anticipation"
+    ],
+    "example": "Kitting out a first flat's kitchen with only £50, using charity shops and a pound shop.",
+    "first_frame": "A hand fanning two £20 notes and a £10 note in front of a charity-shop window full of mismatched pans; text '£50. WHOLE KITCHEN.'.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "tutorials",
+      "gaming",
+      "business"
+    ],
+    "strengths": [
+      "Clear rules make the result easy to judge",
+      "Budget versions are useful as well as entertaining",
+      "Constraints produce original solutions that stand out"
+    ],
+    "weaknesses": [
+      "Viewers may question whether the rule was really kept",
+      "Prices vary by country and year, so budget videos date fast",
+      "An arbitrary constraint with no point feels gimmicky"
+    ],
+    "common_mistakes": [
+      "Quietly bending the rule (using things already owned off camera)",
+      "No receipts or running total in a budget version",
+      "A constraint that makes the task trivially easy"
+    ],
+    "variations": [
+      "Gaming: finish a level using only the jump button",
+      "Cooking: a three-course meal from one ingredient",
+      "Single-tool DIY: build a shelf with only a handsaw",
+      "End-reveal budget: hide the total until the final shot"
+    ],
+    "payoff_requirement": "State the constraint in the first line, show proof (receipts, running total, rule checks) throughout, and reveal the finished result and whether the rule held.",
+    "ethics_risk": "medium",
+    "ethics_note": "Quietly breaking the constraint (pre-owned items, off-camera help) misleads viewers; show receipts and disclose any exceptions.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "CHL-003",
+    "name": "Daily Habit Experiment",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "I [DID ONE BEHAVIOUR] every day for [DURATION] and tracked [MEASURABLE METRIC]. Day 1: [BASELINE READING].",
+    "explanation": "A personal experiment turns a familiar behaviour change into a question with an unknown answer, and viewers stay to see the outcome as if trying it themselves. The baseline reading makes the result checkable and sets up an end measurement viewers anticipate. People considering the same habit get a preview of what it involves.",
+    "mechanisms": [
+      "anticipation",
+      "self-relevance",
+      "information-gap",
+      "specificity"
+    ],
+    "example": "I walked 10,000 steps every day for 30 days and logged my resting heart rate each morning. Day 1: 68 beats per minute.",
+    "first_frame": "A wrist with a fitness watch showing '68 BPM' held beside a paper calendar with day 1 circled in red and 29 empty squares.",
+    "categories": [
+      "experiments",
+      "challenges",
+      "motivation",
+      "sports",
+      "science"
+    ],
+    "strengths": [
+      "A built-in start-to-finish arc with a clear metric",
+      "Relatable to viewers weighing up the same habit",
+      "Spawns follow-ups and long-term check-ins"
+    ],
+    "weaknesses": [
+      "One person's result proves nothing general",
+      "Long production; the creator must actually do it",
+      "Results are often underwhelming"
+    ],
+    "common_mistakes": [
+      "Presenting a one-person result as proof the habit works for everyone",
+      "No baseline or metric, just feelings",
+      "Changing several habits at once and crediting one"
+    ],
+    "variations": [
+      "Quit version: 'I gave up [HABIT] for [DURATION]'",
+      "With-and-without: two weeks doing it, two weeks not",
+      "Join-in version: 'Start with me today and we'll compare on day 30'",
+      "Six-month check-in on the same experiment"
+    ],
+    "payoff_requirement": "Show the baseline metric in the first 3 seconds and the final measurement by the end, presented honestly as a personal result rather than a general finding.",
+    "ethics_risk": "medium",
+    "ethics_note": "Personal experiments are anecdotes: don't present them as scientific proof, especially for health, diet or supplements, and report disappointing results honestly.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "CHL-004",
+    "name": "Elimination Bracket Test",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[NUMBER] [COMPETING OPTIONS], one [OBJECTIVE TEST], eliminated one by one until [ONE IS LEFT].",
+    "explanation": "A field of contenders and a single fair test make a tournament: viewers pick a favourite and stay to see who survives. Each elimination is a mini payoff that keeps momentum. Viewers who own one of the options have a personal stake in the result.",
+    "mechanisms": [
+      "anticipation",
+      "stakes",
+      "utility",
+      "self-relevance"
+    ],
+    "example": "Eight supermarket own-brand bin bags, one test: each filled with 5 kg of wet sand and dropped from kitchen-counter height. Weakest goes first.",
+    "first_frame": "Eight different bin bags hanging from hooks along a garage wall, each labelled with its price, with a bucket of wet sand and a bathroom scale on the floor below.",
+    "categories": [
+      "challenges",
+      "experiments",
+      "reviews",
+      "product-demo",
+      "technology"
+    ],
+    "strengths": [
+      "Tournament structure gives a reason to watch to the end",
+      "Useful buying information",
+      "Viewers backing a contender argue in the comments"
+    ],
+    "weaknesses": [
+      "The test must be fair and repeatable or the results mean nothing",
+      "Brands may dispute results",
+      "Buying many products is expensive"
+    ],
+    "common_mistakes": [
+      "Different conditions for different contenders",
+      "Not disclosing sponsorship or free products",
+      "Showing the winner on the cover image"
+    ],
+    "variations": [
+      "Head-to-head bracket rounds instead of one test for all",
+      "Blind-judged version",
+      "Budget versus premium bracket",
+      "Gaming: every weapon tested against the same boss"
+    ],
+    "payoff_requirement": "Show all contenders and the test in the first 3 seconds, apply the same test to each, eliminate visibly, declare a winner with the evidence, and disclose any sponsorship.",
+    "ethics_risk": "medium",
+    "ethics_note": "Product tests must be fair, consistent and disclosed; a rigged test or undisclosed sponsorship misleads buyers.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "CHL-005",
+    "name": "Viral Claim Test",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Does [VIRAL HACK OR POPULAR CLAIM] actually work? Testing it with [CONTROL OR FAIR COMPARISON].",
+    "explanation": "Viewers have often met the claim already and aren't sure whether to believe it, so the test answers a question they already hold. The outcome is genuinely open, which makes the result the payoff. A control or side-by-side comparison shows the test is honest.",
+    "mechanisms": [
+      "information-gap",
+      "anticipation",
+      "utility"
+    ],
+    "example": "Does a wooden spoon laid across the pot really stop pasta boiling over? Two identical pots, same heat, only one gets a spoon.",
+    "first_frame": "Two identical steel pots on side-by-side burners, one with a wooden spoon laid across the rim, both uncovered with the water starting to foam.",
+    "categories": [
+      "experiments",
+      "challenges",
+      "science",
+      "tutorials",
+      "facts-trivia"
+    ],
+    "strengths": [
+      "Answers a question viewers already have",
+      "A visible control makes it credible",
+      "The result is shareable whichever way it goes"
+    ],
+    "weaknesses": [
+      "Some claims can't be tested fairly at home",
+      "A home test isn't proof; results may vary",
+      "Debunking can come across as smug"
+    ],
+    "common_mistakes": [
+      "No control or comparison",
+      "Rerunning the test until it gives the interesting result",
+      "Testing dangerous hacks (electrical, chemical) that viewers might copy"
+    ],
+    "variations": [
+      "Own-hypothesis version: 'I think [PREDICTION]; let's find out'",
+      "Advertised-claim version: checking what a product's box promises",
+      "Replication: redoing a classic school-science experiment properly",
+      "Three-condition test of the same hack"
+    ],
+    "payoff_requirement": "Show the setup and the control in the first 3 seconds, run the test fairly, and state the result plainly, including 'it partly worked' or 'inconclusive'.",
+    "ethics_risk": "medium",
+    "ethics_note": "Report results honestly, including null results; don't rerun until the outcome is dramatic, and don't demonstrate dangerous hacks viewers could copy.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CHL-006",
+    "name": "Forfeit Wager",
+    "family": "challenge",
+    "modalities": [
+      "spoken",
+      "text",
+      "visual"
+    ],
+    "structure": "If I [FAIL A SPECIFIC GOAL], I [CARRY OUT A CONCRETE FORFEIT]. [ATTEMPT BEGINS].",
+    "explanation": "A concrete forfeit makes failure costly, which raises the stakes beyond 'will they do it?'. Viewers anticipate both outcomes, and some are rooting for the forfeit. A stated penalty tends to feel weightier than an equivalent reward.",
+    "mechanisms": [
+      "stakes",
+      "loss-aversion",
+      "anticipation"
+    ],
+    "example": "If I don't run this 10K in under 50 minutes, I donate £100 to my rival running club's kit fund.",
+    "first_frame": "A runner at a start line holding up a handwritten cardboard sign reading 'SUB-50 OR £100 TO THE HARRIERS', a stopwatch in the other hand.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "sports",
+      "gaming"
+    ],
+    "strengths": [
+      "Clear stakes in both directions",
+      "Even failure is entertaining",
+      "Easy to escalate across a series"
+    ],
+    "weaknesses": [
+      "A fake or unpaid forfeit destroys trust",
+      "Dangerous or humiliating forfeits invite copycats",
+      "Money wagers can look like gambling promotion"
+    ],
+    "common_mistakes": [
+      "Not carrying out the forfeit after failing",
+      "Unsafe forfeits (eating extreme amounts, cold exposure)",
+      "A goal so easy the forfeit is never in doubt"
+    ],
+    "variations": [
+      "Charity forfeit: failure means a donation",
+      "Viewer-picked forfeit from a shortlist of safe options",
+      "Friend-versus-friend wager",
+      "Stacking forfeit: each failed attempt adds a penalty"
+    ],
+    "payoff_requirement": "State the goal and the forfeit in the first 3 seconds, show the outcome, and if the goal is missed, show the forfeit actually being carried out.",
+    "ethics_risk": "high",
+    "ethics_note": "Forfeits must be real, carried out and safe: no dangerous eating, exposure or self-harm forfeits viewers could copy, and nothing that promotes gambling.",
+    "evidence": "O",
+    "evidence_note": "Mechanism: loss aversion (Kahneman & Tversky 1979); the structure is untested.",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CHL-007",
+    "name": "Viewer Try-It Dare",
+    "family": "challenge",
+    "modalities": [
+      "spoken",
+      "movement",
+      "visual",
+      "text"
+    ],
+    "structure": "Try to [SIMPLE PHYSICAL OR MENTAL TASK] without [SPECIFIC FAILURE]. [WHY IT IS HARDER THAN IT SOUNDS].",
+    "explanation": "Inviting viewers to attempt a quick task right now turns watching into doing, and 'harder than it sounds' makes them want to prove it wrong. The outcome happens in the viewer's own body or mind, so it is as self-relevant as a hook can be. Comments fill with results and people send it to friends to try.",
+    "mechanisms": [
+      "self-relevance",
+      "expectation-violation",
+      "anticipation"
+    ],
+    "example": "Sitting down, circle your right foot clockwise, then draw a 6 in the air with your right hand. Watch your foot try to change direction.",
+    "first_frame": "A person on an office chair with the right foot raised mid-circle and the right index finger drawing a '6' in the air, a curved arrow graphic showing the foot's clockwise path.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "science",
+      "facts-trivia",
+      "sports"
+    ],
+    "strengths": [
+      "Immediate participation from viewers",
+      "Comments and shares from people reporting their results",
+      "Can carry a real science explanation as the payoff"
+    ],
+    "weaknesses": [
+      "Pass-rate claims ('only 2% can do this') are almost always invented",
+      "Physical dares can be unsafe",
+      "Viewers who can't try it where they are scroll past"
+    ],
+    "common_mistakes": [
+      "Using invented statistics such as '99% fail'",
+      "Dares that risk injury (breath-holding, balancing on furniture, swallowing things)",
+      "No explanation of why it is hard"
+    ],
+    "variations": [
+      "Mental version: name the ink colour, not the word (the Stroop task)",
+      "Perception version: stare at a dot for 20 seconds, then look at a white wall",
+      "Rhythm version: tap this pattern on the desk with both hands",
+      "Two-person version: try it with whoever is next to you"
+    ],
+    "payoff_requirement": "Give the instruction by second 3, leave time to try it, then explain the real reason it is hard, without invented pass-rate statistics.",
+    "ethics_risk": "medium",
+    "ethics_note": "Never dare viewers to do anything risky (breath-holding, swallowing substances, heights), and never invent 'only X% can do this' statistics.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s"
+    ]
+  },
+  {
+    "id": "CHL-008",
+    "name": "Escalate Until Failure",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "text",
+      "audio"
+    ],
+    "structure": "Adding [ONE MORE UNIT] to [SETUP] each round until [IT BREAKS OR I FAIL]. Round 1: [STARTING VALUE].",
+    "explanation": "Step-by-step escalation promises a failure that is certain to come at an unknown point, so viewers watch for the exact moment it happens. Each increment is a small suspense cycle, and the counter makes progress easy to read. Viewers often post their predicted breaking point in the comments.",
+    "mechanisms": [
+      "anticipation",
+      "stakes",
+      "motion-salience"
+    ],
+    "example": "Hanging one more 1 kg weight plate on a 3D-printed shelf bracket each round until it snaps. Round 1: 1 kg.",
+    "first_frame": "A small orange 3D-printed bracket screwed to a plank with a single 1 kg plate hanging from it, a whiteboard behind reading 'ROUND 1: 1 KG'.",
+    "categories": [
+      "challenges",
+      "experiments",
+      "science",
+      "technology",
+      "entertainment"
+    ],
+    "strengths": [
+      "A certain climax at an uncertain time keeps viewers watching",
+      "The counter makes progress easy to follow",
+      "The failure moment is highly rewatchable"
+    ],
+    "weaknesses": [
+      "Slow increments drag",
+      "A gradual failure can look anticlimactic on camera",
+      "Some setups are hazardous when they fail"
+    ],
+    "common_mistakes": [
+      "Showing every early round in full instead of speeding through them",
+      "No safety precautions around falling loads or pressures",
+      "Cutting away at the moment of failure"
+    ],
+    "variations": [
+      "Height version: dropping an egg in protective packaging from one metre higher each round",
+      "Gaming: one more enemy per wave until I lose",
+      "Balance version: one more item on a stack until it topples",
+      "Slow-motion replay of the failure from two angles"
+    ],
+    "payoff_requirement": "Show the first increment by second 3, keep a visible counter, speed through early rounds, and show the failure clearly with a replay.",
+    "ethics_risk": "low",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CHL-009",
+    "name": "Head-To-Head Showdown",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[CHALLENGER] vs [OPPONENT]: same [TASK], same [RULES]. [WHAT THE WINNER GETS OR THE LOSER HAS TO DO].",
+    "explanation": "Direct competition under matched rules creates conflict and a binary outcome viewers can predict and argue about. Comparing two approaches side by side (parent and child, cook and machine) also teaches through contrast. The stated prize or penalty adds stakes.",
+    "mechanisms": [
+      "conflict",
+      "stakes",
+      "anticipation",
+      "contrast"
+    ],
+    "example": "Me vs my dad: same flat-pack bookcase, same tools, and he refuses to read the instructions. Loser does the washing-up for a month.",
+    "first_frame": "Two identical unopened flat-pack boxes side by side on a living-room floor, a father and son kneeling behind them holding screwdrivers up like swords.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "sports",
+      "gaming",
+      "comedy"
+    ],
+    "strengths": [
+      "Conflict is understood instantly",
+      "Viewers pick sides in the comments",
+      "Side-by-side footage is easy to follow"
+    ],
+    "weaknesses": [
+      "Needs a genuine contest; staged outcomes get spotted",
+      "Lopsided matchups kill the suspense",
+      "Needs a willing second participant"
+    ],
+    "common_mistakes": [
+      "Rules that aren't really the same for both sides",
+      "Giving the winner away early",
+      "Filming one side much better than the other, so the comparison is unfair"
+    ],
+    "variations": [
+      "Human vs machine: a cook's knife against a food processor",
+      "Professional vs amateur on the same task",
+      "Generations: grandparent vs grandchild on a skill from each other's era",
+      "Split-screen race with one shared timer"
+    ],
+    "payoff_requirement": "Introduce both sides and the rules within 3 seconds, cut between them fairly, and show the honest result and the stated consequence.",
+    "ethics_risk": "medium",
+    "ethics_note": "Don't stage outcomes or pass off scripted contests as genuine; minors need guardian consent and shouldn't face humiliating penalties.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "CHL-010",
+    "name": "Blind Identification Test",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "[PARTICIPANT], blindfolded or with labels hidden, has to tell [CHEAP OPTION] from [EXPENSIVE OR EXPERT OPTION].",
+    "explanation": "Removing the labels tests whether a claimed difference is real, challenging both the participant's expertise and the viewer's own beliefs about price and quality. The viewer may know the answer while the participant doesn't, which creates dramatic irony. The reveal either confirms or overturns a common assumption.",
+    "mechanisms": [
+      "anticipation",
+      "expectation-violation",
+      "stakes",
+      "information-gap"
+    ],
+    "example": "A professional chef blind-tastes a £2 supermarket olive oil against a £28 single-estate bottle. She has to pick the expensive one.",
+    "first_frame": "A chef in whites wearing a black blindfold at a steel counter, two small white bowls of olive oil and two cubes of bread in front of her, price tags turned face down.",
+    "categories": [
+      "challenges",
+      "experiments",
+      "reviews",
+      "entertainment",
+      "product-demo"
+    ],
+    "strengths": [
+      "Dramatic irony when the viewer knows and the participant doesn't",
+      "Challenges assumptions about price and expertise",
+      "A clean reveal moment"
+    ],
+    "weaknesses": [
+      "A single trial can be luck; results are anecdotal",
+      "Hard to keep it fully blind on camera",
+      "A wrong answer can embarrass the participant"
+    ],
+    "common_mistakes": [
+      "Visible cues (bottle shape, colour, smell of the packaging) that break the blinding",
+      "Presenting one trial as conclusive",
+      "Editing that implies a different outcome from what happened"
+    ],
+    "variations": [
+      "Five trials with a score out of five",
+      "Play-along version: viewers note their guess before the reveal",
+      "Expert and novice both tested blind",
+      "Listening version: two guitars played behind a screen"
+    ],
+    "payoff_requirement": "Show the setup and the stakes by second 3, keep the test genuinely blind, reveal the answer alongside the participant's verdict, and say that one trial isn't conclusive.",
+    "ethics_risk": "medium",
+    "ethics_note": "Leaked cues, selective editing or presenting one lucky guess as proof misleads viewers about products and people.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CHL-011",
+    "name": "Record Attempt",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken"
+    ],
+    "structure": "My [PERSONAL OR OFFICIAL] record for [MEASURABLE FEAT] is [NUMBER]. Today I'm going for [TARGET NUMBER].",
+    "explanation": "A known benchmark plus a specific target gives viewers a clear success condition and a number to watch. Personal records add a sense of growth; official ones add prestige and scrutiny. A live counter builds tension as the attempt nears the target.",
+    "mechanisms": [
+      "stakes",
+      "anticipation",
+      "specificity"
+    ],
+    "example": "My best for keepy-uppies with a tennis ball is 143. Today I'm going for 200 in the back garden.",
+    "first_frame": "A person balancing a tennis ball on one foot in a back garden, with a chalkboard propped on a chair reading 'PB: 143 · TARGET: 200'.",
+    "categories": [
+      "challenges",
+      "sports",
+      "gaming",
+      "entertainment"
+    ],
+    "strengths": [
+      "A simple, clear success condition",
+      "The counter drives tension",
+      "A natural series of attempts and progress"
+    ],
+    "weaknesses": [
+      "A single success can take many attempts",
+      "Videos of failed attempts only can feel flat",
+      "Official record claims invite scrutiny"
+    ],
+    "common_mistakes": [
+      "Claiming an official or world record without confirmation from the record-keeping body",
+      "Cutting out failed attempts while implying it was the first try",
+      "A target so far above the personal best that it is plainly out of reach"
+    ],
+    "variations": [
+      "Attempt counter: 'Attempt 37 at beating my record'",
+      "Official attempt with an adjudicator on camera",
+      "Gaming speedrun personal-best attempt",
+      "Beating a friend's or a family member's record"
+    ],
+    "payoff_requirement": "State the current record and the target in the first 3 seconds, keep a visible count, show whether the target is reached, and say how many attempts it took.",
+    "ethics_risk": "medium",
+    "ethics_note": "Never claim an official or world record that hasn't been confirmed, and don't present a cherry-picked attempt as a first try.",
+    "evidence": "O",
+    "best_lengths": [
+      "15-30s",
+      "30-60s"
+    ]
+  },
+  {
+    "id": "CHL-012",
+    "name": "Endurance Ordeal",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "Lasting [CONTINUOUS DURATION] [IN, WITH OR WITHOUT AN EXTREME CONDITION]. Hour 0: [STARTING STATUS].",
+    "explanation": "A continuous ordeal raises the question 'can they last?', and time stamps let viewers track both the decline and the resilience. The discomfort is felt vicariously, from safety. The appeal is strong, but so is the potential for harm, which is why visible safeguards matter.",
+    "mechanisms": [
+      "stakes",
+      "anticipation",
+      "novelty"
+    ],
+    "example": "24 hours in a snow cave I dug myself, with a mountain guide checking on me every two hours. Hour 0: minus 9 and getting dark.",
+    "first_frame": "A person kneeling at the entrance of a freshly dug snow cave at dusk, a thermometer clipped to their jacket reading -9°C, a guide in a red jacket standing in the background.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "documentary",
+      "sports"
+    ],
+    "strengths": [
+      "High stakes with a natural time-stamp structure",
+      "Strong curiosity about human limits",
+      "Suits longer formats and multi-part series"
+    ],
+    "weaknesses": [
+      "Real physical risk; dangerous challenges cause injuries and copycats",
+      "Platform community guidelines restrict dangerous challenges",
+      "Expensive and slow to do safely"
+    ],
+    "common_mistakes": [
+      "No visible safety measures or expert supervision",
+      "Faking the hardship (sleeping indoors off camera)",
+      "Encouraging viewers to copy the conditions"
+    ],
+    "variations": [
+      "Digital version: 7 days without a smartphone",
+      "Social version: 24 hours saying yes to every safe request",
+      "Last-to-leave group contest with clear safe limits",
+      "Silence version: a whole weekend without speaking"
+    ],
+    "payoff_requirement": "Show the starting condition and time stamps throughout, show the safety measures on screen, and end with the honest outcome, including quitting early.",
+    "ethics_risk": "high",
+    "ethics_note": "Dangerous endurance stunts can injure creators and inspire copycats, and platform community guidelines restrict dangerous challenges; show supervision and safety measures, and never fake hardship.",
+    "evidence": "O",
+    "best_lengths": [
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "CHL-013",
+    "name": "Chance Decides Constraint",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "movement",
+      "spoken",
+      "text"
+    ],
+    "structure": "A [RANDOM DEVICE] decides [KEY VARIABLE] for [TASK], and I have to go with whatever it lands on.",
+    "explanation": "Handing control to a die, wheel or card means even the creator doesn't know the outcome, which creates genuine uncertainty and a fresh mini-reveal with every roll. Watching the device land is a strong anticipation cue, and bad luck makes good reactions. It is a reusable engine for variety in series content.",
+    "mechanisms": [
+      "anticipation",
+      "novelty",
+      "stakes",
+      "motion-salience"
+    ],
+    "example": "A dice roll picks every ingredient for tonight's dinner from my list of six: 1 is anchovies, 6 is marshmallows.",
+    "first_frame": "An oversized foam die in mid-air above a kitchen counter, with a whiteboard behind it listing six numbered ingredients from anchovies to marshmallows.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "gaming",
+      "comedy"
+    ],
+    "strengths": [
+      "Genuine uncertainty for creator and viewer alike",
+      "Each roll is a mini-reveal that resets attention",
+      "Endlessly repeatable as a series engine"
+    ],
+    "weaknesses": [
+      "Viewers suspect rigged rolls",
+      "Bad rolls can make the result unwatchable or wasteful",
+      "Randomness without a meaningful task is just noise"
+    ],
+    "common_mistakes": [
+      "Re-rolling off camera when the result is inconvenient",
+      "So many random choices that nothing builds",
+      "An options list where no outcome is interesting"
+    ],
+    "variations": [
+      "Spinner wheel picks a day-trip destination within a set budget",
+      "Card draw sets the exercises in a workout",
+      "Map pin: eat at whichever café is nearest to where it lands",
+      "Comments fill the options list, then the die picks"
+    ],
+    "payoff_requirement": "Show the device and the options in the first 3 seconds, show every roll unedited, and complete the task with whatever was rolled.",
+    "ethics_risk": "medium",
+    "ethics_note": "Faking randomness (re-rolls, weighted wheels) deceives viewers; show rolls in one continuous take where possible.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s"
+    ]
+  },
+  {
+    "id": "CHL-014",
+    "name": "Skill Deadline Sprint",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "text",
+      "spoken",
+      "movement"
+    ],
+    "structure": "Day 1: I can't [SKILL] at all. I have [NUMBER] days to pass [PASS OR FAIL TEST OF THE SKILL].",
+    "explanation": "An honest beginner baseline and a pass-or-fail test at a fixed deadline create a learning arc with a clear finish line. Viewers enjoy watching skill emerge, and the deadline adds pressure an open-ended 'learning journey' lacks. People who want the same skill follow along.",
+    "mechanisms": [
+      "anticipation",
+      "stakes",
+      "self-relevance",
+      "narrative-transportation"
+    ],
+    "example": "Day 1: I can't even stand still on a skateboard. I have 14 days to land a clean ollie over this folded newspaper.",
+    "first_frame": "A person wobbling on a skateboard on a garage driveway with arms flailing, a folded newspaper lying on the tarmac ahead; text 'DAY 1 OF 14'.",
+    "categories": [
+      "challenges",
+      "motivation",
+      "sports",
+      "education",
+      "gaming"
+    ],
+    "strengths": [
+      "A clear arc from baseline to test",
+      "Aspirational and relatable to learners",
+      "A natural series with daily or weekly updates"
+    ],
+    "weaknesses": [
+      "Needs real practice time",
+      "Can imply timelines that are unrealistic for typical learners",
+      "Failing at the deadline needs honest framing"
+    ],
+    "common_mistakes": [
+      "Hiding prior experience so the progress looks faster",
+      "A vague goal ('get good at piano') with no pass-or-fail test",
+      "Implying anyone can do the same in the same time"
+    ],
+    "variations": [
+      "Language: 30 days to order a full meal in Japanese, judged by a native speaker",
+      "Music: 7 days to play one song cleanly start to finish",
+      "Fitness: 8 weeks to a first unassisted pull-up",
+      "Recap version: the whole sprint compressed into 60 seconds"
+    ],
+    "payoff_requirement": "Show the honest baseline in the first 3 seconds and the final pass-or-fail test by the end, and disclose prior experience and practice hours.",
+    "ethics_risk": "medium",
+    "ethics_note": "Hiding prior experience or implying the timeline is typical sets unrealistic expectations; disclose practice hours and prior skill.",
+    "evidence": "O",
+    "best_lengths": [
+      "30-60s",
+      "60-90s",
+      "90-180s"
+    ]
+  },
+  {
+    "id": "CHL-015",
+    "name": "One-Shot Irreversible Attempt",
+    "family": "challenge",
+    "modalities": [
+      "visual",
+      "spoken",
+      "text"
+    ],
+    "structure": "I get one attempt at [IRREVERSIBLE ACTION]. If I [MISS], [SPECIFIC PERMANENT CONSEQUENCE].",
+    "explanation": "Irreversibility concentrates all the suspense into one moment: there is no second take, so every second before the action carries tension. Viewers stay because the outcome will be decided once, in plain view. It works when the consequence is concrete and the action is precise (a cut, a pour, a shot).",
+    "mechanisms": [
+      "stakes",
+      "anticipation",
+      "loss-aversion"
+    ],
+    "example": "One cut. If I misjudge it, this £400 walnut slab ends up too short for the table it was bought for.",
+    "first_frame": "A track saw resting on a long walnut slab along a pencil line, the creator's hand on the trigger and a tape measure stretched along the edge.",
+    "categories": [
+      "challenges",
+      "entertainment",
+      "sports",
+      "technology"
+    ],
+    "strengths": [
+      "Maximum tension in a single moment",
+      "Short setup; works under 30 seconds",
+      "A satisfying release whether it succeeds or fails"
+    ],
+    "weaknesses": [
+      "Viewers suspect hidden retakes",
+      "Hard to repeat as a series without new stakes",
+      "The consequence may be too small to care about"
+    ],
+    "common_mistakes": [
+      "Claiming 'one shot' while spare materials wait off camera",
+      "A long setup that drains the tension",
+      "Cutting the moment of truth so it's unclear whether it worked"
+    ],
+    "variations": [
+      "Sport: one free throw, one penalty or one putt that decides something",
+      "Kitchen: one flip of a full-pan omelette",
+      "Art: a single brushstroke of calligraphy on the final sheet",
+      "Haircut: one snip of a fringe"
+    ],
+    "payoff_requirement": "Establish the single attempt and the consequence in the first 3 seconds, show the action in one continuous shot, and show the outcome clearly.",
+    "ethics_risk": "medium",
+    "ethics_note": "If spares or retakes exist, 'one shot' is deceptive; only claim it when it is true.",
+    "evidence": "O",
+    "best_lengths": [
+      "under-15s",
+      "15-30s",
+      "30-60s"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+TITLE: Why some bridges hum in the wind
+PLATFORM: youtube-shorts
+---
+## intro
+VO: Hey guys, welcome back to my channel! Today I'm going to talk about bridges.
+VO: Bridges are really interesting structures and there are actually a lot of them around the world.
+VO: So basically, some bridges make a humming sound when the wind blows, which is kind of strange if you think about it.
+## body
+VO: This happens because of something called vortex shedding, where the air flowing past the cables forms little swirls on alternating sides, and those swirls push the cable back and forth at a particular frequency.
+VO: When that frequency matches the cable's natural frequency, the cable vibrates more and more.
+VO: Engineers fix this with dampers and with spiral strakes on the cables.
+VO: So that's why bridges hum. Don't forget to like and subscribe for more videos like this!
+VO: Thanks for watching and see you in the next one.

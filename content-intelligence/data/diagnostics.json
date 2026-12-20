@@ -1,0 +1,121 @@
+{
+  "_about": "Diagnostic rules for shortform_intel.analytics. Conditions compare a video's metrics with the account's own median (ratio = video / median). Causes are hypotheses unless marked (V). Source: research/analytics.md ANL-27 table (S1-S11); thresholds are working hypotheses [H].",
+  "version": "1.0.0",
+  "thresholds": {
+    "low": 0.67,
+    "high": 1.5,
+    "opening_low": 0.85,
+    "hold_low": 0.8,
+    "min_baseline_videos": 8,
+    "min_reach_for_rates": 1000
+  },
+  "rules": [
+    {
+      "id": "S1",
+      "symptom": "Low initial retention",
+      "when": [["opening", "<", "opening_low"]],
+      "causes": [
+        "First frame not readable or arresting at phone size",
+        "Slow start (greeting, logo, setup)",
+        "Hook relies on audio but many viewers have sound off",
+        "On-screen text hidden by UI",
+        "Topic mismatched to the audience being shown",
+        "Promise unclear",
+        "(V) Instagram defines skip rate on the first 3 s; YouTube defines viewed vs swiped away"
+      ],
+      "checks": ["Opening metric vs own median", "Retention at 1 s and 3 s", "Frame 1 at phone size", "Traffic source: followers vs non-followers", "Engaged views ÷ views (YouTube)"],
+      "changes": ["Open on the most striking moment or the result", "Cut the first 0.5-2 s", "Add on-screen text stating the promise", "Test 2-3 openings (Trial Reels or paired posts)"],
+      "see": "research/hooks.md"
+    },
+    {
+      "id": "S2",
+      "symptom": "Good initial retention, poor average watch time",
+      "when": [["opening", ">=", 0.95], ["hold", "<", "hold_low"]],
+      "causes": ["Hook pays off too early", "Middle sags", "Hook's promise not delivered", "Too long for the idea", "A confusing segment", "(V) YouTube: dips mean viewers abandon or skip that part"],
+      "checks": ["Curve shape: steady slope vs dips", "Timestamps of dips", "Compare with same-length median", "Is the payoff after the steepest drop?"],
+      "changes": ["Move the payoff later and add an open loop", "Cut or compress the dip segment", "Shorten", "Add a pattern change at the sag"],
+      "see": "research/retention.md"
+    },
+    {
+      "id": "S3",
+      "symptom": "Good watch time, low sharing",
+      "when": [["hold", ">=", 1.0], ["share_rate", "<", "low"]],
+      "causes": ["Enjoyable but not socially useful (no 'this is so you' moment)", "Low emotional intensity", "No utility worth passing on", "Too niche to send", "(V, executive statement) Mosseri: sends matter more for reaching non-followers"],
+      "checks": ["Shares per 1K vs baseline", "Saves vs shares (saved but not shared = personal utility)", "Comments tagging friends", "Non-follower share of views"],
+      "changes": ["Add a clear 'who this is for' frame", "Add a relatable scenario or a surprising fact worth sending", "Give a quotable takeaway", "Test share-oriented endings"],
+      "see": "research/psychology.md"
+    },
+    {
+      "id": "S4",
+      "symptom": "High views, low follower conversion",
+      "when": [["views", ">=", "high"], ["follow_rate", "<", "low"]],
+      "causes": ["Topic not representative of the account", "No reason to follow (no series, no clear identity)", "Views came via a trend or sound audience", "Profile does not confirm the promise"],
+      "checks": ["Follows per 1K", "Profile visits per 1K", "Profile-to-follow %", "Traffic source", "Does the video look like the rest of the account?"],
+      "changes": ["Series framing ('part 1 of...')", "Keep a consistent niche", "Pin videos and update the bio to match the hit", "Make the follow-up video quickly"],
+      "see": "research/niches.md"
+    },
+    {
+      "id": "S5",
+      "symptom": "Good engagement rate, low reach",
+      "when": [["engagement_rate", ">=", 1.2], ["reach_or_views", "<", "low"]],
+      "causes": ["Engagement comes from existing followers but the video does not travel", "Weak opening among strangers", "Small topic", "Possibly not eligible for recommendation (check account status)", "(V, executive statement) Mosseri: likes matter more for connected content, sends for unconnected"],
+      "checks": ["% of views from non-followers", "Opening metric for non-followers (Trial Reels)", "Reach ÷ follower count vs baseline", "Shares vs likes mix"],
+      "changes": ["Broaden the hook for strangers (less insider context)", "Aim for share-worthy moments", "Test on non-followers first (Trial Reels)"],
+      "see": "research/instagram-reels.md"
+    },
+    {
+      "id": "S6",
+      "symptom": "Reach dies after initial burst",
+      "when": [["decay", "<", "low"]],
+      "causes": ["Later audiences responded less well than the first", "Topic was time-bound", "Trend saturated", "Audience mismatch as distribution widened"],
+      "checks": ["Daily views curve", "Did the opening metric or watch time worsen as views grew?", "Traffic-source shift over time"],
+      "changes": ["Do not delete the video (distribution can resurge)", "Next time broaden the opening and remove insider references", "Make evergreen versions of time-bound topics"],
+      "see": "research/analytics.md"
+    },
+    {
+      "id": "S7",
+      "symptom": "Strong in search, weak in feed",
+      "when": [["search_share", ">=", "high"], ["opening", "<", 0.9]],
+      "causes": ["Answers a query well but lacks stopping power for feed viewers", "Good title/caption keywords, weak first frame"],
+      "checks": ["Traffic sources: search vs feed", "Search terms report", "Feed opening metric vs search retention"],
+      "changes": ["Keep the searchable wording and rebuild the opening for feed", "Or accept the role: make dedicated search-intent videos and separate feed-first videos"],
+      "see": "research/copywriting.md"
+    },
+    {
+      "id": "S8",
+      "symptom": "High comments, possibly negative sentiment",
+      "when": [["comment_rate", ">=", "high"]],
+      "causes": ["Factual error", "Hook not paid off (bait)", "Divisive framing", "Misunderstanding", "Off-target audience", "High comment counts can come from disagreement"],
+      "checks": ["Read and code 50-100 comments (positive / question / correction / hostile)", "Timestamp mentions", "Like-to-comment ratio vs baseline", "Was the hook's promise kept?"],
+      "changes": ["Correct errors (pinned comment or follow-up)", "Remove bait", "Clarify the confusing claim", "Do not chase outrage"],
+      "see": "research/psychology.md"
+    },
+    {
+      "id": "S9",
+      "symptom": "High rewatch, low completion",
+      "when": [["loop_index", ">=", 1.3], ["completion", "<", "hold_low"]],
+      "causes": ["A short striking or confusing segment is replayed", "A minority loops heavily while most leave early (averages hide this)", "Auto-replay of a short clip", "(V) YouTube: spikes come from rewatching or sharing and can mean a part was interesting or unclear"],
+      "checks": ["Spike location on the curve", "Opening metric together with average watch time > length", "Views ÷ reach", "Comments at that timestamp"],
+      "changes": ["If confusion: simplify that moment", "If delight: move it into the hook or build the ending around it", "Keep seamless loops but fix the opening for everyone else"],
+      "see": "research/retention.md"
+    },
+    {
+      "id": "S10",
+      "symptom": "Good completion, low views",
+      "when": [["completion", ">=", 1.2], ["views", "<", "low"]],
+      "causes": ["Strong for those who saw it but the opening fails for most (check S1)", "Tiny initial test audience", "Niche topic"],
+      "checks": ["Completion vs opening metric", "Reach vs baseline", "Non-follower share"],
+      "changes": ["Keep the body and test new openings", "Re-cut as a new video (check per-platform duplicate rules first)"],
+      "see": "research/hooks.md"
+    },
+    {
+      "id": "S11",
+      "symptom": "Views up, rates down",
+      "when": [["views", ">=", "high"], ["rates_down", ">=", 2]],
+      "causes": ["Distribution widened to less-matched audiences (common on breakouts)", "A counting change (e.g. YouTube Shorts views from 31 Mar 2025; Meta unified Views)"],
+      "checks": ["Per-reach rates over time", "Traffic sources", "Dates of platform metric changes"],
+      "changes": ["Normal on a breakout: do not 'fix'", "If caused by a counting change, start a new baseline"],
+      "see": "research/analytics.md"
+    }
+  ]
+}
