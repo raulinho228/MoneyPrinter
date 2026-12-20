@@ -240,6 +240,18 @@ See [platform adaptation](../frameworks/platform-adaptation.md) for the cross-pl
 
 ---
 
+---
+
+## Additions (re-check 2026-12-20)
+
+### FBR-18: Facebook Content Monetization is invite-only in 2026; Creator Fast Track targets creators from other platforms
+- **What:** Facebook Content Monetization remains invite-only: creators can register interest in the Professional Dashboard (Monetization → Content Monetization), Meta has not published eligibility criteria, and third-party guides list conflicting thresholds. On 2026-03-18 Meta launched **Creator Fast Track** for established creators from other platforms: increased reach on eligible reels, three months of guaranteed pay for sharing eligible reels on Facebook, and immediate access to Content Monetization.
+- **How it works:** Meta recruits creators who already have audiences elsewhere, which also rewards posting original reels natively on Facebook.
+- **When to use:** Creators with an audience on TikTok/YouTube should check Fast Track eligibility; others register interest and post original reels consistently.
+- **When NOT to use:** Do not rely on third-party threshold numbers; do not cross-post other creators' content (FBR unoriginal-content rules).
+- **Evidence:** [V] (Meta newsroom via search summary) + [O] (third-party criteria) · **Confidence:** Medium
+- **Sources:** [Creator Fast Track: a new way to quickly grow your audience and earn money on Facebook](https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/), Meta Newsroom, 2026-03-18 (via search summary); [Facebook launches a new monetization program to attract popular creators from TikTok, YouTube](https://techcrunch.com/2026/03/18/facebook-launches-a-new-monetization-program-to-attract-popular-creators-from-tiktok-youtube/), TechCrunch, 2026-03-18 (via search summary); [How to make money on Facebook in 2026](https://buffer.com/resources/how-to-make-money-on-facebook/), Buffer (via search summary). Accessed 2026-12-20.
+
 ## Practical checklist
 
 - Read the live Facebook Reels system card on transparency.meta.com before each quarterly planning cycle.
@@ -307,6 +319,6 @@ See [platform adaptation](../frameworks/platform-adaptation.md) for the cross-pl
 - **Groups.** How Reels shared in Facebook Groups are distributed was not researched.
 - **AI penalty parity.** Whether Facebook applies Instagram's December 2026 "no recommendations for unlabelled realistic AI" rule is unconfirmed.
 - **Music and copyright.** Facebook's music licensing for Reels, Rights Manager and muting rules were not researched.
-- **Monetisation status.** Whether Facebook Content Monetization opened enrolment after March 2026; exact Creator Fast Track eligibility.
+- **Monetisation status.** Content Monetization still invite-only (FBR-18); exact Creator Fast Track eligibility criteria not confirmed.
 - **Cross-post ranking.** Whether a cross-posted Instagram reel is ranked identically to a native Facebook upload is undocumented; candidate for an experiment in `experiments/`.
 - **Non-U.S. audience data.** Audience figures here are U.S.-only (Pew).

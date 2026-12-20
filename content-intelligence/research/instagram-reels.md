@@ -371,7 +371,7 @@ as defaults to check, not facts.
 | Spec | Value | Source |
 |------|-------|--------|
 | Max Reel length (in app) | 3 minutes (raised from 90 s in Jan 2025) | Engadget 2025-01-19; Business Today 2025-01-21 (via search summary) |
-| Max length reported in 2026 trackers | Up to 20 minutes reported by one tracker | Not verified this session; [O] Low |
+| Max length reported in 2026 trackers | Uploads up to 20 minutes, per several 2026 guides citing Instagram's Help Center; Reels over 3 minutes reportedly are not recommended to non-followers (re-checked 2026-12-20) | [Instapect](https://instapect.com/blog/instagram-reel-length), [Ordinal](https://www.tryordinal.com/blog/how-long-can-an-instagram-reel-be) (third-party, via search summary); help.instagram.com not opened — [O]/reported, Medium |
 | Edits in-app camera capture | Up to 10 minutes | PetaPixel 2025-04-22; Instagram Creators blog (via search summary) |
 | Aspect ratio | Vertical 9:16 is the native full-screen format; grid now shows vertical (rectangular) previews | Engadget 2025-01-19 (grid change, via search summary); exact recommended upload spec not verified this session |
 | Resolution | Upload the highest-quality master; low-resolution Reels are down-ranked | IGR-18 sources (via search summary); exact pixel spec (commonly 1080×1920) not verified this session |
@@ -417,6 +417,25 @@ as defaults to check, not facts.
 | "You must post at fixed times / N times a day." | Unverified | No current official frequency guidance found this session. |
 
 ---
+
+---
+
+## Additions (re-check 2026-12-20)
+
+### IGR-30: Public posts from professional accounts are indexed by Google and Bing (since 2025-07-10)
+- **What:** From 2025-07-10, public photos, videos, Reels and carousels from professional (business or creator) accounts held by adults can appear in Google and Bing results; it is on by default and can be turned off (Settings & Privacy → Privacy → Searchability, as reported). Reported eligibility applies to posts from 2020 onwards; ads are not indexed.
+- **How it works:** Captions, on-screen keywords and alt text become discoverable outside Instagram.
+- **When to use:** Write captions with the words people search for (see [copywriting](./copywriting.md)); this makes evergreen Reels findable for longer.
+- **When NOT to use:** Turn it off for content you don't want surfaced outside Instagram.
+- **Evidence:** [V] (announcement reported widely, via search summary) · **Confidence:** Medium-High
+- **Sources:** [Instagram content becomes searchable on Google starting July 10](https://ppc.land/instagram-content-becomes-searchable-on-google-starting-july-10/), PPC Land (via search summary); [Instagram posts indexed on Google](https://www.wordstream.com/blog/instagram-posts-indexed-on-google), WordStream (via search summary); [Instagram content now appears in Google search](https://metricool.com/instagram-indexing-on-google/), Metricool (vendor, via search summary). Accessed 2026-12-20.
+
+### IGR-31: Political content: off by default in 2024, back in recommendations from January 2025
+- **What:** In February 2024 Meta stopped proactively recommending political content from accounts people don't follow on Instagram (Reels, Explore, in-feed recommendations) and Threads, with an opt-in control. In January 2025 Adam Mosseri announced political content would again be recommended, with a three-level control (less, standard — the default — and more); TechCrunch reported Meta phasing political content back in across Facebook, Instagram and Threads. No later reversal was found.
+- **When to use:** News and commentary creators: expect non-follower reach for political topics to depend on each viewer's setting.
+- **When NOT to use:** Do not read the 2024 limits as current.
+- **Evidence:** [V] (Meta/Mosseri statements via reporting) (dated 2025-01) · **Confidence:** Medium
+- **Sources:** [Meta to phase back in political content on Facebook, Instagram and Threads](https://techcrunch.com/2025/01/07/meta-to-phase-back-in-political-content-on-facebook-instagram-and-threads), TechCrunch, 2025-01-07 (via search summary); [Threads and Instagram will recommend political content after all](https://www.engadget.com/social-media/threads-and-instagram-will-recommend-political-content-after-all-232343107.html), Engadget (via search summary); [Meta is limiting how much political content users see](https://www.npr.org/2024/03/25/1240737627/meta-limit-political-content-instagram-opt-out), NPR, 2024-03-25 (superseded context, via search summary). Accessed 2026-12-20.
 
 ## Practical checklist
 
@@ -511,8 +530,8 @@ as defaults to check, not facts.
 - **Hashtag cap.** Whether hashtags in comments count toward the five; whether the API now enforces five.
 - **Posting frequency.** No current official guidance found.
 - **Music and copyright.** Business-account music library limits, Rights Manager, muting behaviour for unlicensed audio: not researched.
-- **Political content.** Meta's defaults for recommending political content to non-followers (and any 2025 changes) were not researched.
-- **Search/SEO.** Whether and how public Reels are indexed by external search engines: not researched.
+- **Political content.** Resolved: see IGR-31 (back in recommendations with a three-level control since 2025-01).
+- **Search/SEO.** Resolved: see IGR-30 (Google/Bing indexing of professional accounts since 2025-07-10).
 - **Mosseri's 2026 four principles.** Exact date and wording need the primary video.
 - **Reported 2026 features** (stolen-content tool, Early Access Reels, Series, Features, scheduled Trial Reels, Amazon tagging): unconfirmed.
 - **Monetisation thresholds.** Current eligibility thresholds for Gifts and Subscriptions, and whether any Reels ad-revenue share exists, are unconfirmed.

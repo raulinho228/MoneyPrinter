@@ -146,8 +146,8 @@
 |-|--------|----------------|-----------------|----------------|--------------------|
 | Graph | Interest | Interest | Interest + social | Social + interest | Mixed |
 | Opening metric | Retention graph | Viewed vs swiped away [V] | Skip rate [V] | Retention | — |
-| Length | ≤ 10 min in app (reported) | ≤ 3 min [V] | ≤ 3 min (reported) | No cap (reported 2025) | ≤ 60 s planning (unverified) |
-| Money | Creator Rewards: > 1 min only [V] | Shorts revenue pool; YPP changes 2027-02-01 (reported) | Bonuses, gifts, subscriptions | Content Monetization | Unified monetisation (2025) |
+| Length | ≤ 10 min in app; Studio uploads 30–60 min (reported) | ≤ 3 min [V] | Recommended ≤ 3 min; uploads to 20 min (reported) | No cap (reported 2025) | ≤ 3 min recorded / 5 min uploaded [V] |
+| Money | Creator Rewards: > 1 min only [V] | Shorts pool needs 10M qualified views/90 d from 2027-02-01; new YPP bar 8,000 h or 20M Shorts views (reported) | Bonuses, gifts, subscriptions | Content Monetization (invite-only); Creator Fast Track (2026) | Unified programme: invite-only, 50K followers, videos > 1 min [V] |
 | Biggest risk | FYF ineligibility for unoriginal content | Inauthentic/mass-produced content | Watermarks, reposts | Repeat reposting | Reposts |
 | Details | [tiktok](research/tiktok.md) | [youtube-shorts](research/youtube-shorts.md) | [instagram-reels](research/instagram-reels.md) | [facebook-reels](research/facebook-reels.md) | [snapchat-spotlight](research/snapchat-spotlight.md) |
 

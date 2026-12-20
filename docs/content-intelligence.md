@@ -56,6 +56,14 @@ most exposed to YouTube's inauthentic-content policy and Meta's unoriginal-conte
 [platform adaptation](../content-intelligence/frameworks/platform-adaptation.md). Add genuine
 original value per video: your own research, angle, narration or footage.
 
+### Pipeline inputs to check before monetising
+
+- **Pexels:** free commercial use, but not for footage with brands or logos in relation to goods and services, and no bulk collection for AI training.
+- **TikTok TTS:** MoneyPrinter calls an undocumented TikTok endpoint with your `TIKTOK_SESSION_ID` login cookie. Keep that cookie secret (it gives access to the account), expect the endpoint to break without notice, and consider a licensed TTS voice for monetised channels.
+- **Songs/:** you need the rights to any music you upload.
+
+Details and sources: [content formats F-41](../content-intelligence/databases/content-formats.md).
+
 ## Tests
 
 ```bash

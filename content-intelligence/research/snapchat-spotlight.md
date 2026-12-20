@@ -216,6 +216,25 @@ See [platform adaptation](../frameworks/platform-adaptation.md).
 
 ---
 
+---
+
+## Additions (re-check 2026-12-20)
+
+### SNP-15: Unified monetisation (from 2025-02-01) is invite-only with high thresholds
+- **What:** Snap's Unified Monetization Program replaced Spotlight Rewards (which ended 2025-01-31) from 2025-02-01. Snap's December 2024 announcement listed at least **50,000 followers**, at least **25 posts per month** to Saved Stories or Spotlight, and posting on at least **10 of the last 28 days**; view-time thresholds are reported differently by different outlets (e.g. 12,000 or 15,000 hours of view time in 28 days, one source citing at least 3,000 from Spotlight). Invitations are sent to qualifying creators; meeting the criteria does not guarantee entry. Spotlight videos must be longer than 1 minute to be monetised (SNP specs table).
+- **How it works:** Revenue comes from ads inserted in eligible Stories and Spotlight videos.
+- **When to use:** Plan Spotlight as reach for creators below the bar; for monetisation, the volume requirement (25+ posts/month) shapes the production plan.
+- **When NOT to use:** Do not quote a single view-time figure as official until confirmed on Snap's help page.
+- **Evidence:** [V] (Snap Newsroom via search summary) (contested on view-time figures) · **Confidence:** Medium
+- **Sources:** [Snapchat introduces new, unified monetization program for creators](https://newsroom.snap.com/snapchat-new-creator-monetization), Snap Newsroom, 2024-12-16 (via search summary); [Snapchat introduces a unified monetization program for creators](https://techcrunch.com/2024/12/16/snapchat-introduces-a-unified-monetization-program-for-creators), TechCrunch, 2024-12-16 (via search summary); [Snapchat is changing how creators earn money](https://www.tubefilter.com/2024/12/16/snapchat-new-monetization-program-shutting-down-spotlight-rewards/), Tubefilter, 2024-12-16 (via search summary). Accessed 2026-12-20.
+
+### SNP-16: Snap's recommendation guidelines reward "authentic, human-made content"; reposts must be transformed
+- **What:** Snap's Content Guidelines for Recommendation Eligibility apply to recommended surfaces including Spotlight; they state that newsworthy, educational or satirical value does not by itself make content eligible everywhere, that accounts are evaluated holistically, and that Snap's ranking "rewards authentic, human-made content". Snap's Creator Monetization Policy requires reactions to respond to the reposted material (generic reactions don't count). No official Snap statement about other apps' watermarks was found; the claim that watermarked clips are down-ranked comes from third-party blogs ([O]).
+- **When to use:** Post original material; when reacting to or reusing content, add substantial commentary or transformation.
+- **When NOT to use:** Do not mass-produce AI or template content for Spotlight expecting distribution.
+- **Evidence:** [V] (Snap policy pages via search summary) + [O] (watermark claim) · **Confidence:** Medium
+- **Sources:** [Content Guidelines for Recommendation Eligibility](https://snap.com/content-recommendation-guidelines), Snap (via search summary); [Creator Monetization Policy](https://values.snap.com/policy/creator-monetization-policy), Snap (via search summary); [Spotlight Terms](https://snap.com/terms/spotlight-terms), Snap (via search summary). Accessed 2026-12-20.
+
 ## Practical checklist
 
 - Export a clean file with no other platform's watermark, handle or end card.
@@ -270,10 +289,10 @@ See [platform adaptation](../frameworks/platform-adaptation.md).
 
 - **help.snapchat.com Spotlight pages** did not surface in search; official current length, orientation, caption and #Topic rules should be confirmed there.
 - **Current ranking description.** Snap's only published ranking statement found is from 2020 (SNP-01). Whether Snap publishes a newer explanation (for example, in its transparency or EU DSA materials) is unknown.
-- **Originality rules.** No Spotlight-specific policy on reposted or watermarked content was found; whether Snap down-ranks other apps' watermarks is unknown.
+- **Originality rules.** Recommendation guidelines reward authentic, human-made content and require transformation for reposts (SNP-16); an official watermark rule was not found.
 - **AI labelling** on Spotlight: not researched.
 - **Music/copyright:** Sounds licensing and commercial use not researched.
 - **Spotlight analytics** (what creators see in Snapchat insights): not researched.
 - **Spotlight Challenges in 2025–2026:** whether they still run and in which countries.
-- **Monetisation thresholds** may have changed after February 2025.
+- **Monetisation thresholds:** follower/posting criteria found (SNP-15); view-time figures still conflict between sources.
 - **Q3 2026 Spotlight growth figures** should be confirmed in the investor letter.

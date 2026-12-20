@@ -31,11 +31,11 @@ age, monetisation rules, how views are counted, hashtag caps and length rules.
 
 | Change | TikTok | YouTube Shorts | Instagram Reels | Facebook Reels | Snapchat Spotlight |
 |--------|--------|----------------|-----------------|----------------|--------------------|
-| **Length** | ≤ 10 min in app (reported); Creator Rewards pays only for > 1 min [V] | ≤ 3 min [V]; claimed music only ≤ 1 min | ≤ 3 min (reported) | No cap since 2025 (reported) | Plan ≤ 60 s (unverified) |
+| **Length** | ≤ 10 min in app (reported); Creator Rewards pays only for > 1 min [V] | ≤ 3 min [V]; claimed music only ≤ 1 min | Recommended ≤ 3 min; longer uploads (to 20 min, reported) not shown to non-followers | No cap since 2025 (reported) | ≤ 3 min recorded, 5 min uploaded [V]; monetised only if > 1 min |
 | **Opening** | Fast; topic clear for search | Hook measured by viewed vs swiped away [V] | Skip rate measures first 3 s [V] | Front-load context for a broader audience | Very fast, entertaining |
 | **Text** | Keep clear of right and bottom UI | Title is shown and searchable | Larger bottom UI area | Similar to Instagram | Keep clear of bottom |
 | **Caption / title** | Searchable keywords in caption, on-screen text and speech | Write a real title (≤ 100 chars, aim ≤ 60) | Keywords in caption; ≤ 5 hashtags (reported, Dec 2025) | Write for sharing to friends and groups | Short; topics |
-| **Audio** | Native sounds; business accounts: Commercial Music Library | Avoid Content ID-claimed music in Shorts > 1 min | Original audio / audio page | Licensed audio | Snap sounds |
+| **Audio** | Native sounds; business accounts and sponsored posts: Commercial Music Library [V] | Avoid Content ID-claimed music in Shorts > 1 min | Original audio / audio page | Licensed audio | Snap sounds |
 | **Features** | Stitch, Duet, reply with video, series | Related video link, Remix | Trial Reels, Collabs, sends | Groups, Messenger shares | Challenges, Lenses |
 | **Originality risk** | Reposts and watermarks excluded from FYF | Inauthentic (mass-produced) content loses monetisation | Watermarks and recycled content down-ranked | Repeat reposters lose monetisation and reach | Reposts excluded |
 

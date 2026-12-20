@@ -354,12 +354,12 @@ All rows were checked for an official source. Where the official page could not 
 | Aspect ratio | 9:16 vertical is the native For You format | ‡ not re-verified | TikTok Creator Academy / Business Help Center (URL not retrieved) |
 | Recommended resolution | 1080 × 1920 | ‡ not re-verified | TikTok Ads/Business Help Center specs (URL not retrieved) |
 | Max length, in-app recording | 10 minutes (expanded 2022) | ‡ not re-verified | TikTok Newsroom 2022 (URL not retrieved) |
-| Max length, upload | Longer uploads (15/30/60 min) tested and staged since late 2023; current universal maximum unverified | ‡ unverified | Press reports (URLs not retrieved) |
+| Max length, upload | TikTok Studio web: Help Center reportedly 30 minutes (files < 10 GB, MP4/WebM); Creator Academy (updated 2026-01-13) reportedly 60 minutes (up to 30 GB, 1080p–4K); 60-minute app uploads on some accounts (re-checked 2026-12-20) | reported (contested 30 vs 60 min) | [TikTok video size and limits](https://www.lilachbullock.com/tiktok-video-size/) (third-party, via search summary); [How long can a TikTok be?](https://createsocial.ai/blog/how-long-can-a-tiktok-be) (third-party, via search summary) |
 | Min length to earn Creator Rewards | Over 1 minute | [V] | [TikTok Newsroom, 2024-03-18](https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program?lang=en) (via search summary) |
 | Qualified view (rewards) | 5 s or more, not marked "Not interested", one per account, no paid views | [V] (via search summary) | [Creator Rewards Program Terms](https://www.tiktok.com/legal/page/global/tiktok-creator-rewards-program-eea/en) |
 | Rewards start | After 1,000 qualified FYF views (TikTok wording; contested by one guide) | [V] (via search summary) | [Creator Rewards FAQ](https://www.tiktok.com/support/faq_detail?id=7581821550694013452) |
 | File size | Ad spec historically ≤ 500 MB; organic upload limits differ by device/web | ‡ not re-verified | TikTok Ads Manager specs (URL not retrieved) |
-| Caption length | 4,000 characters (raised from 2,200 in 2024) | ‡ not re-verified | Press reports (URL not retrieved) |
+| Caption length | 4,000 characters in the app (history: 150 → 300 → 2,200 → 4,000); posting via the Content Posting API (scheduling tools) reportedly 2,200; the feed truncates after roughly the first line (re-checked 2026-12-20) | reported | [TikTok captions limit 4,000](https://onlinemarketing.de/social-media-marketing/tiktok-captions-limit-4000-zeichen), OnlineMarketing.de (via search summary); [TikTok character limits](https://recurpost.com/tiktok-scheduler/tiktok-character-limits-and-hashtags/), RecurPost (vendor, via search summary); [TikTok video descriptions now 2,200](https://searchengineland.com/tiktok-video-descriptions-now-have-a-2200-character-limit-388204), Search Engine Land (superseded step) |
 | Hashtags | No official count limit found; count against caption length; misleading/unrelated tags risk spam rules | ‡ / [O] | Community Guidelines (spam/manipulation) — see TT-10 |
 | Cover / thumbnail | Choose a frame from the video and add text; custom image covers available on some upload paths | ‡ not re-verified | TikTok Support (URL not retrieved) |
 | Safe zones | TikTok publishes ad safe-zone templates (UI overlays on right side and bottom); organic guidance not located | ‡ not re-verified | TikTok Ads Manager / Creative Center (URL not retrieved) |
@@ -401,6 +401,26 @@ What to change compared with other platforms (see [platform adaptation framework
 | "Crediting the original creator makes reposts fine" | Contradicted | Unoriginal content without new or creative changes is FYF-ineligible regardless of credit (TT-10, TT-29). |
 
 ---
+
+---
+
+## Additions (re-check 2026-12-20)
+
+### TT-32: "Post 1–4 times a day" cannot be traced to a current official TikTok page
+- **What:** Many guides attribute a "1–4 posts per day" recommendation to TikTok's own creator or business resources, but no official page with that wording surfaced in a 2026-12-20 search; one guide says TikTok states there is no limit on organic posting for businesses. Third-party data (e.g. Buffer's analysis of 11M+ posts) and surveys give different cadences.
+- **How it works:** Posting more creates more chances to find an audience, but there is no official cadence and no documented penalty or bonus for frequency.
+- **When to use:** Choose the highest cadence you can sustain at quality; test cadence as an experiment (one variable, several weeks).
+- **When NOT to use:** Do not cite "1–4 per day" as TikTok policy.
+- **Evidence:** [O] (practitioner guidance; attribution unverified) · **Confidence:** Medium
+- **Sources:** [How often should you post on TikTok in 2026?](https://buffer.com/resources/how-often-should-you-post-on-tiktok/), Buffer (vendor data, via search summary); [How often to post on TikTok](https://www.wordstream.com/blog/ws/2023/09/20/how-often-to-post-on-tiktok), WordStream (via search summary); [How often you should post on TikTok for a business](https://stackinfluence.com/blog/how-often-you-post-on-tiktok-for-a-business), Stack Influence (via search summary). Accessed 2026-12-20.
+
+### TT-33: Business accounts must use the Commercial Music Library for commercial activity
+- **What:** TikTok's help centre (page updated July 2025) says businesses cannot use the general music library for commercial use and should use the Commercial Music Library (CML) for all commercial TikTok activity. TikTok describes the CML as a free, pre-cleared global library of about 1 million tracks. Music-licensing vendors add that a personal account posting paid or sponsored content falls under the business rules, and that a business can use music it has licensed itself if the track is in the video before upload ([M], vendor interpretation).
+- **How it works:** Account type and commercial intent decide which music is cleared; trending tracks in the general library are licensed for personal, non-commercial use.
+- **When to use:** Any brand, product, affiliate or sponsored video: pick from the CML or licensed music.
+- **When NOT to use:** Do not assume a trending sound is cleared for a brand video because it is available in the app.
+- **Evidence:** [V] (help page via search summary) + [M] (vendor interpretations) · **Confidence:** High for the business rule
+- **Sources:** [About the Commercial Music Library](https://ads.tiktok.com/help/article/commercial-music-library), TikTok Business Help Center, updated 2025-07 (via search summary); [TikTok music licensing rules for creators and brands](https://www.soundstripe.com/blogs/tiktok-music-licensing-rules), Soundstripe (vendor, via search summary); [TikTok changes rules on music usage by businesses](https://www.socialmediatoday.com/news/tiktok-changes-rules-on-music-usage-by-businesses/577734/), Social Media Today (via search summary). Accessed 2026-12-20.
 
 ## Practical checklist
 
@@ -470,5 +490,5 @@ What to change compared with other platforms (see [platform adaptation framework
 - **Creator Rewards 2025–2026 changes:** current follower threshold, country list, and the 1,000-qualified-view rule (contested between TikTok FAQ and a third-party guide).
 - **US joint-venture effects:** has the USDS JV published anything on how the retrained US recommendation model differs? Which terms date is current (2026-01-22 vs a later 2026 revision)?
 - **Relative weights** of shares, saves, comments, likes and rewatches remain undisclosed; only "strong vs weak indicator" logic is official.
-- **Posting frequency:** locate the original source of "1–4 posts per day" or record it as debunked.
+- **Posting frequency:** "1–4 posts per day" could not be traced to a current official page (TT-32); treat as unverified practitioner advice.
 - **Search indexing:** does TikTok officially confirm that spoken words (auto-captions) and on-screen text are used for search? Not found this session.
