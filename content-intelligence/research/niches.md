@@ -9,6 +9,10 @@ practitioner method ([O]) and our own reasoning ([H]), built on the official too
 programme documentation that does exist ([V]). Treat the [O]/[H] entries as a working method
 to be tested with [analytics](./analytics.md).
 
+**Update (2026-12-20, follow-up pass).** Evidence on specialisation vs breadth was searched for and
+recorded in **NIC-22**: one dissertation on a short-video platform links *more* specialisation to
+*less* attention, which contests the "start narrow" advice in NIC-20.
+
 ---
 
 ## Part A — Choosing a niche
@@ -240,8 +244,8 @@ to be tested with [analytics](./analytics.md).
 - **When to use:** Account growth planning.
 - **When NOT to use:** Do not jump to unrelated topics because one off-niche video went viral — check whether the new viewers are the ones you want ([audience research](./audience-research.md) AUD-12).
 - **Example:** "Sourdough for beginners" → "beginner bread baking" → "home baking science".
-- **Evidence:** [O] · **Confidence:** Medium.
-- **Sources:** Practitioner advice; no source verified in this session.
+- **Evidence:** [O] (contested — the one large-panel study found, NIC-22, associates *more* topic specialisation with *less* attention on a short-video platform) · **Confidence:** Medium that a clear audience promise helps; Low that a narrow *topic* range helps.
+- **Sources:** Practitioner advice; no source verified in this session. Counter-evidence: NIC-22.
 
 ### NIC-21: Adapt, don't copy
 - **What:** Use competitor research to learn structures, pacing and audience needs; do not copy scripts, footage, distinctive characters or catchphrases.
@@ -252,6 +256,19 @@ to be tested with [analytics](./analytics.md).
 - **Example:** Borrow "show the finished result, then rewind to the start"; do not reuse the creator's words, music edit, or recurring character.
 - **Evidence:** [O] · **Confidence:** High.
 - **Sources:** Knowledge-base ethics rule ([CONVENTIONS](../CONVENTIONS.md)).
+
+### NIC-22: Specialisation vs breadth — the little evidence there is does not support "the narrower the better"
+- **What:** "Pick one narrow niche" is the dominant creator advice (NIC-01, NIC-20), but evidence for it was not found. What was found (checked 2026-12-20):
+  1. **Ye (2025), "Specialization or Diversification? Creators' Strategies on User-generated Content Platforms"** (PhD dissertation, Old Dominion University; DOI 10.25777/t31w-t012): using attention-economy theory and a large panel dataset from a short-video platform, it reports that a creator's **level of specialisation was negatively associated with both initial and sustained attention** to their content, and that algorithmic rankings and membership promotions partly offset this, especially for sustained attention. The platform, the sample size and how "specialisation" was measured were not visible in the search summary.
+  2. **OverseerOS analysis (vendor):** 1,620 English-language long-form YouTube videos with at least 1 million views, from 163 channels. Its reading: successful channels mostly kept **one broad audience promise while varying their specific topics**. It is a winners-only sample (survivorship, NIC-12).
+  3. Agency and practitioner posts report both outcomes — some channels grew by going deeper into one niche, others by mixing in experiments — without method (anecdotal).
+- **How it works:** A plausible reconciliation [H]: what viewers and recommenders need to learn is *who the account is for and what it reliably delivers* (the viewer + need + format promise of NIC-01), not a single narrow topic. Topic variety inside that promise brings novelty and more search entry points; variety that breaks the promise confuses the audience (AUD-12 in [audience research](./audience-research.md)).
+- **Why it works:** Novelty attracts attention while familiarity sets expectations (see [hooks](./hooks.md)); the dissertation's attention-economy framing suggests over-specialised feeds exhaust their audience's interest. These are interpretations, not tested mechanisms.
+- **When to use:** When deciding how tightly to restrict topics; when a narrow account has stalled because every idea is a repeat; when planning adjacent expansion (NIC-20).
+- **When NOT to use:** Do not read the dissertation as "be a generalist": it is one unpublished study on one platform with an undisclosed specialisation measure, and its result is an association, not a cause. Do not widen into topics your current viewers do not want — check follows-per-view and comments (AUD-12).
+- **Example:** A narrow "cast-iron pan care" account keeps its promise ("making cheap cookware last for people who cook every day") and rotates topics within it: carbon-steel woks, knife honing, enamel chips, non-stick lifespans. It tracks account-relative performance (NIC-14) for "core" vs "adjacent" topics over 20 posts before deciding how far to widen.
+- **Evidence:** [M] for the dissertation (single study, not peer-reviewed in a journal); [O]/[M] for the vendor analysis (disclosed sample, winners only); [H] for the reconciliation · **(contested)** against practitioner consensus · **Confidence:** Low–Medium.
+- **Sources:** [Specialization or Diversification? Creators' Strategies on User-generated Content Platforms](https://digitalcommons.odu.edu/businessadministration_etds/159), Ziwei Ye, Old Dominion University, 2025, accessed 2026-12-20 (via search summary); [OverseerOS blog post on sticking to one niche](https://www.overseeros.com/blog/stick-to-one-niche-youtube), OverseerOS (vendor; page title not visible in results), accessed 2026-12-20 (via search summary); [Should you stay in one niche or experiment? Pros and cons for creators](https://air.io/en/trending/should-you-stay-in-one-niche-or-experiment-pros-and-cons-for-creators), AIR Media-Tech (agency), accessed 2026-12-20 (via search summary); [When should creators consider starting a second YouTube channel](https://www.thoughtleaders.io/blog/when-should-creators-consider-starting-a-second-youtube-channel), ThoughtLeaders (practitioner), accessed 2026-12-20 (via search summary).
 
 ---
 
@@ -269,6 +286,7 @@ to be tested with [analytics](./analytics.md).
 10. Competitor analysis: full runs, coded videos, account-relative outliers, comments, hypotheses (NIC-13, NIC-14, NIC-16) using the [template](../templates/competitor-analysis.md).
 11. Check who your audience also watches (NIC-15) and what competitors stopped doing (NIC-17).
 12. Never treat a viral example as proof of cause (NIC-12); never copy (NIC-21).
+13. Narrow the *promise* (viewer + need + format), not necessarily the topic list; vary topics inside the promise and compare core vs adjacent topics against your own baseline before widening or narrowing (NIC-22, NIC-14).
 
 ## Sources
 
@@ -285,14 +303,19 @@ All accessed 2026-12-20; all seen via search results (page fetching was blocked 
 **Research**
 - Banerjee, A., & Urminsky, O. [The Language That Drives Engagement: A Systematic Large-scale Analysis of Headline Experiments](https://www.researchgate.net/publication/348680970_The_Language_That_Drives_Engagement_A_Systematic_Large-scale_Analysis_of_Headline_Experiments).
 - [Correlational estimates of language effects are biased and directionally… (preprint)](https://static1.squarespace.com/static/5f6b6fa91399064458d2a357/t/69baeeff7ee5fe7642437877/1773858560670/Corr+vs+Causation+-+PNAS_Brief_Report+-+FOR+OSF.pdf).
+- Ye, Z. (2025). [Specialization or Diversification? Creators' Strategies on User-generated Content Platforms](https://digitalcommons.odu.edu/businessadministration_etds/159). PhD dissertation, Old Dominion University. DOI 10.25777/t31w-t012.
 
 **Press, vendors (at most [M])**
 - Tubefilter (2026-08-05). [YouTube Research tab: outlier multipliers and viewer comparison data](https://www.tubefilter.com/2026/08/05/youtube-research-tab-outlier-multipliers-viewer-comparison-data/amp/).
 - Buffer. [What you need to know about the TikTok Creator Rewards Program](https://buffer.com/resources/tiktok-creativity-program/).
+- OverseerOS. [Blog post on sticking to one niche (analysis of 1,620 YouTube videos)](https://www.overseeros.com/blog/stick-to-one-niche-youtube). Vendor analysis; page title not visible in results.
+- AIR Media-Tech. [Should you stay in one niche or experiment?](https://air.io/en/trending/should-you-stay-in-one-niche-or-experiment-pros-and-cons-for-creators). Agency; anecdotal.
+- ThoughtLeaders. [When should creators consider starting a second YouTube channel](https://www.thoughtleaders.io/blog/when-should-creators-consider-starting-a-second-youtube-channel). Practitioner opinion.
 
 ## Open questions / gaps
 
-- **No rigorous research on creator niche selection** was found (demand vs competition vs fit). Most entries are [O]/[H]; candidates for tracking studies in `experiments/experiments.md`.
+- **No rigorous research on creator niche selection** was found (demand vs competition vs fit). Most entries are [O]/[H]; candidates for tracking studies in `experiments/experiments.md`. **Update 2026-12-20:** on the narrower question of specialisation vs breadth, one dissertation (Ye, 2025) was found and contests "start narrow" (NIC-22). Still open: read the full dissertation (platform, sample, how specialisation was measured, effect sizes); look for peer-reviewed influencer-marketing work on content breadth; no YouTube-specific causal study found.
+- **Candidate experiment (breadth):** tag each post "core" or "adjacent" to the account's promise and compare account-relative views, follows-per-view and returning viewers over 20+ posts (NIC-22).
 - **Monetisation thresholds:** TikTok Creator Rewards view threshold and country list, and the reported 2027 YouTube Shorts revenue-sharing change, need confirmation on official pages (NIC-04).
 - **Instagram/Facebook search demand:** no official demand tool identified this session (NIC-18).
 - **Snapchat Spotlight** niche and monetisation rules not covered.

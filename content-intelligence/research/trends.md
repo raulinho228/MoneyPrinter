@@ -7,6 +7,11 @@ fetching was blocked in this session, so citations carry "(via search summary)".
 and names change often — several entries are flagged **(dated)**. Check the live tool before
 relying on a menu path.
 
+**Update (2026-12-20, follow-up pass).** Evidence on how long trends last was added (TRD-21 to
+TRD-23) and the timing advice in TRD-13 was revised. The short version: measured TikTok hashtag
+trends usually fade within days, not weeks; only about a quarter last past two weeks; slower
+"lifestyle" categories last much longer; and no rigorous measurement of *sound* lifespans exists.
+
 **The one rule of this file:** every trend tool measures a *different population* doing a
 *different thing* (searching, saving, advertising, watching). None of them measures "what will
 go viral". Read each number as what it is.
@@ -144,10 +149,11 @@ go viral". Read each number as what it is.
 - **How it works:** As more creators copy a format, each copy is less novel to the viewer and competes with more supply.
 - **Why it works:** Novelty attracts attention and habituation reduces it (see [hooks](./hooks.md)). The stage model itself is practitioner description, not a measured law, and no source we found gives reliable durations.
 - **When to use:** Use velocity signals to judge stage: "New to Top 100" (TikTok), Rising/Breakout (Google), weekly change (Pinterest), upload-date filters (YouTube Research), and the age of the newest videos on an audio page.
-- **When NOT to use:** Do not cite a fixed trend lifespan ("trends last X days") — we found no source for one.
+- **Timing (updated 2026-12-20, from TRD-21 to TRD-23):** For fast hashtag/meme trends on TikTok, plan on a **decision window of one to three days** from first noticing a trend, and assume it may be gone within a working week — measured medians are about three days in Australia, nearly half of trends end within five days across seven markets, and only about 27% last beyond 14 days. Slower categories (self-improvement, lifestyle/vlog) were measured in weeks to months, so they can be planned. If you cannot publish inside the window, make the evergreen version instead (TRD-17).
+- **When NOT to use:** ~~Do not cite a fixed trend lifespan ("trends last X days") — we found no source for one.~~ **(superseded 2026-12-20)** Measured figures now exist (TRD-21), but they are hashtag-based agency data with unpublished definitions. Quote them as "one study found…", never as a platform rule, and do not apply hashtag figures to sounds or formats.
 - **Example:** A format's audio page shows most uses in the last 48 hours and few large creators yet: early. A week later, every big account in the niche has posted it: late — only join with a twist that is clearly yours.
-- **Evidence:** [O] for the stage model; [H] for stage-reading heuristics · **Confidence:** Medium.
-- **Sources:** Tool signals from TRD-02, TRD-04, TRD-07, TRD-10. No source for durations.
+- **Evidence:** [O] for the stage model; [M] for the measured durations (TRD-21); [H] for stage-reading heuristics and the one-to-three-day window · **Confidence:** Medium.
+- **Sources:** Tool signals from TRD-02, TRD-04, TRD-07, TRD-10; durations from TRD-21 to TRD-23.
 
 ### TRD-14: Join a trend only where you have a real angle (relevance over trend-jacking)
 - **What:** A trend used as a vehicle for something your audience already wants from you tends to fit; a trend pasted onto unrelated content tends to confuse both your audience and the recommendation system's picture of who you are for.
@@ -219,6 +225,40 @@ go viral". Read each number as what it is.
 - **Evidence:** [O] grounded in standard statistics · **Confidence:** High.
 - **Sources:** See TRD-05 (Top Ads are an opt-in winners' sample) and [niches](./niches.md).
 
+### TRD-21: Measured TikTok trend lifespans — most hashtag trends fade within days
+- **What:** Two April 2026 studies by Publicis Groupe, produced with TikTok, are the only lifespan measurements found:
+  1. **ANZ whitepaper (Publicis Groupe ANZ with TikTok):** tracked the top 200 trending hashtags daily for six months. Reported **median trend lifespan in Australia: three days; 55.9% of trends gone within a working week.** Category medians were much longer: self-transformation content in Australia about 27 days, lifestyle and vlog content in New Zealand about 74 days, with a US benchmark of 29 days reported alongside (trade coverage does not make clear which category that benchmark covers).
+  2. **Seven-market study ("Globalisation of TikTok Trends";** Thailand, Indonesia, Vietnam, United States, United Kingdom, Germany, Japan; run on Publicis's GrowthOS platform per Campaign Asia): **nearly half of trends finished within five days; only 26.7% persisted beyond 14 days.**
+- **How it works:** A "trend" here is a hashtag in the daily top-200 list; its lifespan is presumably how long it stays there. The coverage does not say how start and end points were defined, and it mixes figures from the two studies.
+- **Why it works:** Consistent with the attention-competition research in TRD-22: many items compete for limited feed space, so most drop out quickly.
+- **When to use:** Setting the decision window for fast trends (TRD-13), and arguing internally that a two-week sign-off process means skipping most trends.
+- **When NOT to use:** Do not apply these numbers to sounds, formats or memes — they measure hashtags. Do not treat them as neutral: the research was produced with TikTok by an agency that sells trend services, and the method is only partly disclosed. Do not quote a single "TikTok trends last three days" figure without the market and category.
+- **Example:** A food account notices a new dish hashtag on Monday. Following the median, it films and posts by Wednesday or drops it; a slower "30-day self-improvement" trend in its niche gets a planned three-part series instead.
+- **Evidence:** [M] (industry research with partial method, platform-involved) **(dated 2026-04)** · **Confidence:** Medium for the order of magnitude (days, not months), Low for exact figures.
+- **Sources:** [TikTok trends in Australia last just three days on average](https://www.adnews.com.au/news/tiktok-trends-in-australia-last-just-three-days-on-average), AdNews, 2026, accessed 2026-12-20 (via search summary); [Publicis Groupe TikTok report finds brands have just three days to capture culture in ANZ](https://www.bandt.com.au/publicis-groupe-tiktok-report-finds-brands-have-just-three-days-to-capture-culture-in-anz/), B&T, 2026, accessed 2026-12-20 (via search summary); [72-hour social horizon: Publicis/TikTok research](https://www.mi-3.com.au/14-04-2026/72-hour-social-horizon-publicis-tiktok-research-shows-brands-are-losing-game-chasing), Mi-3, 2026-04-14, accessed 2026-12-20 (via search summary); [Publicis and TikTok crack the code on why only 27% trends survive beyond two weeks](https://www.campaignasia.com/article/publicis-and-tiktok-crack-the-code-on-why-only-27-trends-survive-beyond-two-weeks/4bj3k6n8htrywyqvppeyk43j5r), Campaign Asia, 2026, accessed 2026-12-20 (via search summary); [Only a fraction of TikTok trends last beyond two weeks, Publicis Groupe finds](https://www.marketing-interactive.com/only-a-fraction-of-tiktok-trends-last-beyond-two-weeks-publicis-groupe-finds), Marketing-Interactive, 2026, accessed 2026-12-20 (via search summary). The whitepapers themselves were not seen.
+
+### TRD-22: Collective attention cycles are getting shorter, and popularity is not proof of quality
+- **What:** Two peer-reviewed papers explain *why* trends are short:
+  1. **Lorenz-Spreen, Mønsted, Hövel & Lehmann (2019, *Nature Communications* 10:1759), "Accelerating dynamics of collective attention":** across several domains and decades of data (including Twitter hashtags 2013–2016), they found ever steeper rises and falls and shorter intervals of collective attention. Their model attributes the acceleration to increasing production and consumption of content — topics compete for a fixed amount of attention. A co-author stressed that the study does not measure individual attention spans.
+  2. **Weng, Flammini, Vespignani & Menczer (2012, *Scientific Reports* 2:335), "Competition among memes in a world with limited attention":** an agent-based model in which users can attend to only part of what they receive reproduces the broad spread of meme popularity and persistence seen in real data, *without* assuming that some memes are intrinsically better. Competition for limited attention plus network structure is enough.
+- **How it works:** When more items arrive per hour, each holds the top spots for less time. Which items win is partly luck of timing and network position.
+- **Why it works:** Finite attention is a hard constraint; more supply means faster turnover.
+- **When to use:** Explaining why the trend window keeps shrinking; resisting the conclusion that a trend you missed was "better" than the one you joined.
+- **When NOT to use:** Do not cite Lorenz-Spreen et al. as evidence that people's attention spans are shrinking — the authors say it is collective, not individual (see the debunked goldfish claim, ATT-24 in [attention](./attention.md)). The exact hashtag durations in the paper were not confirmed this session; do not quote hours.
+- **Example:** Two near-identical dance trends start the same week; one dominates. The losing one was not worse — it was crowded out. A creator who joined it should judge the video on its own retention, not on the trend's fate.
+- **Evidence:** [M] for each paper (one large empirical study; one model study) · **Confidence:** Medium–High for the direction; Medium for application to TikTok (data predate TikTok's dominance).
+- **Sources:** [Accelerating dynamics of collective attention](https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266), Lorenz-Spreen et al., Nature Communications, 2019-04, accessed 2026-12-20 (via search summary); [Abundance of information narrows our collective attention span](https://www.ucc.ie/en/news/2019/abundance-of-information-narrows-our-collective-attention-span-.html), University College Cork news, 2019, accessed 2026-12-20 (via search summary); [Competition among memes in a world with limited attention](https://www.nature.com/articles/srep00335), Weng et al., Scientific Reports, 2012, accessed 2026-12-20 (via search summary); [Competition among memes in a world with limited attention](https://cnets.indiana.edu/news/competition-among-memes-in-a-world-with-limited-attention), Indiana University CNetS news, accessed 2026-12-20 (via search summary).
+
+### TRD-23: Sound and song lifespans — no rigorous measurement; durations quoted online are unsourced
+- **What:** No peer-reviewed study or official platform statement measuring how long TikTok sounds stay popular was found (checked 2026-12-20). What exists: Chartmetric (a music-data vendor) measured how many days songs took to reach 100,000 TikTok posts by release year and reports that songs go viral faster than before but fewer become streaming hits; it notes its signals do not establish causation or predict streaming outcomes and that some crossing dates are estimated. An arXiv preprint (2024) studies how older songs re-popularise through TikTok using TokBoard and Google Trends data; no lifespan figures were visible. Claims such as "sound trends last 3–6 weeks" appear on shop and marketing blogs with no method.
+- **How it works:** Unknown beyond the general attention dynamics in TRD-22. A sound can outlive the format first attached to it, or return months later.
+- **Why it works:** —
+- **When to use:** Read the audio page directly (age of newest uses, number of recent posts) rather than relying on a typical duration (TRD-13).
+- **When NOT to use:** Do not quote "3–6 weeks" or any other sound lifespan as fact.
+- **Example:** A sound peaked a month ago, but its audio page shows a fresh wave of posts from the last two days in a different niche — it has re-entered the "early" stage for that niche.
+- **Evidence:** [M] for Chartmetric's directional finding (vendor data with disclosed caveats); **(unverified stat)** for all quoted sound durations · **Confidence:** Low.
+- **Sources:** [Songs are going viral faster than ever — but fewer are becoming streaming hits](https://hmc.chartmetric.com/why-tiktok-songs-go-viral-faster/), Chartmetric (vendor), accessed 2026-12-20 (via search summary); [arXiv 2411.01239](https://www.arxiv.org/pdf/2411.01239), preprint, 2024, accessed 2026-12-20 (via search summary; title not visible); [TikTok product trend lifespan statistics](https://bestcolorfulsocks.com/blogs/news/tiktok-product-trend-lifespan-statistics), shop blog (example of an unsourced duration claim), accessed 2026-12-20 (via search summary).
+
 ---
 
 ## Practical checklist
@@ -231,6 +271,9 @@ go viral". Read each number as what it is.
 6. YouTube: use Research outlier scores and "watched by my viewers"; check whether outliers are Shorts or long-form; verify any Ask Studio idea (TRD-07–TRD-09).
 7. Seasonal topics: find the start of the annual rise in Trends/Pinterest and publish before the peak (TRD-10, TRD-19).
 8. Judge the trend stage from the age and size of recent posts using it (TRD-13).
+8a. Fast TikTok hashtag/meme trend: decide and publish within one to three days, or skip it and make the evergreen version — measured medians are days, and only about a quarter last past two weeks (TRD-13, TRD-21).
+8b. Slower categories (self-improvement, lifestyle, vlog) were measured in weeks to months — these can be planned as series (TRD-21).
+8c. Never quote a "sounds last X weeks" figure; read the audio page instead (TRD-23). A trend that lost was not necessarily worse — it may have been crowded out (TRD-22).
 9. Join only with a real angle for your audience (TRD-14); run the skip list (TRD-15).
 10. Map a sound/meme's beats and fill them with your niche (TRD-16).
 11. Make an evergreen, searchable version of trend questions (TRD-17).
@@ -258,6 +301,12 @@ All accessed 2026-12-20; all seen via search results (page fetching was blocked 
 - TechCrunch (2023-04-14). [Instagram Reels creator-focused updates, dedicated trending section](https://techcrunch.com/2023/04/14/instagram-reels-creator-focused-updates-dedicated-trending-section).
 - Social Media Today (2020). [TikTok changes rules on music usage by businesses](https://www.socialmediatoday.com/news/tiktok-changes-rules-on-music-usage-by-businesses/577734/).
 - Social Media Examiner. [YouTube Research tab: how to find YouTube content ideas](https://www.socialmediaexaminer.com/youtube-research-tab-how-to-find-youtube-content-ideas/).
+- Trade coverage of the Publicis Groupe/TikTok trend-lifespan studies (2026-04): [AdNews](https://www.adnews.com.au/news/tiktok-trends-in-australia-last-just-three-days-on-average); [B&T](https://www.bandt.com.au/publicis-groupe-tiktok-report-finds-brands-have-just-three-days-to-capture-culture-in-anz/); [Mi-3](https://www.mi-3.com.au/14-04-2026/72-hour-social-horizon-publicis-tiktok-research-shows-brands-are-losing-game-chasing); [Campaign Asia](https://www.campaignasia.com/article/publicis-and-tiktok-crack-the-code-on-why-only-27-trends-survive-beyond-two-weeks/4bj3k6n8htrywyqvppeyk43j5r); [Marketing-Interactive](https://www.marketing-interactive.com/only-a-fraction-of-tiktok-trends-last-beyond-two-weeks-publicis-groupe-finds). Industry research, platform-involved ([M]).
+
+**Research**
+- Lorenz-Spreen, P., Mønsted, B. M., Hövel, P., & Lehmann, S. (2019). [Accelerating dynamics of collective attention](https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266). Nature Communications, 10, 1759. [UCC news release](https://www.ucc.ie/en/news/2019/abundance-of-information-narrows-our-collective-attention-span-.html).
+- Weng, L., Flammini, A., Vespignani, A., & Menczer, F. (2012). [Competition among memes in a world with limited attention](https://www.nature.com/articles/srep00335). Scientific Reports, 2, 335. [Indiana University CNetS news](https://cnets.indiana.edu/news/competition-among-memes-in-a-world-with-limited-attention).
+- [arXiv 2411.01239](https://www.arxiv.org/pdf/2411.01239) — preprint on song re-popularisation via TikTok (title not visible; no lifespan figures seen).
 
 **Vendors and practitioners (at most [M])**
 - Exploding Topics. [Breakout in Google Trends](https://explodingtopics.com/blog/breakout-google-trends).
@@ -267,6 +316,8 @@ All accessed 2026-12-20; all seen via search results (page fetching was blocked 
 - TubeMind. [YouTube Research tab](https://tubemind.io/blog/youtube-research-tab).
 - Publer. [How to find trending audio on Instagram](https://publer.com/blog/how-to-find-trending-audio-on-instagram/).
 - VEED. [Trending audio on Instagram](https://www.veed.io/learn/trending-audio-on-instagram).
+- Chartmetric. [Songs are going viral faster than ever — but fewer are becoming streaming hits](https://hmc.chartmetric.com/why-tiktok-songs-go-viral-faster/). Music-data vendor.
+- [TikTok product trend lifespan statistics](https://bestcolorfulsocks.com/blogs/news/tiktok-product-trend-lifespan-statistics). Shop blog; cited only as an example of an unsourced duration claim.
 
 ## Open questions / gaps
 
@@ -275,7 +326,8 @@ All accessed 2026-12-20; all seen via search results (page fetching was blocked 
 - **YouTube Research rollout:** Help, Community post and third-party guides disagree on who has it and since when (TRD-07). Re-check in the live Studio.
 - **TikTok Creator Search Insights help-centre page** not found; follower threshold for "Searches by followers" is from third parties.
 - **Creative Center ranking method** is unpublished; we cannot say what "trending" means numerically.
-- **Trend durations:** no credible source for how long trends last on any platform. Candidate for our own tracking study.
+- ~~**Trend durations:** no credible source for how long trends last on any platform.~~ **Partly closed 2026-12-20 (TRD-21, TRD-22).** TikTok hashtag lifespans now have agency measurements (median ~3 days in Australia; ~27% beyond 14 days across seven markets). Still open: the whitepapers' definitions of "lifespan" were not seen; no platform has published trend durations; **no rigorous measurement of TikTok sound lifespans** exists (TRD-23); nothing on YouTube Shorts, Instagram Reels or Snapchat trend durations. Candidate for our own tracking study: log daily post counts on a sample of audio pages in one niche for 60 days.
+- **Lorenz-Spreen et al. hashtag durations:** the paper's specific hour figures for Twitter hashtags were not confirmed; read the full text before quoting numbers.
 - **Community-guideline clauses** on dangerous challenges and harassment not cited (TRD-15) — link from [TikTok](./tiktok.md) once verified.
 - **Snapchat Spotlight and Facebook Reels trend tools** not covered.
 - **Google Trends "0" for low volume** comes from a secondary source.

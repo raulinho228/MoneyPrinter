@@ -32,13 +32,30 @@ Quesenberry & Coolsen's ad study [M]; and copywriting sources for PAS and BAB [O
 
 ## (a) Story-length matrix
 
-**Speaking rate.** The 150–170 words-per-minute planning range (about 2.5–2.8 words per second) is
-**[O]**: a common planning figure for conversational narration. We found the classic study of British
-speech rates (Tauroza & Allison, 1990, *Applied Linguistics* 11:90–105) but could not confirm its
-words-per-minute figures this session. Delivery varies widely between people and TTS voices. **Measure
-your own:** time a 100-word read, or time the generated TTS audio in a pipeline like MoneyPrinter.
-The "practical target" column assumes ~85% of the raw figure to leave room for pauses, visual-only
-beats and punchline timing [H].
+**Speaking rate (updated 2026-12-20).** The 150–170 words-per-minute planning range (about 2.5–2.8
+words per second) stays **[O]**: it is our planning choice for clear narration. It now has citable
+anchors, which put it at the *slow-to-middle* end of natural speech:
+
+| Source | Speech type | Rate | Evidence |
+|---|---|---|---|
+| ACX (Audible's audiobook platform) help centre | Audiobook narration | "about 9,300 words per finished hour" ≈ **155 wpm** | [V] for ACX's own estimate (a runtime estimate, not a standard) |
+| Yuan, Liberman & Cieri (2006, Interspeech), Switchboard corpus | US telephone conversation, both speakers' words ÷ total time | ≈ **196 wpm** overall (slides: 193); conversations ranged ≈111–291 wpm | [M] corpus study |
+| Language Log (2005) analysis of the Fisher corpus | US telephone conversation, per speaker side | mean **172.7 wpm**, SD 27.2 | [M] (blog analysis of a research corpus) |
+| Cross-language radio-bulletin study (not identified in the search summary — trace before citing) | Radio news bulletins | 168 wpm (English, BBC) to 210 wpm (Spanish, RNE) | [M] unconfirmed |
+| Wang Li (2021, Francis Academic Press) | British English re-measurement | 198 wpm, 265 syllables/min | [M] single study, lesser-known venue |
+
+Tauroza & Allison (1990, *Applied Linguistics* 11(1):90–105) measured British English in four
+situations — conversations, academic lectures, interviews and radio monologues — but their
+per-situation figures were again **not confirmed** this session, so none are quoted here. Yuan et
+al. also report that very short segments (one to seven words) are spoken much faster, while
+segments of about 8–30 words hold a steady rate — relevant to punchy one-line hooks.
+
+**What this means for the matrix:** 150–170 wpm suits clear voiceover and most TTS; energetic
+talking-head delivery often runs closer to conversational rates (~175–195 wpm), which fits roughly
+10–20% more words than the "raw" column [H]. Delivery varies widely between people and TTS voices.
+**Measure your own:** time a 100-word read, or divide word count by audio seconds for the TTS
+output of a pipeline like MoneyPrinter. The "practical target" column assumes ~85% of the raw
+figure to leave room for pauses, visual-only beats and punchline timing [H].
 
 | Length | Beats that fit | Setup budget | Full arc possible? | What to cut first | VO words (raw, 150–170 wpm) | Practical VO target [H] | Best-fit frameworks |
 |---|---|---|---|---|---|---|---|
@@ -744,7 +761,11 @@ the session's network allowlist). Research sources behind the STO findings are l
 - [Loewenstein 1994, The psychology of curiosity](https://stafforini.com/works/loewenstein-1994-psychology-curiosity-review/), Psychological Bulletin (bibliographic page, via search summary).
 - [Benign violations: making immoral behavior funny](https://leeds-faculty.colorado.edu/mcgrawp/pdf/mcgraw.warren.2010.pdf), McGraw & Warren, Psychological Science, 2010 (via search summary).
 - [Memory and comprehension of narrative versus expository texts](https://pubmed.ncbi.nlm.nih.gov/33410100/), Mar et al., Psychonomic Bulletin & Review, 2021 (via search summary).
-- Tauroza & Allison, "Speech rates in British English", Applied Linguistics 11:90–105, 1990, listed in [this phonetics chapter](https://www.coli.uni-saarland.de/~trouvain/Phonus8/02_chapter2.pdf), Saarland University (via search summary; wpm figures not confirmed); [Speech tempo](https://Www.wikipedia.org/wiki/Speech_tempo), Wikipedia (via search summary).
+- Tauroza & Allison, "Speech rates in British English", Applied Linguistics 11(1):90–105, 1990, listed in [this phonetics chapter](https://www.coli.uni-saarland.de/~trouvain/Phonus8/02_chapter2.pdf), Saarland University (via search summary; wpm figures not confirmed); [bibliographic catalogue entry](https://benjamins.com/online/ebop/publications/32883) (via search summary; one catalogue in the results mis-lists year and author order); the four speech situations come from a search summary of a later UK speech-rate paper whose URL could not be matched (candidates returned: [Cardiff ORCA PDF](https://orca.cardiff.ac.uk/124747/1/Gambi.%20Corps%20speech%20rate.pdf), [White Rose eprint](https://eprints.whiterose.ac.uk/172033/1/Plugea_SpeechCom_finalsub.pdf)); [Speech tempo](https://Www.wikipedia.org/wiki/Speech_tempo), Wikipedia (via search summary).
+- [Towards an integrated understanding of speaking rate in conversation](https://www.ldc.upenn.edu/sites/default/files/interspeech2006-towards-integrated-understanding.pdf), Yuan, Liberman & Cieri, Interspeech 2006, Linguistic Data Consortium (via search summary); [slides](https://www.ldc.upenn.edu/sites/default/files/interspeech2006-towards-integrated-understanding-slides.pdf); [ISCA Archive record](https://www.isca-archive.org/interspeech_2006/yuan06_interspeech.html).
+- [Language Log post, 2005-11-11](https://languagelog.ldc.upenn.edu/~myl/languagelog/archives/002637.html), Language Log (via search summary; matched to the 2005 Fisher-corpus analysis by date, confirm; blog analysis of a research corpus).
+- [How long will my narrated audiobook be?](https://help.acx.com/s/article/how-long-will-my-narrated-audiobook-be), ACX Help Center (official; via search summary).
+- [Francis Academic Press paper on British English speaking speed](https://francis-press.com/papers/4225), Wang Li, 2021 (via search summary; title not visible).
 - [Repetition-break plot structure makes effective television](https://www.gsb.stanford.edu/index%2ephp/faculty-research/publications/repetition-break-plot-structure-makes-effective-television), Stanford GSB (listed in search results; content not retrieved).
 
 ---
@@ -755,8 +776,12 @@ the session's network allowlist). Research sources behind the STO findings are l
    setup budget (≤10% of runtime vs ~20%), payoff placement (final 15% vs midpoint plus a tag), and
    re-hook spacing in 90–180 s videos (~20 s vs ~40 s). Use `shortform_intel` retention analysis once
    performance data exists.
-2. **Speaking rate.** The 150–170 wpm range is [O]. Get Tauroza & Allison's actual figures, and measure
-   the TTS voices MoneyPrinter uses (words ÷ audio seconds) so the word budgets match real output.
+2. **Speaking rate.** The 150–170 wpm range is [O], now anchored by ACX (≈155 wpm narration) and
+   conversational corpus studies (≈173–196 wpm) — updated 2026-12-20. Still open: Tauroza & Allison's
+   per-situation figures (read the paper's results table); the identity of the radio-bulletin study;
+   no study of speaking rates in short-form videos specifically (one listing for a YouTube speech-rate
+   dataset at cc.oulu.fi was seen but not examined); and the TTS voices MoneyPrinter uses must still be
+   measured (words ÷ audio seconds) so the word budgets match real output.
 3. **Platform guidance is dated and partial.** TikTok's structure recommendations come from 2022–2023
    playbooks; check the current Creative Center. No official Instagram, Facebook or Snapchat guidance on
    narrative structure was retrieved. YouTube's 2026-08 view-counting post needs verification.

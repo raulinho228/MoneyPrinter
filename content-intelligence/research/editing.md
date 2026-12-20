@@ -9,6 +9,12 @@ page itself. Numbers that matter for production (safe-zone pixels, reading speed
 targets) should be checked against the live page before they are treated as fixed. Where a
 number comes only from a third party, the entry says so.
 
+**Update (2026-12-20, follow-up pass).** EDT-20 (YouTube Shorts / Snapchat Spotlight safe zones)
+and EDT-28 (platform loudness) were re-checked against official sources. Still no official
+organic safe-zone numbers and no official LUFS targets; newly recorded official facts are
+YouTube's Stable volume playback levelling, Meta's 2023 loudness-metadata statement, Snap's
+Spotlight format rules and the Shorts editor's overlap indicator.
+
 ## Key takeaways
 
 1. **Cut for feeling and meaning first, smoothness second.** Murch's ordering (emotion > story >
@@ -26,7 +32,9 @@ number comes only from a third party, the entry says so.
    cross-platform "core box" in EDT-21 for anything that must be seen.
 5. **Loudness targets for short-form platforms are not officially documented.** The −14 LUFS
    figure is a measured YouTube reference, not a published spec; TikTok and Instagram have no
-   published target and third-party claims contradict each other (EDT-27, EDT-28).
+   published target and third-party claims contradict each other (EDT-27, EDT-28). YouTube
+   (Stable volume, on by default) and Meta (xHE-AAC loudness metadata) officially say they level
+   playback, without publishing numbers (re-checked 2026-12-20).
 6. **Captions help many viewers, but they turn viewing into reading.** Keep them short,
    segmented by phrase, high contrast, inside the safe box and within broadcast reading-speed
    limits (EDT-29 to EDT-34).
@@ -545,12 +553,32 @@ Everything else is third-party templates, which disagree. Platform-specific deta
 - **How it works:** Shorts overlays the channel name, title, subscribe button and sound label at the
   bottom and the action column on the right; Spotlight overlays the creator name at the top and
   actions at the right/bottom.
-- **When to use:** Use the cross-platform core box (EDT-21); preview on a real phone.
+- **Update (re-checked 2026-12-20): still no official numeric organic safe zone for either
+  platform.** What *is* official:
+  - **YouTube:** the Help page "Enhance your Shorts" covers adding text and stickers in the Shorts
+    editor; a search summary of it says the editor shows indicator icons when an overlay is placed
+    where viewer UI such as the like button may appear. That is an in-app warning, not a published
+    pixel spec. Google's universal safe-zone PDF remains ads-only.
+  - **Snapchat Spotlight:** Snap's creator site (Spotlight 101, How to Submit) says Spotlight
+    videos must be vertical, have sound and fill the full frame (no letterboxing), and can be up to
+    60 seconds; still images, horizontal, blurry and text-only Snaps do not appear; videos
+    watermarked by other apps are filtered out; submissions are reviewed by moderators. No caption
+    or text placement guidance was found there.
+  - **Snap ads (not organic):** Snap's own spec page was not returned. Third-party ad guides report
+    150 px top and 330 px bottom clear for Single Image/Video ads, about 450 px bottom for Collection
+    ads, 175/269 px for Story ad tiles, and a Safe Zone toggle in Ads Manager; one guide says it
+    checked these against Snap's ad specifications on 2026-10-03. A vendor guide suggests keeping
+    Spotlight captions out of the top 20% and bottom 25%. All of these sit inside the EDT-21 core
+    box (288 px top, 672 px bottom), so the core box stays the conservative choice.
+- **When to use:** Use the cross-platform core box (EDT-21); preview on a real phone. In the
+  YouTube Shorts editor, treat the overlap icon as a warning to move text. For Spotlight, export
+  full-frame vertical with sound and without another app's watermark.
 - **When NOT to use:** Do not quote any of these numbers as YouTube or Snapchat specs.
 - **Example:** A Shorts explainer keeps its on-screen equation between 300 px and 1240 px from the
   top and at least 200 px from the right edge.
-- **Evidence:** [O] (third-party templates only; Google ad PDF is official but for ads) ·
-  **Confidence:** Low–Medium
+- **Evidence:** [O] (third-party templates only; Google ad PDF is official but for ads); [V]
+  (dated 2026-12) for Snap's Spotlight format rules and the existence of YouTube's editor overlap
+  indicator · **Confidence:** Low–Medium
 - **Sources:** [Universal video ad safe zones (YouTube)](https://services.google.com/fh/files/misc/universalsafezones-youtube.pdf),
   Google, n.d., accessed 2026-12-20 (via search summary; fetch blocked);
   [YouTube Shorts safe zone](https://www.revid.ai/youtube-shorts-safe-zone), Revid, n.d., accessed
@@ -560,7 +588,18 @@ Everything else is third-party templates, which disagree. Platform-specific deta
   [Snapchat Spotlight sizes](https://moda.app/resources/sizes/snapchat-spotlight), Moda, n.d.,
   accessed 2026-12-20 (via search summary; third-party);
   [Snapchat ad specifications](https://strikesocial.com/blog/snapchat-ad-specifications), Strike
-  Social, n.d., accessed 2026-12-20 (via search summary; third-party).
+  Social, n.d., accessed 2026-12-20 (via search summary; third-party);
+  [Enhance your Shorts](https://support.google.com/youtube/answer/16215842), YouTube Help, n.d.,
+  accessed 2026-12-20 (via search summary);
+  [Spotlight 101](https://creators.snap.com/learn-shine-in-the-spotlight-spotlight-101) and
+  [How to submit to Spotlight](https://creators.snap.com/learn-shine-in-the-spotlight-how-to-submit-to-spotlight),
+  Snap creators site (official), n.d., accessed 2026-12-20 (via search summary);
+  [Snapchat resources](https://admiral.media/resources/snapchat/?format=markdown), Admiral Media,
+  n.d., accessed 2026-12-20 (via search summary; third-party, says checked against Snap specs
+  2026-10-03); [Snapchat ad specs](https://dribbble.com/resources/guides/snapchat-ad-specs),
+  Dribbble, n.d., accessed 2026-12-20 (via search summary; third-party);
+  [Snapchat Spotlight caption best practices](https://www.opus.pro/blog/snapchat-spotlight-caption),
+  Opus (vendor), 2026, accessed 2026-12-20 (via search summary).
 
 ### EDT-21: A cross-platform "core box" for anything that must be seen
 - **What:** Taking the most restrictive edge from each template above gives a conservative area on
@@ -741,15 +780,40 @@ Everything else is third-party templates, which disagree. Platform-specific deta
     contradict each other: some say TikTok and Reels normalise to about −14 LUFS; others say TikTok
     in-feed playback is not normalised and that Reels is.
   - **Snapchat:** nothing found.
+- **Update (re-checked 2026-12-20): still no official LUFS target for TikTok, Instagram/Facebook
+  Reels, YouTube Shorts or Snapchat.** What *is* officially documented:
+  - **YouTube — "Stable volume" (official Help):** a viewer-side playback feature, on by default,
+    that continuously adjusts volume to reduce the difference between quiet and loud parts. It is
+    not available for every video, does not affect music (it is off for YouTube Music and official
+    music videos), and switches off when "voice boost" is on. Viewers can toggle it in player
+    settings. A related Help page on video and audio enhancements says channel-level enhancement
+    settings are managed in YouTube Studio on a computer and do not affect ads or already-uploaded
+    videos. No loudness number is given. This is separate from the static turn-down shown as
+    "Content loudness" in Stats for nerds (above).
+  - **Meta (official engineering blog, 2023-04-11):** Meta said uploads arrive at every loudness
+    from near-silence to full scale and that listeners found some clips too loud or too quiet; it
+    adopted the xHE-AAC codec, whose loudness metadata lets playback manage levels. 2023 trade
+    coverage reported this as more consistent volume between Reels and Stories. No LUFS target is
+    published.
+  - **TikTok:** no official statement found. Third-party figures conflict (−14, −16, or −10 to −12
+    LUFS; one guide says TikTok "adopted −14 in 2018" with no source) — treat all as unverified.
 - **How it works:** Where normalisation exists, it equalises perceived loudness between videos, so
   pushing a mix louder than the reference gains nothing on that platform and costs dynamics.
+  Dynamic levelling such as YouTube's Stable volume goes further: it can also shrink the gap
+  between quiet and loud moments *inside* a video for viewers who have it on [H, from the Help
+  description].
 - **When to use:** A final mix around −14 LUFS integrated, true peak ≤ −1 dBTP, is a defensible
   single master: it is at or near the measured YouTube reference (so not turned up or down much)
   and loud enough on platforms that may not normalise.
 - **When NOT to use:** Do not claim −14 LUFS is an official spec for any of these platforms; test
   by uploading the same clip at several loudness levels and measuring playback (see Open questions).
-- **Evidence:** [M] for YouTube behaviour (third-party measurement via YouTube's own readout);
-  [O] (contested) for TikTok and Reels · **Confidence:** Medium (YouTube), Low (others)
+  Do not rely on a whisper-quiet passage or a very loud hit for effect on YouTube: Stable volume may
+  level it for many viewers — make contrast with silence, timing and content rather than level
+  alone (EDT-26).
+- **Evidence:** [M] for YouTube static normalisation (third-party measurement via YouTube's own
+  readout); [V] (dated 2026-12) for the existence and behaviour of YouTube Stable volume; [V]
+  (dated 2023-04) for Meta's loudness-metadata playback statement; [O] (contested) for every LUFS
+  figure attributed to TikTok and Reels · **Confidence:** Medium (YouTube), Low (others)
 - **Sources:** [Are you confused about exactly what YouTube's playback volume normalization is doing?](https://productionadvice.co.uk/stats-for-nerds/),
   Production Advice, n.d., accessed 2026-12-20 (via search summary);
   [YouTube changes loudness reference to −14 LUFS](https://www.meterplugs.com/blog/2019/09/18/youtube-changes-loudness-reference-to-14-lufs.html),
@@ -759,7 +823,22 @@ Everything else is third-party templates, which disagree. Platform-specific deta
   [Loudness for Shorts](https://mrvocal.com/posts/loudness-for-shorts), Mr. Vocal, n.d., accessed
   2026-12-20 (via search summary; vendor);
   [Social media audio loudness](https://www.criticallisteninglab.com/en/learn/loudness/social-media),
-  Critical Listening Lab, n.d., accessed 2026-12-20 (via search summary).
+  Critical Listening Lab, n.d., accessed 2026-12-20 (via search summary);
+  [Control video volume on your device](https://support.google.com/youtube/answer/14106294),
+  YouTube Help, n.d., accessed 2026-12-20 (via search summary);
+  [Video & audio quality enhancements](https://support.google.com/youtube/answer/16619284),
+  YouTube Help, n.d., accessed 2026-12-20 (via search summary);
+  [YouTube is testing a new Stable Volume feature](https://techcrunch.com/2023/07/17/youtube-is-testing-a-new-stable-volume-feature-across-its-mobile-apps/),
+  TechCrunch, 2023-07-17, accessed 2026-12-20 (via search summary);
+  [High quality audio: xHE-AAC codec at Meta](https://engineering.fb.com/2023/04/11/video-engineering/high-quality-audio-xhe-aac-codec-meta/),
+  Engineering at Meta (official), 2023-04-11, accessed 2026-12-20 (via search summary);
+  [Meta updates audio encoding for Reels and Stories](https://www.socialmediatoday.com/news/meta-updates-audio-encoding-for-reels-and-stories-to-provide-more-volume-co/647414),
+  Social Media Today, 2023, accessed 2026-12-20 (via search summary);
+  [Meta adds consistent volume controls between Reels and Stories](https://www.hypebot.com/meta-adds-consistent-volume-controls-between-reels-and-stories/),
+  Hypebot, 2023-05, accessed 2026-12-20 (via search summary);
+  [Audio normalization: LUFS targets by platform](https://openclip.app/learn/audio-normalization),
+  OpenClip (vendor; example of conflicting TikTok figures), n.d., accessed 2026-12-20 (via search
+  summary).
 
 ---
 
@@ -1015,6 +1094,8 @@ Run before export. Links point to the finding that justifies each check.
 
 **Frame**
 - [ ] All essential content inside the core box x 120–888, y 288–1248, avoiding x > 780 below y 840 (EDT-21).
+- [ ] YouTube Shorts editor: no overlap indicator showing on any text; Spotlight export is
+      full-frame vertical, with sound, no letterbox, no other app's watermark (EDT-20).
 - [ ] Subject close; eyes in upper-middle; nothing key in bottom 35% or right column (EDT-14).
 - [ ] B-roll lands on the spoken keyword and matches the words (EDT-15).
 - [ ] Screen recordings cropped to the active region; text readable at phone size (EDT-16).
@@ -1027,6 +1108,8 @@ Run before export. Links point to the finding that justifies each check.
 - [ ] SFX are frame-synced to visual events, and sparse (EDT-25).
 - [ ] At most a few silence/drop moments, placed before key lines (EDT-26).
 - [ ] Final mix about −14 LUFS integrated, true peak ≤ −1 dBTP (EDT-27, EDT-28).
+- [ ] Key moments do not depend on level contrast alone (very quiet vs very loud); YouTube's Stable
+      volume may even it out for many viewers (EDT-28).
 
 **Text**
 - [ ] Every caption ≤ 17 cps (≤ 20 cps hard ceiling, adults) and ≥ 5/6 s per phrase (EDT-29).
@@ -1083,6 +1166,9 @@ All accessed 2026-12-20. All read via search-result summaries (page fetching was
 - [Google Universal video ad safe zones](https://services.google.com/fh/files/misc/universalsafezones-youtube.pdf) — Google (official, ads).
 - [Revid Shorts safe zone](https://www.revid.ai/youtube-shorts-safe-zone), [Kapwing Shorts safe zones](https://www.kapwing.com/video-editor/youtube-shorts/safe-zone) — third-party.
 - [Moda Snapchat Spotlight sizes](https://moda.app/resources/sizes/snapchat-spotlight), [Strike Social Snapchat ad specs](https://strikesocial.com/blog/snapchat-ad-specifications) — third-party.
+- [YouTube Help: Enhance your Shorts](https://support.google.com/youtube/answer/16215842) — YouTube Help (official; editor text/stickers).
+- [Snap: Spotlight 101](https://creators.snap.com/learn-shine-in-the-spotlight-spotlight-101), [Snap: How to submit to Spotlight](https://creators.snap.com/learn-shine-in-the-spotlight-how-to-submit-to-spotlight) — Snap creators site (official).
+- [Admiral Media Snapchat resources](https://admiral.media/resources/snapchat/?format=markdown), [Dribbble Snapchat ad specs](https://dribbble.com/resources/guides/snapchat-ad-specs), [Opus Spotlight caption best practices](https://www.opus.pro/blog/snapchat-spotlight-caption) — third-party.
 - [YouTube recommended upload encoding settings](https://support.google.com/youtube/answer/1722171) — YouTube Help (official; used in the techniques catalogue).
 
 **Audio and loudness**
@@ -1092,7 +1178,9 @@ All accessed 2026-12-20. All read via search-result summaries (page fetching was
 - [EBU R 128 (2014)](https://tech.ebu.ch/docs/r/r128-2014.pdf), [EBU loudness](https://tech.ebu.ch/loudness), [EBU R 128 s2](https://knowledgehub.ebu.ch/files/live/sites/tech/files/shared/r/r128s2v2_0.pdf) — EBU (official).
 - [AES TD1008 explained](https://productionadvice.co.uk/td1008/) — Production Advice; [Fora Soft LUFS targets 2026](https://www.forasoft.com/learn/audio-for-video/articles-audio/lufs-targets-per-platform-2026) — vendor; [Mix: AES streaming recommendations](https://www.mixonline.com/sfp/aes-makes-streaming-loudness-recommendations) — (listing).
 - [Production Advice: Stats for nerds](https://productionadvice.co.uk/stats-for-nerds/); [MeterPlugs: YouTube changes loudness reference to −14 LUFS](https://www.meterplugs.com/blog/2019/09/18/youtube-changes-loudness-reference-to-14-lufs.html), 2019-09-18.
-- [mixingandmastering.ai TikTok/Reels loudness](https://mixingandmastering.ai/blog/lufs-for-tiktok-and-reels), [Mr. Vocal loudness for Shorts](https://mrvocal.com/posts/loudness-for-shorts), [Critical Listening Lab social media loudness](https://www.criticallisteninglab.com/en/learn/loudness/social-media) — third-party, contradictory.
+- [mixingandmastering.ai TikTok/Reels loudness](https://mixingandmastering.ai/blog/lufs-for-tiktok-and-reels), [Mr. Vocal loudness for Shorts](https://mrvocal.com/posts/loudness-for-shorts), [Critical Listening Lab social media loudness](https://www.criticallisteninglab.com/en/learn/loudness/social-media), [OpenClip LUFS targets](https://openclip.app/learn/audio-normalization) — third-party, contradictory.
+- [YouTube Help: Control video volume on your device](https://support.google.com/youtube/answer/14106294), [YouTube Help: Video & audio quality enhancements](https://support.google.com/youtube/answer/16619284) — official (Stable volume); [TechCrunch on the Stable Volume test](https://techcrunch.com/2023/07/17/youtube-is-testing-a-new-stable-volume-feature-across-its-mobile-apps/), 2023-07-17.
+- [Engineering at Meta: xHE-AAC codec](https://engineering.fb.com/2023/04/11/video-engineering/high-quality-audio-xhe-aac-codec-meta/) — official, 2023-04-11; [Social Media Today](https://www.socialmediatoday.com/news/meta-updates-audio-encoding-for-reels-and-stories-to-provide-more-volume-co/647414), [Hypebot](https://www.hypebot.com/meta-adds-consistent-volume-controls-between-reels-and-stories/) — 2023 coverage.
 
 **Captions and text**
 - [Netflix TTSG General Requirements](https://backlothelp.netflix.com/hc/en-us/articles/215758617), [Netflix max characters per line](https://backlothelp.netflix.com/hc/en-us/articles/215274938-What-is-the-maximum-number-of-characters-per-line-allowed-in-Timed-Text-assets), [Netflix Portuguese TTSG](https://backlothelp.netflix.com/hc/en-us/articles/216787938-Portuguese-Timed-Text-Style-Guide) — Netflix (official).
@@ -1112,13 +1200,19 @@ All accessed 2026-12-20. All read via search-result summaries (page fetching was
 1. **Official safe zones.** TikTok's safe-zone zip, Meta's Ads Guide/Business Help Centre page and
    any YouTube or Snapchat organic guidance could not be opened (fetching blocked). Download and
    record the official numbers in the platform files; until then EDT-18 to EDT-21 rest on
-   third-party templates.
+   third-party templates. **Re-checked 2026-12-20:** no official organic safe zone found for
+   YouTube Shorts or Snapchat Spotlight (only the Shorts editor's overlap indicator and Snap's
+   Spotlight format rules); Snap's own ad safe-zone page was not returned by search.
 2. **Netflix English reading speed.** The 20 cps (adult) / 17 cps (children) English figures come
    from a third-party blog; confirm on the English (USA) TTSG page. Also confirm the BBC guideline
    values on the BBC's own subtitle guidelines site rather than secondary summaries.
 3. **Platform loudness.** No official loudness target for TikTok, Reels, Facebook, Shorts or
    Spotlight was found. Proposed experiment: upload the same 20 s clip mastered at −20, −14 and −9
-   LUFS to each platform, capture playback, and measure. Log in `experiments/`.
+   LUFS to each platform, capture playback, and measure. Log in `experiments/`. **Re-checked
+   2026-12-20:** still no official target; YouTube's Stable volume (viewer-side levelling) and
+   Meta's 2023 xHE-AAC loudness-metadata statement are the only official statements. Open: how
+   strongly Stable volume compresses speech-led Shorts (measure a test clip with it on and off),
+   and whether Meta's metadata approach normalises Reels to a fixed reference.
 4. **No short-form studies** were found on jump cuts, punch-ins, cut rate, transitions, word-by-word
    captions, keyword highlighting or SFX density and their effect on retention. All such claims
    here are [O] or [H]. These are the highest-value A/B tests for this file.

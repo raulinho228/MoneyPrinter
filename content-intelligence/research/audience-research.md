@@ -7,6 +7,11 @@ was blocked; citations carry "(via search summary)") with a small search budget.
 platform documentation and terms are cited where found; most method entries are practitioner
 practice ([O]) or our inference ([H]).
 
+**Update (2026-12-20, follow-up pass).** UX and design research on whether personas work was
+searched for and recorded in **AUD-18**: the best-known critique is that personas cannot be
+validated; practitioner studies find they help focus and communication more than empathy or
+correcting assumptions; evidence that they improve outcomes is thin.
+
 **Ethics baseline for this file.** Audience research means *listening*, not surveillance. Read
 public discussion, summarise patterns, use your own words. Do not collect personal data, do not
 quote identifiable people in videos without permission, follow each site's rules and terms, and
@@ -43,8 +48,8 @@ never pose as a community member to promote content.
 - **When to use:** After collecting real evidence (comments, searches, analytics). Pair each persona with a JTBD statement (AUD-02) and real paraphrased quotes.
 - **When NOT to use:** Do not invent a persona before any research; do not stack personas with demographic detail that doesn't change what you'd make; do not use personas to stereotype groups.
 - **Example:** Evidence-based persona: "Beginner home baker who has failed sourdough twice. Job: understand *why* it failed, not just another recipe. Recurring words: 'flat', 'gummy', 'my starter isn't bubbling'." No age or star sign needed.
-- **Evidence:** [O] · **Confidence:** Medium.
-- **Sources:** Practitioner debate; no source verified in this session (see gaps).
+- **Evidence:** [O] for the practice; research on personas is summarised in **AUD-18** ([M], contested) · **Confidence:** Medium.
+- **Sources:** Practitioner debate; research added 2026-12-20 in AUD-18.
 
 ---
 
@@ -194,13 +199,29 @@ never pose as a community member to promote content.
 - **Evidence:** [O] · **Confidence:** High as a rule.
 - **Sources:** Knowledge-base ethics rule ([CONVENTIONS](../CONVENTIONS.md)); Reddit terms as reported in AUD-07.
 
+### AUD-18: Do personas work? What the research and the critics say
+- **What:** Personas are widely used in UX and marketing, but the evidence that they improve outcomes is thin and contested (checked 2026-12-20):
+  - **The core critique — Chapman & Milham (2006), "The personas' new clothes":** because personas are fictional, they cannot be falsified or validated against real users; the critique also raises small-sample concerns. Salminen, Jung and Jansen describe it as one of the most cited persona critiques. (Paper not seen; summarised via later literature.)
+  - **How practitioners actually use them — Matthews, Judge & Whittaker (2012, CHI):** interviews with 14 experienced practitioners (10 designers, 4 UX professionals). Among reasons designers gave for not using personas in their own work: personas are abstract, and it is hard to see how the persona was derived from the user data.
+  - **What they help with:** a study of personas used with scenarios (identity not visible in the search summary — trace before citing) reported that they helped designers focus on specific users and communicate about them, but were **less successful at building empathy or preventing ill-informed assumptions**. A *Technical Communication* experiment reported that a persona did not make participants' design drawings more creative, while suggesting personas may raise confidence and user-centred attitudes when actively used.
+  - **Bias from surface details:** Salminen and colleagues' experimental work reports that surface features such as a persona's attractiveness affect how designers judge it. They have also questioned relying only on algorithmically generated ("data-driven") personas.
+  - **Cost:** a Nielsen Norman Group survey, as cited in this literature, estimated 72.5 to 102.5 staff hours to create empirical personas.
+  - Positive claims in the literature (financial return on persona projects; persona success associated with UX maturity) were seen only as one-line summaries and are described there as preliminary.
+- **How it works:** A persona compresses research into a memorable character. Compression helps teams remember and talk about the audience; it also hides where each detail came from, so invented or stereotyped details travel with the real ones.
+- **Why it works:** Concrete, person-shaped descriptions are easier to recall and discuss than tables of findings. The same vividness makes irrelevant details (a face, a name, a hobby) feel meaningful.
+- **When to use:** As a short communication device built from evidence you can point to — comment codes (AUD-05), search queries (AUD-06), analytics (AUD-04) — and paired with a job statement (AUD-02). Re-check it against behaviour every month (AUD-11, AUD-16).
+- **When NOT to use:** Do not build a persona before research; do not add photos, ages or hobbies that do not change what you would make (they bias judgement without adding information); do not treat a persona as evidence about what viewers want — it is a summary, not a test; do not spend days on it.
+- **Example:** Instead of "Jess, 27, loves brunch and yoga", the account's audience file reads: "Viewer: renter with a small kitchen, cooks after work. Job: dinner in under 20 minutes with one pan. Evidence: top 3 comment questions this month; 4 of 5 outlier videos were one-pan; searches 'quick dinner one pan'. Re-check: next month." Every line links to its evidence.
+- **Evidence:** [M] (contested) — critiques, one interview study, small experiments and literature reviews; no strong evidence that personas improve outcomes · **Confidence:** Medium that personas help communication and focus; Low that they improve content performance.
+- **Sources:** [How do designers and user experience professionals actually perceive and use personas?](https://research.google/pubs/how-do-designers-and-user-experience-professionals-actually-perceive-and-use-personas/), Matthews, Judge & Whittaker, CHI 2012, accessed 2026-12-20 (via search summary); [dblp record](https://dblp.org/rec/conf/chi/MatthewsJW12), accessed 2026-12-20 (via search summary); [Technical Communication persona experiment](https://www.stc.org/techcomm/?p=52810), Society for Technical Communication (authors and title not visible), accessed 2026-12-20 (via search summary). Salminen, Jung & Jansen's summaries of Chapman & Milham (2006), their attractiveness experiment and the NN/g hours estimate were seen in search summaries of persona-research results whose individual titles could not be matched to URLs; returned URLs included [Information Technology & People article](https://doi.org/10.1108/ITP-09-2022-0729), [Information Technology and Management article](https://link.springer.com/10.1007/s10799-022-00373-9) and [University of Turku repository item](https://www.utupub.fi/bitstreams/9d4259bc-e937-4ace-a6b2-a39e399d5942/download), all accessed 2026-12-20 (listing only; titles not visible).
+
 ---
 
 ## Practical checklist
 
 1. List pains, desires and interests in viewers' words (AUD-01).
 2. Write the job: "When [situation], the viewer wants to [progress], so they pick a video that [does X]" (AUD-02).
-3. Build personas only from evidence; keep them short and provisional (AUD-03).
+3. Build personas only from evidence; keep them short and provisional (AUD-03). Write them as viewer + job + evidence lines, no photos or decorative demographics, and re-check monthly — research finds personas aid communication more than they correct assumptions (AUD-18).
 4. Check what your viewers also watch and search (AUD-04).
 5. Code 10–30 videos' comments into questions, objections, confusions, requests, stories, quoted lines (AUD-05).
 6. Mine search queries and reuse their wording in captions and hooks (AUD-06).
@@ -237,11 +258,17 @@ All accessed 2026-12-20; all seen via search results (page fetching was blocked 
 **Practitioner (at most [M])**
 - Lilach Bullock. [TikTok Creator Search Insights](https://www.lilachbullock.com/tiktok-creator-search-insights/).
 
+**Persona research (AUD-18)**
+- Matthews, T., Judge, T., & Whittaker, S. (2012). [How do designers and user experience professionals actually perceive and use personas?](https://research.google/pubs/how-do-designers-and-user-experience-professionals-actually-perceive-and-use-personas/) CHI 2012. [dblp](https://dblp.org/rec/conf/chi/MatthewsJW12).
+- Society for Technical Communication, *Technical Communication*. [Persona experiment](https://www.stc.org/techcomm/?p=52810) (authors and title not visible).
+- Chapman, C. N., & Milham, R. P. (2006). "The personas' new clothes". Not seen; known via Salminen, Jung & Jansen's summaries.
+- Persona-literature results seen only as listings (titles not visible): [Information Technology & People](https://doi.org/10.1108/ITP-09-2022-0729); [Information Technology and Management](https://link.springer.com/10.1007/s10799-022-00373-9); [University of Turku repository](https://www.utupub.fi/bitstreams/9d4259bc-e937-4ace-a6b2-a39e399d5942/download).
+
 ## Open questions / gaps
 
 - **Primary Reddit terms** (User Agreement, Data API Terms, Public Content Policy) were not read directly; AUD-07 relies on press and secondary summaries. Discord and forum terms not checked.
 - **TikTok, YouTube and Meta API terms** for collecting comments were not checked (AUD-08).
-- **Persona research** (evidence for and against personas in content/product design) was not found this session (AUD-03).
+- ~~**Persona research** (evidence for and against personas in content/product design) was not found this session (AUD-03).~~ **Partly closed 2026-12-20 (AUD-18).** Still open: read Chapman & Milham (2006) and Salminen et al.'s reviews directly and match each claim to its paper; identify the "personas with scenarios" study; find Long (2009) or any controlled test of personas against no-persona design; no research found on personas in *content creation* specifically (all evidence is UX/product design).
 - **JTBD 2016 HBR article** not read; whether it contains the milkshake example and its functional/emotional/social framing are unconfirmed.
 - **Instagram/Facebook audience insights** (Professional Dashboard audience data) and **Snapchat** insights not covered.
 - **Poll and question-sticker features** per platform not verified (AUD-09).
