@@ -58,3 +58,8 @@ def test_text_scorecard_and_estimates():
 def test_out_of_range_score_rejected():
     with pytest.raises(ValueError):
         scoring.score(card(hook=11))
+
+
+def test_blank_entries_count_as_missing():
+    result = scoring.score({"scores": {"hook": {"score": None, "why": "q"}, "clarity": 7}})
+    assert "hook" in result.missing and result.overall == pytest.approx(7.0)

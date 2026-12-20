@@ -1,0 +1,18 @@
+title: <video title>
+objective: balanced
+// Score each criterion 1-10 and give a reason after '#'. Anchors: data/scoring.json.
+first_frame:  # would the target viewer stop on frame 1?
+hook:  # do the first 1-3 s give a reason to stay?
+clarity:  # can a first-time viewer follow without rewinding?
+curiosity:  # is a question pulling the viewer forward?
+audience_relevance:  # is it obviously for a specific viewer?
+storytelling:  # but/therefore shape?
+pacing:  # does every second earn its place?
+retention:  # will viewers reach the payoff and rewatch?
+visual_interest:  # something meaningful to look at throughout?
+audio:  # clear speech, supportive music/SFX?
+emotion:  # does the viewer feel something that shifts?
+payoff:  # delivers what the hook promised?
+shareability:  # a reason to send or save it?
+originality:  # new idea/footage/execution, not a repost or template?
+platform_fit:  # fits specs, culture, safe zones, policy?

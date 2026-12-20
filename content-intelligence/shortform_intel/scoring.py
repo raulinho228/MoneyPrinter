@@ -141,6 +141,11 @@ def _weights(model: dict, objective: str) -> Dict[str, float]:
     return {key: value * 100.0 / total for key, value in raw.items()}
 
 
+def _has_score(entry) -> bool:
+    value = entry.get("score") if isinstance(entry, dict) else entry
+    return value is not None and str(value).strip() != ""
+
+
 def _coerce(entry) -> tuple:
     if isinstance(entry, dict):
         return float(entry.get("score")), str(entry.get("why", "")), bool(entry.get("estimated"))
@@ -166,7 +171,7 @@ def score(
     missing: List[str] = []
     for spec in model["criteria"]:
         cid = spec["id"]
-        if cid in provided:
+        if cid in provided and _has_score(provided[cid]):
             value, why, estimated = _coerce(provided[cid])
         elif cid in estimates:
             value, why, _ = _coerce(estimates[cid])

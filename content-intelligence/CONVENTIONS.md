@@ -42,7 +42,7 @@ Use this block for every important discovery in `research/` files:
 
 IDs are a file prefix plus a number: `PSY-01`, `ATT-01`, `RET-01`, `HOOK-R-01`,
 `STO-01`, `EDT-01`, `TT-01`, `YTS-01`, `IGR-01`, `FBR-01`, `SNP-01`, `PLT-01`, `ANL-01`,
-`NIC-01`, `TRD-01`, `CPY-01`, `AUD-01`. Never reuse an ID; mark old entries superseded.
+`NIC-01`, `TRD-01`, `CPY-01`, `AUD-01`; databases use `STF-` (story frameworks), `F-` (formats), `CAT-` (category playbooks), `P` (shared policy notes). Never reuse an ID; mark old entries superseded.
 
 ## 3. Source rules (non-negotiable)
 

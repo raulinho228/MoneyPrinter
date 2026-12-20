@@ -14,27 +14,27 @@
 
 | ID | Category | Best hook families | Pacing | Typical length [H] | Key risk |
 |----|----------|--------------------|--------|--------------------|----------|
-| NIC-01 | entertainment | visual, humor, mystery, audio | fast | 8–35 s | reposts/compilations (P2–P6) |
-| NIC-02 | comedy | humor, social, visual, contrarian | fast | 7–40 s | punching down; stolen premises; pranks (P10) |
-| NIC-03 | gaming | visual, challenge, results, educational | fast | 15–60 s | game footage rights; claimed Shorts >60 s blocked (P12, P13) |
-| NIC-04 | education | question, curiosity, contrarian, educational, authority | medium | 30–90 s | accuracy, health claims (P8, P14) |
-| NIC-05 | storytelling | story, mystery, emotional, curiosity | medium, escalating | 45–180 s | templated narrated stories (P1); privacy |
-| NIC-06 | facts-trivia | curiosity, question, contrarian, visual | fast | 15–45 s | viral false facts; mass-produced fact channels (P1, P8) |
-| NIC-07 | history | mystery, story, curiosity, visual | medium | 45–120 s | AI "historical" images unlabelled (P7); archive rights |
-| NIC-08 | technology | demonstration, results, contrarian, educational | fast–medium | 20–60 s | undisclosed sponsorship (P11); outdated info |
-| NIC-09 | science | demonstration, question, curiosity, contrarian | medium | 30–90 s | health misinformation (P8); dangerous demos (P10) |
-| NIC-10 | sports | visual, emotional, contrarian, authority | fast (highlights) / medium (analysis) | 15–60 s | broadcast footage claims (P12, P2) |
-| NIC-11 | business | results, contrarian, authority, story, curiosity | medium | 30–90 s | financial claims and promotions (P8, P11) |
-| NIC-12 | product-demo | demonstration, results, visual, question | fast | 15–45 s | disclosure and claim substantiation (P11) |
-| NIC-13 | reviews | authority, contrarian, results, question | medium | 30–90 s | undisclosed gifts/affiliates (P11) |
-| NIC-14 | documentary | mystery, story, visual, emotional | medium–slow | 60–180 s | accuracy; reconstructions (P7); third-party footage (P2) |
-| NIC-15 | challenges | challenge, visual, social, results | fast | 15–60 s | dangerous challenges; minors (P10) |
-| NIC-16 | experiments | question, demonstration, curiosity, challenge | medium | 30–90 s | safety (P10); faked results |
-| NIC-17 | tutorials | results, demonstration, educational, question | medium | 30–90 s | dangerous or wrong instructions (P8, P10) |
-| NIC-18 | motivation | emotional, story, authority, contrarian | medium–slow | 20–60 s | reused speeches; quote-over-stock templates (P1, P2) |
-| NIC-19 | news | educational, question, visual, authority | medium | 30–90 s | unverified claims in unfolding events (P8); sensational framing (P6) |
-| NIC-20 | commentary | contrarian, question, social, authority | medium | 30–90 s | reused clips without significant commentary (P2) |
-| NIC-21 | fiction | mystery, story, visual, emotional, humor | varies; cliffhanger end | 20–120 s (serial) | fiction mistaken for real; realistic AI (P7, P8) |
+| CAT-01 | entertainment | visual, humor, mystery, audio | fast | 8–35 s | reposts/compilations (P2–P6) |
+| CAT-02 | comedy | humor, social, visual, contrarian | fast | 7–40 s | punching down; stolen premises; pranks (P10) |
+| CAT-03 | gaming | visual, challenge, results, educational | fast | 15–60 s | game footage rights; claimed Shorts >60 s blocked (P12, P13) |
+| CAT-04 | education | question, curiosity, contrarian, educational, authority | medium | 30–90 s | accuracy, health claims (P8, P14) |
+| CAT-05 | storytelling | story, mystery, emotional, curiosity | medium, escalating | 45–180 s | templated narrated stories (P1); privacy |
+| CAT-06 | facts-trivia | curiosity, question, contrarian, visual | fast | 15–45 s | viral false facts; mass-produced fact channels (P1, P8) |
+| CAT-07 | history | mystery, story, curiosity, visual | medium | 45–120 s | AI "historical" images unlabelled (P7); archive rights |
+| CAT-08 | technology | demonstration, results, contrarian, educational | fast–medium | 20–60 s | undisclosed sponsorship (P11); outdated info |
+| CAT-09 | science | demonstration, question, curiosity, contrarian | medium | 30–90 s | health misinformation (P8); dangerous demos (P10) |
+| CAT-10 | sports | visual, emotional, contrarian, authority | fast (highlights) / medium (analysis) | 15–60 s | broadcast footage claims (P12, P2) |
+| CAT-11 | business | results, contrarian, authority, story, curiosity | medium | 30–90 s | financial claims and promotions (P8, P11) |
+| CAT-12 | product-demo | demonstration, results, visual, question | fast | 15–45 s | disclosure and claim substantiation (P11) |
+| CAT-13 | reviews | authority, contrarian, results, question | medium | 30–90 s | undisclosed gifts/affiliates (P11) |
+| CAT-14 | documentary | mystery, story, visual, emotional | medium–slow | 60–180 s | accuracy; reconstructions (P7); third-party footage (P2) |
+| CAT-15 | challenges | challenge, visual, social, results | fast | 15–60 s | dangerous challenges; minors (P10) |
+| CAT-16 | experiments | question, demonstration, curiosity, challenge | medium | 30–90 s | safety (P10); faked results |
+| CAT-17 | tutorials | results, demonstration, educational, question | medium | 30–90 s | dangerous or wrong instructions (P8, P10) |
+| CAT-18 | motivation | emotional, story, authority, contrarian | medium–slow | 20–60 s | reused speeches; quote-over-stock templates (P1, P2) |
+| CAT-19 | news | educational, question, visual, authority | medium | 30–90 s | unverified claims in unfolding events (P8); sensational framing (P6) |
+| CAT-20 | commentary | contrarian, question, social, authority | medium | 30–90 s | reused clips without significant commentary (P2) |
+| CAT-21 | fiction | mystery, story, visual, emotional, humor | varies; cliffhanger end | 20–120 s (serial) | fiction mistaken for real; realistic AI (P7, P8) |
 
 ## Policy notes added in this file
 
@@ -68,7 +68,7 @@
 
 Each playbook: audience motivations · best hook families (and why) · pacing · story structures · editing style · best formats · length · CTA style · accuracy/ethics/policy · common pitfalls · original example · evidence.
 
-### NIC-01 entertainment
+### CAT-01 entertainment
 - **Audience motivations:** escape and mood repair, boredom relief, something to send to friends (social currency), company of familiar creators. [O]
 - **Best hook families:** **visual** (a striking frame already in motion), **humor**, **mystery** ("what is that?") and **audio** (recognisable sounds). Why [H]: entertainment viewers have no task goal, so the first frame must deliver pleasure itself rather than promise later value.
 - **Pacing:** fast; minimal setup; first payoff inside ~5 s, bigger payoff by the end; end on a loop point. [H]
@@ -85,7 +85,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 25 s.
 - **Evidence:** [O]/[H]; policy [V] · Confidence: Medium.
 
-### NIC-02 comedy
+### CAT-02 comedy
 - **Audience motivations:** laughter, relatability ("that's me"), bonding by tagging friends, relief. [O]
 - **Best hook families:** **humor** (premise clear instantly), **social** (relatable "POV:" or "when your…"), **visual** (a funny image or character signal), **contrarian**. Why [O]: a joke only lands if the premise is understood before the punchline, so the premise *is* the hook.
 - **Pacing:** fast; premise within ~3 s; first laugh early; a "button" (small last laugh) at the end. [H]
@@ -102,7 +102,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 30 s.
 - **Evidence:** [O]/[H] · Confidence: Medium.
 
-### NIC-03 gaming
+### CAT-03 gaming
 - **Audience motivations:** getting better at the game, highlight moments, fandom identity, update news, following favourite streamers. [O]
 - **Best hook families:** **visual** (the clutch moment or bizarre glitch at frame one), **challenge** ("finish this level without jumping"), **results** ("top 500 using only…"), **educational** ("the setting pros change first"), **humor**. Why [H]: gaming viewers recognise game states instantly, so an unusual state is a strong pattern interrupt.
 - **Pacing:** fast; action within the first second; freeze-frames to explain, then back to speed.
@@ -119,7 +119,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 45 s, creator's own footage of a game whose publisher allows monetised videos (check first).
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-04 education
+### CAT-04 education
 - **Audience motivations:** curiosity, self-improvement, school or work utility, identity as "someone who learns", saving for later. [O]
 - **Best hook families:** **question** ("why does…?"), **curiosity** (information gap), **contrarian** (a misconception), **educational** (a promised skill), **authority** (a relevant credential), **demonstration**. Why [O]: a concrete question the viewer cannot yet answer opens an information gap the video then closes — see [hooks research](../research/hooks.md).
 - **Pacing:** medium; one idea per video; brief holds after key points; visual change every 2–4 s. [H]
@@ -136,7 +136,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 50 s (verify the oil demo on camera before scripting).
 - **Evidence:** [O]/[H]; policy [V] · Confidence: Medium.
 
-### NIC-05 storytelling
+### CAT-05 storytelling
 - **Audience motivations:** being transported by a story, empathy, finding out what happens, lessons. [O]
 - **Best hook families:** **story** (start in the middle of the action), **mystery**, **emotional**, **curiosity**. Why [O]: an unresolved situation creates a question the viewer stays to close.
 - **Pacing:** medium but escalating; a new development roughly every 5–10 s; no dead air. [H]
@@ -153,7 +153,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 75 s.
 - **Evidence:** [O] · Confidence: Medium.
 
-### NIC-06 facts-trivia
+### CAT-06 facts-trivia
 - **Audience motivations:** quick curiosity hits, something surprising to repeat to others, the small win of knowing. [O]
 - **Best hook families:** **curiosity**, **question**, **contrarian**, **visual**. Why [H]: a single surprising claim is the whole value, so it must appear immediately and be proved visually.
 - **Pacing:** fast; the fact within 3–5 s; one fact per video or a rapid list.
@@ -170,7 +170,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 35 s.
 - **Evidence:** [O]/[H]; policy [V] · Confidence: Medium.
 
-### NIC-07 history
+### CAT-07 history
 - **Audience motivations:** curiosity about the past, heritage and identity, stories, explaining the present. [O]
 - **Best hook families:** **mystery**, **story**, **curiosity**, **visual** (an archive image with something odd in it), **contrarian** (myth-busting).
 - **Pacing:** medium; archive stills need movement (slow push or pan); a new image every 2–4 s. [H]
@@ -187,7 +187,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 60 s (built from a real local example and licensed archive material).
 - **Evidence:** [O]/[H] · Confidence: Medium.
 
-### NIC-08 technology
+### CAT-08 technology
 - **Audience motivations:** doing things faster, buying decisions, staying current, curiosity about how things work. [O]
 - **Best hook families:** **demonstration**, **results**, **contrarian** ("stop doing this"), **educational**, **curiosity**. Why [H]: tech claims are cheap and proof is easy to show on screen, so showing beats telling.
 - **Pacing:** fast–medium; the demo starts within ~2 s.
@@ -204,7 +204,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 30 s (name the app and OS version on screen).
 - **Evidence:** [O] · Confidence: Medium.
 
-### NIC-09 science
+### CAT-09 science
 - **Audience motivations:** wonder, understanding, trustworthy explanations. [O]
 - **Best hook families:** **demonstration**, **question** (invite a prediction), **curiosity**, **contrarian**, **visual**. Why [H]: a phenomenon that contradicts intuition creates an expectation violation the explanation resolves.
 - **Pacing:** medium; demonstrations at speed, explanations slowed with holds.
@@ -221,7 +221,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 45 s.
 - **Evidence:** [O]/[H] · Confidence: Medium.
 
-### NIC-10 sports
+### CAT-10 sports
 - **Audience motivations:** fandom and identity, emotional highs, debate, learning technique, results news. [O]
 - **Best hook families:** **visual** (the moment), **emotional**, **contrarian** (hot takes), **authority** (coach or player analysis), **question**.
 - **Pacing:** fast for highlights; medium for breakdowns with freeze-frames.
@@ -238,7 +238,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 45 s, all footage self-shot with consent.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-11 business
+### CAT-11 business
 - **Audience motivations:** income, career growth, aspiration, decision support, curiosity about how companies make money. [O]
 - **Best hook families:** **results** (with honest proof), **contrarian**, **authority**, **story**, **curiosity** ("where does the money from a coffee go?").
 - **Pacing:** medium; numbers on screen as they are said.
@@ -255,7 +255,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 50 s.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-12 product-demo
+### CAT-12 product-demo
 - **Audience motivations:** deciding whether to buy, solving a specific problem, the satisfaction of watching something work. [O]
 - **Best hook families:** **demonstration**, **results**, **visual**, **question** ("does this actually work?"). Why [H]: the viewer's question is "does it work?", and only on-camera proof answers it.
 - **Pacing:** fast; the product is in use within 1–2 s.
@@ -272,7 +272,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 30 s.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-13 reviews
+### CAT-13 reviews
 - **Audience motivations:** avoiding a bad purchase (loss aversion), finding a trusted voice, the entertainment of a verdict. [O]
 - **Best hook families:** **authority** (time actually spent with the product), **contrarian** ("overrated"), **results** (verdict first), **question**.
 - **Pacing:** medium; every claim followed by a proof shot.
@@ -289,7 +289,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 60 s.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-14 documentary
+### CAT-14 documentary
 - **Audience motivations:** understanding real events and places, depth, trustworthy reporting. [O]
 - **Best hook families:** **mystery**, **story**, **visual**, **emotional**, **curiosity**.
 - **Pacing:** medium–slow but dense; short chapters, each ending in a small open question.
@@ -306,7 +306,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 90 s.
 - **Evidence:** [O]/[H] · Confidence: Medium.
 
-### NIC-15 challenges
+### CAT-15 challenges
 - **Audience motivations:** participating, competing, belonging to a trend, watching stakes play out. [O]
 - **Best hook families:** **challenge**, **visual**, **social** ("everyone's trying this"), **results**.
 - **Pacing:** fast; rules stated in ≤3 s; attempts cut tight.
@@ -323,7 +323,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 40 s.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-16 experiments
+### CAT-16 experiments
 - **Audience motivations:** genuine uncertainty about the outcome, curiosity, rooting for a "winner", learning. [O]
 - **Best hook families:** **question** (ask for a prediction), **demonstration**, **curiosity**, **challenge**. Why [H]: a stated prediction makes the viewer invested in the outcome.
 - **Pacing:** fast setup; the decisive moment in real time or a clearly labelled timelapse; brief explanation.
@@ -340,7 +340,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 50 s.
 - **Evidence:** [O]/[H] · Confidence: Medium.
 
-### NIC-17 tutorials
+### CAT-17 tutorials
 - **Audience motivations:** getting a specific task done, saving time, feeling competent. [O]
 - **Best hook families:** **results** (show the finished thing), **demonstration**, **educational**, **question**. Why [H]: tutorial viewers often arrive with intent (often via search — TikTok's Creator Rewards scores "search value", P3), so proving the outcome is reachable keeps them.
 - **Pacing:** medium; one step per shot; repeat the tricky motion; short holds on each result.
@@ -357,7 +357,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 35 s.
 - **Evidence:** [O] · Confidence: Medium.
 
-### NIC-18 motivation
+### CAT-18 motivation
 - **Audience motivations:** emotional lift, identity and discipline, comfort in hard moments. [O]
 - **Best hook families:** **emotional**, **story**, **authority**, **contrarian** ("motivation is overrated — do this instead").
 - **Pacing:** medium–slow; music-led; held shots on real effort.
@@ -374,7 +374,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 40 s.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-19 news
+### CAT-19 news
 - **Audience motivations:** staying informed, knowing what affects *me*, having something to discuss, reducing anxiety by understanding. [O]
 - **Best hook families:** **educational** ("what this means for you"), **question**, **visual** (the scene or document), **authority** (sourced). Why [H]: personal relevance beats drama for retention without misleading.
 - **Pacing:** medium; facts and sources on screen as they are said.
@@ -391,7 +391,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 45 s.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-20 commentary
+### CAT-20 commentary
 - **Audience motivations:** having a view validated or challenged, debate, entertainment, making sense of events. [O]
 - **Best hook families:** **contrarian**, **question**, **social**, **authority**. Why [O]: a clear position invites agreement or disagreement, which drives comments.
 - **Pacing:** medium; evidence cut in quickly.
@@ -408,7 +408,7 @@ Each playbook: audience motivations · best hook families (and why) · pacing ·
   - **Target length:** 60 s.
 - **Evidence:** [O]; policy [V] · Confidence: Medium.
 
-### NIC-21 fiction
+### CAT-21 fiction
 - **Audience motivations:** escape, being transported by a story, solving a mystery, attachment to characters, waiting for the next episode. [O]
 - **Best hook families:** **mystery**, **story**, **visual**, **emotional**, **humor**.
 - **Pacing:** varies by genre; each episode advances one development and ends on a cliffhanger.
@@ -479,13 +479,13 @@ All accessed 2026-12-20. "Via search summary" = read through search-result summa
 
 ## Open questions / gaps
 
-1. **News consumption research** (e.g. Reuters Institute Digital News Report, Pew on news influencers) was not gathered — the search budget ran out. NIC-19 has platform rules but no audience data. High priority.
-2. **Education research** on short instructional video (segment length, multimedia learning, retention of learning from short clips) not gathered. NIC-04/NIC-17 pacing advice is [O]/[H] only.
+1. **News consumption research** (e.g. Reuters Institute Digital News Report, Pew on news influencers) was not gathered — the search budget ran out. CAT-19 has platform rules but no audience data. High priority.
+2. **Education research** on short instructional video (segment length, multimedia learning, retention of learning from short clips) not gathered. CAT-04/CAT-17 pacing advice is [O]/[H] only.
 3. **Sports and league clip policies**, broadcaster licensing for short-form, and how Content ID treats short sports clips under 60 s — **[gap]**.
 4. **Game publisher video policies** (which publishers allow monetised footage) — **[gap]**; P13 covers YouTube only.
 5. **Branded-content disclosure on Instagram, Facebook and Snapchat**, and national rules (FTC, ASA, others) — **[gap]**.
 6. **Current status of TikTok's 2021 financial-services ban in branded content** — **(contested)**.
 7. **Mental-health content rules** (motivation, storytelling about personal struggles) on each platform — **[gap]**.
 8. **Platform rules on staged/scripted content presented as real** (fiction, pranks, street interviews) beyond AI labelling — **[gap]**; current advice is [H].
-9. **Per-category performance data:** no public dataset with disclosed method compares hook families or lengths by category. Every "best hook" line is [O]/[H] — candidates for `experiments/` (e.g. NIC-04: question vs contrarian hook on the same script).
+9. **Per-category performance data:** no public dataset with disclosed method compares hook families or lengths by category. Every "best hook" line is [O]/[H] — candidates for `experiments/` (e.g. CAT-04: question vs contrarian hook on the same script).
 10. **Instagram, Facebook and Snapchat maximum lengths** were not re-verified here; only YouTube's 3-minute Shorts rule (R48) and TikTok's >1-minute Rewards rule (R7) were confirmed.

@@ -7,30 +7,33 @@
     "slow_wps": 1.8,
     "max_sentence_words": 25,
     "evidence": "O",
-    "basis": "Typical conversational and broadcast narration rates are roughly 140-180 words per minute (2.3-3.0 words/s); see research/editing.md and databases/storytelling-frameworks.md. Fast and slow limits are judgment calls."
+    "basis": "Planning range 150-170 words per minute (2.5-2.8 words/s) is a common figure for conversational narration [O]; see databases/storytelling-frameworks.md (story-length matrix). Measure your own voice or TTS. Fast and slow limits are judgment calls."
   },
   "reading": {
     "chars_per_second": 15,
     "evidence": "M",
-    "basis": "Subtitle style guides set adult reading speeds around 15-20 characters per second (e.g. Netflix Timed Text Style Guide: up to 20 cps for adult English programmes); we use a conservative 15 cps because feed viewers glance rather than read. See research/editing.md."
+    "basis": "Broadcast and streaming subtitle guides set adult reading limits around 17 characters per second (Netflix TTSG for several languages; a 20 cps English figure is reported but unverified) and BBC guidance of about 160-180 words per minute. We use a conservative 15 cps because feed viewers read while watching. See research/editing.md EDT-29."
   },
   "hook": {
     "first_event_by": 0.5,
     "promise_window": 3.0,
     "cta_window": 5.0,
     "evidence": "O",
-    "basis": "Platforms and practitioners stress the first seconds (e.g. YouTube's 'viewed vs. swiped away' metric measures who keeps watching a Short past the opening); see research/hooks.md and research/youtube-shorts.md. Exact windows are judgment calls."
+    "basis": "Only YouTube 'viewed vs swiped away' and Instagram skip rate officially isolate the opening (research/hooks.md HOOK-R-08, HOOK-R-10); platforms advise front-loading but give no magic number (HOOK-R-04). Exact windows are judgment calls."
   },
   "visual": {
     "max_static_seconds_short": 4.0,
     "max_static_seconds_long": 6.0,
     "long_video_from": 60,
     "evidence": "M",
-    "basis": "Cuts and other structural features draw automatic orienting responses (Lang's limited capacity model); shot lengths in films have shortened over decades (Cutting). Too many changes can overload viewers, so this flags long static stretches only. See research/retention.md and research/attention.md."
+    "basis": "Cuts draw automatic orienting responses; more within-scene edits raised arousal and memory, while cuts to unrelated scenes cost processing capacity (Lang; research/retention.md RET-11 to RET-14). The 'pattern interrupt every few seconds' rule is contested (RET-27), so this flags only long static stretches."
   },
   "loops": {
     "desert_seconds": 8.0,
-    "desert_window": [0.25, 0.85],
+    "desert_window": [
+      0.25,
+      0.85
+    ],
     "evidence": "O",
     "basis": "Open loops / micro-hooks are practitioner concepts grounded in information-gap theory (Loewenstein 1994); see research/psychology.md."
   },
@@ -43,7 +46,13 @@
   },
   "setup": {
     "max_setup_fraction": 0.3,
-    "setup_sections": ["intro", "setup", "context", "background", "preamble"],
+    "setup_sections": [
+      "intro",
+      "setup",
+      "context",
+      "background",
+      "preamble"
+    ],
     "evidence": "O",
     "basis": "Practitioner consensus: cut context to the minimum needed to understand the stakes. See databases/storytelling-frameworks.md."
   },
