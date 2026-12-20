@@ -11,6 +11,7 @@ This folder is the single source of truth for setup, configuration, and troubles
 - [Docker](docker.md)
 - [Testing](testing.md)
 - [Troubleshooting](troubleshooting.md)
+- [Content Intelligence (optional planning toolkit)](content-intelligence.md)
 
 ## Recommended Reading Order
 

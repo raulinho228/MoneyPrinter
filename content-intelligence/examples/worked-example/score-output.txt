@@ -1,0 +1,34 @@
+SCORECARD: Why some bridges hum in the wind  (objective: education)
+========================================================================
+Criterion                Score  Weight  Why
+------------------------------------------------------------------------
+*First-frame appeal          7     6.1  trembling cable at dusk is unusual and readable; would be stronger with motion blur visible
+*Hook strength               7    10.7  specific claim + "not the traffic" denial opens a gap; text and VO agree
+*Clarity                     8    10.9  one mechanism, plain words, each step shown
+ Curiosity                   7     6.8  main loop plus a second danger loop, both paid off
+*Audience relevance          6     8.7  bridge users will recognise it; nothing addresses them directly yet
+ Storytelling                7     5.8  but/therefore chain: swirls → pushes → resonance → fix
+ Pacing                      7     6.8  3-4 s per shot; payoff beat holds one shot for 6 s
+ Retention potential         7     7.8  loops held to 23 s; callback ending
+ Visual interest             7     4.8  macro, slow-motion, animation, archive; needs real footage rights
+ Audio quality               6     3.9  drone SFX planned; VO quality unknown until recorded
+ Emotional impact            5     3.4  mild wonder; no person or stakes on screen
+*Payoff                      8     9.3  concrete, visual answer (the spiral) that viewers can go and look for
+ Shareability                6     6.4  "look for the spiral" gives a reason to tell someone; not strongly identity-linked
+ Originality                 7     4.8  common topic, own angle (the spiral to look for); must use own or licensed footage
+ Platform suitability        8     3.9  32 s, 9:16, text in safe zone; title written for Shorts search
+------------------------------------------------------------------------
+* = critical criterion (a low score caps the total)
+Weighted mean 6.98 · geometric 6.94 · blended 6.96
+OVERALL: 6.96 / 10 — Promising: fix the flagged weaknesses first
+Top 3 improvements:
+  1. Audience relevance (6/10): Is it obviously for a specific viewer, about something they care about, in their language?
+     → Name the viewer or their situation in the first line.
+     → Use their words (from comments, searches, forums), not industry words.
+  2. Shareability (6/10): Is there a reason to send this to someone specific (useful, funny, identity-signalling, conversation-starting) or save it?
+     → Add practical value worth saving (a step list, a number, a template).
+     → Make it about a shared experience the viewer can tag a friend in.
+  3. Hook strength (7/10): Do the first 1-3 seconds (picture, words, text, sound together) create a reason to keep watching for this audience?
+     → Cut everything before the first interesting sentence.
+     → Make the promise specific: numbers, names, concrete objects.
+A score is a structured judgment, not a prediction of views.

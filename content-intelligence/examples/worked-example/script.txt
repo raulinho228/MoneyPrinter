@@ -1,0 +1,20 @@
+TITLE: Why some bridges hum in the wind
+TOPIC: Why some bridges hum in the wind
+PLATFORM: youtube-shorts
+CATEGORY: science
+---
+## hook
+[0:00] VISUAL: [FIRST FRAME: the most striking image of why some bridges hum in the wind (model from CUR-001: Close-up from a passenger seat of an oval aircraft window, the curved corner of the...)] | TEXT: [TEXT: hook in ≤ 6 words] | VO: [WRITE from hook draft: [SURPRISING BUT TRUE FACT]. The reason [HINT THAT POINTS AT THE DOMAIN OF THE CAUSE WITHOUT GIVING IT]. — ≤ 7 words] {open:main}
+## and
+[0:04] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]
+[0:07] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]
+## but
+[0:10] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: The complication that breaks the assumption. — ≤ 6 words]
+[0:13] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 6 words]
+[0:16] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 6 words]
+## therefore
+[0:19] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 7 words] {payoff:main}
+[0:22] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 7 words]
+[0:25] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 7 words]
+## button
+[0:28] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: One memorable closing line. — ≤ 3 words]

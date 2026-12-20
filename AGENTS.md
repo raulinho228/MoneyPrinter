@@ -10,6 +10,7 @@ Follow it before making changes.
 - `docs/`: source-of-truth setup and runtime docs.
 - `fonts/`, `Songs/`, `subtitles/`, `temp/`: runtime assets/output folders.
 - Root output artifact: `output.mp4`.
+- `content-intelligence/`: optional, self-contained short-form knowledge base and `shortform_intel` toolkit (stdlib only; no imports from `Backend/`). See `docs/content-intelligence.md`.
 
 ## 2) Source of Truth and Existing Rules
 
@@ -58,6 +59,8 @@ Use the commands below as the expected agent workflow.
 - Run a single test: `uv run pytest tests/test_file.py::test_name`
 - Run a single class test: `uv run pytest tests/test_file.py::TestClass::test_name`
 - Current suite location: `tests/`.
+- Content-intelligence tests: `uv run pytest content-intelligence/tests` (run separately; not in `testpaths`).
+- Content-intelligence knowledge-base check: `cd content-intelligence && python -m shortform_intel kb check`.
 
 ## 5) High-Confidence Conventions from Existing Code
 

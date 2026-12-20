@@ -63,3 +63,10 @@ def test_out_of_range_score_rejected():
 def test_blank_entries_count_as_missing():
     result = scoring.score({"scores": {"hook": {"score": None, "why": "q"}, "clarity": 7}})
     assert "hook" in result.missing and result.overall == pytest.approx(7.0)
+
+
+def test_compare_reports_ties_per_criterion():
+    a = scoring.score({"title": "A", "scores": card(hook=9)["scores"]})
+    b = scoring.score({"title": "B", "scores": card()["scores"]})
+    winners = scoring.compare([a, b])["criterion_winners"]
+    assert winners["hook"] == "A" and winners["clarity"].startswith("tie")

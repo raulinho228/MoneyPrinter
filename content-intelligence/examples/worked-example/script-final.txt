@@ -1,0 +1,16 @@
+TITLE: Why some bridges hum in the wind
+PLATFORM: youtube-shorts
+TOPIC: bridges hum wind
+---
+## hook
+[0:00] VISUAL: Close-up of a steel cable trembling at dusk | TEXT: This bridge hums | VO: This bridge hums every windy night. It's not the traffic. {open:why}
+[0:04] CUT | VISUAL: Wide shot, bridge against grey sky | SFX: low drone fades in | VO: It's the cables, and the wind is playing them.
+## escalation
+[0:07] VISUAL: Slow-motion smoke test around a cylinder | TEXT: Vortex shedding | VO: Wind rolls off each cable in tiny swirls. One side, then the other.
+[0:11] CUT | VISUAL: Animated cable wobbling | VO: Every swirl gives the cable a small push. {open:danger}
+[0:14] VISUAL: Graph line climbing | TEXT: same rhythm = bigger shake | VO: But if the pushes match the cable's own rhythm, each one makes the shake bigger.
+[0:19] CUT | VISUAL: Archive-style shot of a swaying footbridge | VO: Left alone, that can wear a cable out.
+## payoff
+(pause 0.5)
+[0:23] VISUAL: Macro shot of a spiral ridge wound round a cable | TEXT: The fix: a spiral | VO: The fix is a spiral ridge wound round the cable. It breaks up the swirls before they line up. {payoff:why} {payoff:danger}
+[0:29] CUT | VISUAL: The same cable, now still | VO: Next windy night, look for the spiral.

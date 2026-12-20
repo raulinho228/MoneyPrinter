@@ -1,0 +1,93 @@
+SCORECARD: Why some bridges hum in the wind  (objective: education)
+========================================================================
+Criterion                Score  Weight  Why
+------------------------------------------------------------------------
+*First-frame appeal          7     6.1  trembling cable at dusk is unusual and readable; would be stronger with motion blur visible
+*Hook strength               7    10.7  specific claim + "not the traffic" denial opens a gap; text and VO agree
+*Clarity                     8    10.9  one mechanism, plain words, each step shown
+ Curiosity                   7     6.8  main loop plus a second danger loop, both paid off
+*Audience relevance          6     8.7  bridge users will recognise it; nothing addresses them directly yet
+ Storytelling                7     5.8  but/therefore chain: swirls → pushes → resonance → fix
+ Pacing                      7     6.8  3-4 s per shot; payoff beat holds one shot for 6 s
+ Retention potential         7     7.8  loops held to 23 s; callback ending
+ Visual interest             7     4.8  macro, slow-motion, animation, archive; needs real footage rights
+ Audio quality               6     3.9  drone SFX planned; VO quality unknown until recorded
+ Emotional impact            5     3.4  mild wonder; no person or stakes on screen
+*Payoff                      8     9.3  concrete, visual answer (the spiral) that viewers can go and look for
+ Shareability                6     6.4  "look for the spiral" gives a reason to tell someone; not strongly identity-linked
+ Originality                 7     4.8  common topic, own angle (the spiral to look for); must use own or licensed footage
+ Platform suitability        8     3.9  32 s, 9:16, text in safe zone; title written for Shorts search
+------------------------------------------------------------------------
+* = critical criterion (a low score caps the total)
+Weighted mean 6.98 · geometric 6.94 · blended 6.96
+OVERALL: 6.96 / 10 — Promising: fix the flagged weaknesses first
+Top 3 improvements:
+  1. Audience relevance (6/10): Is it obviously for a specific viewer, about something they care about, in their language?
+     → Name the viewer or their situation in the first line.
+     → Use their words (from comments, searches, forums), not industry words.
+  2. Shareability (6/10): Is there a reason to send this to someone specific (useful, funny, identity-signalling, conversation-starting) or save it?
+     → Add practical value worth saving (a step list, a number, a template).
+     → Make it about a shared experience the viewer can tag a friend in.
+  3. Hook strength (7/10): Do the first 1-3 seconds (picture, words, text, sound together) create a reason to keep watching for this audience?
+     → Cut everything before the first interesting sentence.
+     → Make the promise specific: numbers, names, concrete objects.
+A score is a structured judgment, not a prediction of views.
+
+SCORECARD: Why some bridges hum (v2)  (objective: education)
+========================================================================
+Criterion                Score  Weight  Why
+------------------------------------------------------------------------
+*First-frame appeal          8     6.1  driver's-eye bridge at dusk: the viewer's own experience, with motion
+*Hook strength               8    10.7  names a sound the viewer has heard and denies the obvious cause
+*Clarity                     8    10.9  unchanged mechanism, plain words
+ Curiosity                   7     6.8  same two loops, both paid off
+*Audience relevance          8     8.7  "you hear crossing a big bridge" puts the viewer in the scene
+ Storytelling                7     5.8  same but/therefore chain; "So engineers..." makes the fix follow
+ Pacing                      7     6.8  unchanged; payoff shot still long
+ Retention potential         7     7.8  unchanged structure
+ Visual interest             7     4.8  adds driver's-eye and passenger shots
+ Audio quality               6     3.9  unchanged until recorded
+ Emotional impact            6     3.4  small social moment at the end
+*Payoff                      8     9.3  same concrete answer
+ Shareability                7     6.4  gives the viewer something to say to a passenger
+ Originality                 7     4.8  unchanged
+ Platform suitability        8     3.9  unchanged
+------------------------------------------------------------------------
+* = critical criterion (a low score caps the total)
+Weighted mean 7.42 · geometric 7.40 · blended 7.41
+OVERALL: 7.41 / 10 — Promising: fix the flagged weaknesses first
+Top 3 improvements:
+  1. Retention potential (7/10): Taking hook, loops, pacing and payoff together, how likely is the viewer to watch to the end and rewatch?
+     → Remove anything after the payoff that isn't needed.
+     → Make the ending connect back to the opening (loop) where it fits.
+  2. Audio quality (6/10): Is speech clear and consistent? Do music and sound effects support the content without masking speech?
+     → Record closer to the mic in a soft room; remove noise.
+     → Duck music under speech.
+  3. Curiosity (7/10): Is there an open question or anticipated reward that pulls the viewer forward through the middle?
+     → Hold the main answer until the payoff; give partial answers along the way.
+     → Add a micro-hook at each section turn ('but that's not the strange part').
+A score is a structured judgment, not a prediction of views.
+
+COMPARISON
+========================================================================
+1. Why some bridges hum (v2)                 7.41  Promising: fix the flagged weaknesses first
+2. Why some bridges hum in the wind          6.96  Promising: fix the flagged weaknesses first
+
+Best per criterion:
+  first_frame          Why some bridges hum (v2)
+  hook                 Why some bridges hum (v2)
+  clarity              tie (8)
+  curiosity            tie (7)
+  audience_relevance   Why some bridges hum (v2)
+  storytelling         tie (7)
+  pacing               tie (7)
+  retention            tie (7)
+  visual_interest      tie (7)
+  audio                tie (6)
+  emotion              Why some bridges hum (v2)
+  payoff               tie (8)
+  shareability         Why some bridges hum (v2)
+  originality          tie (7)
+  platform_fit         tie (8)
+
+'Why some bridges hum (v2)' and 'Why some bridges hum in the wind' are within 0.5 points: effectively tied. Test both (e.g. as trial/test posts) or combine their strongest parts.

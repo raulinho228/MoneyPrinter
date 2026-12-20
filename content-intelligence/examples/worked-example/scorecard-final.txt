@@ -1,0 +1,17 @@
+title: Why some bridges hum in the wind
+objective: education
+first_frame: 7  # trembling cable at dusk is unusual and readable; would be stronger with motion blur visible
+hook: 7  # specific claim + "not the traffic" denial opens a gap; text and VO agree
+clarity: 8  # one mechanism, plain words, each step shown
+curiosity: 7  # main loop plus a second danger loop, both paid off
+audience_relevance: 6  # bridge users will recognise it; nothing addresses them directly yet
+storytelling: 7  # but/therefore chain: swirls → pushes → resonance → fix
+pacing: 7  # 3-4 s per shot; payoff beat holds one shot for 6 s
+retention: 7  # loops held to 23 s; callback ending
+visual_interest: 7  # macro, slow-motion, animation, archive; needs real footage rights
+audio: 6  # drone SFX planned; VO quality unknown until recorded
+emotion: 5  # mild wonder; no person or stakes on screen
+payoff: 8  # concrete, visual answer (the spiral) that viewers can go and look for
+shareability: 6  # "look for the spiral" gives a reason to tell someone; not strongly identity-linked
+originality: 7  # common topic, own angle (the spiral to look for); must use own or licensed footage
+platform_fit: 8  # 32 s, 9:16, text in safe zone; title written for Shorts search

@@ -1,0 +1,4 @@
+# Generated production packages (python -m shortform_intel develop --out packages/...)
+packages/
+__pycache__/
+.pytest_cache/

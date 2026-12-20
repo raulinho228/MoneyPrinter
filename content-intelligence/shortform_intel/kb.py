@@ -49,6 +49,7 @@ def broken_links(root: Path = KB_ROOT) -> List[Tuple[str, str]]:
     for path in _md_files(root):
         text = path.read_text(encoding="utf-8")
         text = re.sub(r"```.*?```", "", text, flags=re.S)
+        text = re.sub(r"`[^`\n]*`", "", text)
         for target in LINK_RE.findall(text):
             if re.match(r"^[a-z]+:", target) or target.startswith("#"):
                 continue

@@ -287,14 +287,17 @@ def compare(results: Sequence[ScoreResult], model: Optional[dict] = None) -> dic
     ranked = sorted(results, key=lambda r: r.overall, reverse=True)
     winners: Dict[str, str] = {}
     for spec in model["criteria"]:
-        best: Optional[ScoreResult] = None
-        best_value = -1.0
-        for result in results:
-            for c in result.criteria:
-                if c.id == spec["id"] and c.score > best_value:
-                    best, best_value = result, c.score
-        if best is not None:
-            winners[spec["id"]] = best.title
+        values = [
+            (c.score, result.title)
+            for result in results
+            for c in result.criteria
+            if c.id == spec["id"]
+        ]
+        if not values:
+            continue
+        top = max(v for v, _ in values)
+        leaders = [title for v, title in values if v == top]
+        winners[spec["id"]] = leaders[0] if len(leaders) == 1 else f"tie ({top:g})"
     verdict = f"Make '{ranked[0].title}'."
     if len(ranked) > 1 and ranked[0].overall - ranked[1].overall < margin:
         verdict = (

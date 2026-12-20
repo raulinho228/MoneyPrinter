@@ -88,6 +88,10 @@ User input (Frontend) → POST /api/generate → generation_jobs (Postgres queue
 - `Songs/`: user-uploaded background music MP3s
 - `fonts/`: subtitle font (`bold_font.ttf`)
 
+## Content Intelligence (optional)
+
+`content-intelligence/` holds a researched short-form knowledge base and the `shortform_intel` toolkit (idea → production package, hook library, retention analyser, scoring, platform checks, analytics diagnostics). Start with `content-intelligence/MASTER_KNOWLEDGE.md`; the `short-form-content` skill in `.claude/skills/` describes the workflow. Run tools from `content-intelligence/` with `python -m shortform_intel <command>`; tests with `uv run pytest content-intelligence/tests`.
+
 ## Required Environment Variables
 
 - `TIKTOK_SESSION_ID` — TikTok cookie for TTS

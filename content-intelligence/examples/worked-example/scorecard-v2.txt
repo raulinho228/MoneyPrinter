@@ -1,0 +1,17 @@
+title: Why some bridges hum (v2)
+objective: education
+first_frame: 8  # driver's-eye bridge at dusk: the viewer's own experience, with motion
+hook: 8  # names a sound the viewer has heard and denies the obvious cause
+clarity: 8  # unchanged mechanism, plain words
+curiosity: 7  # same two loops, both paid off
+audience_relevance: 8  # "you hear crossing a big bridge" puts the viewer in the scene
+storytelling: 7  # same but/therefore chain; "So engineers..." makes the fix follow
+pacing: 7  # unchanged; payoff shot still long
+retention: 7  # unchanged structure
+visual_interest: 7  # adds driver's-eye and passenger shots
+audio: 6  # unchanged until recorded
+emotion: 6  # small social moment at the end
+payoff: 8  # same concrete answer
+shareability: 7  # gives the viewer something to say to a passenger
+originality: 7  # unchanged
+platform_fit: 8  # unchanged

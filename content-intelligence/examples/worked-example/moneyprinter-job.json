@@ -1,0 +1,8 @@
+{
+  "videoSubject": "Why some bridges hum in the wind",
+  "voice": "en_us_001",
+  "paragraphNumber": 1,
+  "customPrompt": "Return the following script exactly as written, word for word, as plain text. Do not add, remove or change anything. Do not add a title, quotes or formatting.\n\nThat hum crossing a big bridge in the wind? It's not your tyres. It's the cables. The wind is playing them. Wind rolls off each cable in tiny swirls. One side, then the other. Every swirl gives the cable a small push. But if the pushes match the cable's own rhythm, each one makes the shake bigger. Left alone, that can wear a cable out. So engineers wind a spiral ridge round the cable. It breaks up the swirls. Next windy crossing, point out the spiral.\n\n",
+  "useMusic": false,
+  "automateYoutubeUpload": false
+}

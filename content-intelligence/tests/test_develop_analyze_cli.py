@@ -96,3 +96,9 @@ def test_cli_score_and_platform(tmp_path, capsys):
 def test_cli_reports_errors(capsys):
     assert main(["develop", "--idea", " ", "--category", "science"]) == 2
     assert "error:" in capsys.readouterr().err
+
+
+def test_knowledge_base_check_passes():
+    from shortform_intel import kb
+    result = kb.check()
+    assert result["errors"] == [], result["errors"][:10]

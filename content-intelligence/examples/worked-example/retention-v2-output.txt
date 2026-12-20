@@ -1,0 +1,17 @@
+RETENTION ANALYSIS: Why some bridges hum in the wind
+========================================================================
+Duration 30.7s (timed) · 9 beats · 86 words · 2.8 words/s
+Visual changes: 8 (every 3.8s) · loops opened: 2 · payoffs: 1 · reading ease 92
+Opening line hook signals: 7.0/10 — "That hum crossing a big bridge in the wind?"
+
+Risk by second (blank = low, # = high):
+     0s |                  .    ..--=---|
+  loops |11111111111222222222222········|
+
+Flags:
+  [GOOD  ]  23.0s G02  A pause sets up the payoff.
+                        → Keep it short.  [O]
+  [GOOD  ]  30.7s G01  The ending echoes the opening, which can support a loop or a satisfying close.
+                        → Check whether a seamless loop back to frame 1 works.  [O]
+
+Heuristic flags, not predictions. Confirm against real retention graphs.

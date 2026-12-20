@@ -1,0 +1,14 @@
+{
+  "title": "Why some bridges hum in the wind",
+  "duration_s": 32,
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "caption": "Why do some bridges hum on windy nights? It's not the traffic. Look for the spiral next time. #engineering #bridges #science",
+  "hashtags": ["#engineering", "#bridges", "#science"],
+  "has_watermark": false,
+  "uses_copyrighted_music": false,
+  "realistic_ai_content": false,
+  "monetize": false,
+  "text_regions": [{"label": "hook text", "top": 0.12, "bottom": 0.2, "left": 0.1, "right": 0.85}]
+}

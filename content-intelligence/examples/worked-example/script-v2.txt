@@ -1,0 +1,17 @@
+TITLE: Why some bridges hum in the wind
+PLATFORM: youtube-shorts
+TOPIC: bridges hum wind
+AUDIENCE: curious adults who drive or walk over big bridges
+---
+## hook
+[0:00] VISUAL: Driver's-eye view onto a cable-stayed bridge at dusk, cables flicking past | TEXT: That hum isn't your tyres | VO: That hum crossing a big bridge in the wind? It's not your tyres. {open:why}
+[0:04] CUT | VISUAL: Close-up of one cable trembling | SFX: low drone fades in | VO: It's the cables. The wind is playing them.
+## escalation
+[0:07] VISUAL: Slow-motion smoke test around a cylinder | TEXT: Vortex shedding | VO: Wind rolls off each cable in tiny swirls. One side, then the other.
+[0:11] CUT | VISUAL: Animated cable wobbling | VO: Every swirl gives the cable a small push. {open:danger}
+[0:14] VISUAL: Graph line climbing | TEXT: same rhythm = bigger shake | VO: But if the pushes match the cable's own rhythm, each one makes the shake bigger.
+[0:19] CUT | VISUAL: Archive-style shot of a swaying footbridge | VO: Left alone, that can wear a cable out.
+## payoff
+(pause 0.5)
+[0:23] VISUAL: Macro shot of a spiral ridge wound round a cable | TEXT: The fix: a spiral | VO: So engineers wind a spiral ridge round the cable. It breaks up the swirls. {payoff:why} {payoff:danger}
+[0:28] CUT | VISUAL: Passenger pointing at a cable through the car window | TEXT: Look for the spiral | VO: Next windy crossing, point out the spiral.

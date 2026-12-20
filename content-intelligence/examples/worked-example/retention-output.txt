@@ -1,0 +1,30 @@
+RETENTION ANALYSIS: Why some bridges hum in the wind
+========================================================================
+Duration 31.7s (timed) · 9 beats · 89 words · 2.9 words/s
+Visual changes: 8 (every 4.0s) · loops opened: 2 · payoffs: 1 · reading ease 92
+Opening line hook signals: 6.0/10 — "This bridge hums every windy night."
+
+Risk by second (blank = low, # = high):
+     0s |                  .    ..--==---|
+  loops |11111111111222222222222·········|
+
+Flags:
+  [MEDIUM]  24.0s R06  No visual change from 24s to 29s.
+                        → Add a cut, angle change, B-roll, zoom or on-screen text inside this stretch.  [M]
+  [GOOD  ]  23.0s G02  A pause sets up the payoff.
+                        → Keep it short.  [O]
+  [GOOD  ]  31.7s G01  The ending echoes the opening, which can support a loop or a satisfying close.
+                        → Check whether a seamless loop back to frame 1 works.  [O]
+
+Beats:
+    0.0-  4.0s This bridge hums every windy night. It's not the traffic. {open:why}
+    4.0-  7.0s It's the cables, and the wind is playing them.
+    7.0- 11.0s Wind rolls off each cable in tiny swirls. One side, then t
+   11.0- 14.0s Every swirl gives the cable a small push. {open:danger}
+   14.0- 19.0s But if the pushes match the cable's own rhythm, each one m
+   19.0- 22.5s Left alone, that can wear a cable out.
+   22.5- 23.0s (pause)
+   23.0- 29.0s The fix is a spiral ridge wound round the cable. It breaks {payoff:why} {payoff:danger}
+   29.0- 31.7s Next windy night, look for the spiral.
+
+Heuristic flags, not predictions. Confirm against real retention graphs.
