@@ -1,0 +1,196 @@
+{
+  "_about": "Machine-readable story frameworks for shortform_intel.develop. Beat shares are fractions of runtime and are [H] (our allocations, see databases/storytelling-frameworks.md). 'stf' links to the catalogue entry.",
+  "version": "1.0.0",
+  "frameworks": [
+    {
+      "id": "hook-escalation-payoff", "stf": "STF-01", "name": "Hook–Setup–Escalation–Payoff",
+      "goals": ["explain", "entertain", "reach"], "lengths": [15, 30, 45, 60, 90],
+      "beats": [
+        {"name": "hook", "share": 0.1, "purpose": "Open the main question with the most striking image and line.", "write": "The surprising, specific claim or image that raises the question (≤ 12 words)."},
+        {"name": "setup", "share": 0.15, "purpose": "Give only the context needed to feel the stakes.", "write": "Who/what/where in one or two sentences; no backstory."},
+        {"name": "escalation", "share": 0.45, "purpose": "Raise the stakes step by step; each beat linked by 'but' or 'therefore'.", "write": "Two or three beats, each more surprising than the last; tease the answer without giving it."},
+        {"name": "payoff", "share": 0.25, "purpose": "Deliver the answer clearly and visually.", "write": "The answer, shown and said; the 'oh' moment."},
+        {"name": "button", "share": 0.05, "purpose": "End fast; optional loop back or one-line takeaway.", "write": "A final line that echoes the opening or lands the takeaway."}
+      ]
+    },
+    {
+      "id": "abt", "stf": "STF-04", "name": "And–But–Therefore",
+      "goals": ["explain", "educate"], "lengths": [15, 30, 45, 60],
+      "beats": [
+        {"name": "hook", "share": 0.12, "purpose": "State the hook as the start of the 'and'.", "write": "The familiar situation, phrased with a twist of surprise."},
+        {"name": "and", "share": 0.2, "purpose": "Set up the familiar situation.", "write": "What everyone knows or assumes (the 'and')."},
+        {"name": "but", "share": 0.3, "purpose": "Introduce the problem or contradiction.", "write": "The complication that breaks the assumption."},
+        {"name": "therefore", "share": 0.33, "purpose": "Resolve with the consequence or answer.", "write": "What follows: the answer, the fix, the new understanding."},
+        {"name": "button", "share": 0.05, "purpose": "Land it.", "write": "One memorable closing line."}
+      ]
+    },
+    {
+      "id": "pas", "stf": "STF-02", "name": "Problem–Agitate–Solve",
+      "goals": ["educate", "convert"], "lengths": [15, 30, 45, 60],
+      "beats": [
+        {"name": "problem", "share": 0.15, "purpose": "Name the viewer's problem in their words.", "write": "The pain point, specific and recognisable (first 3 s)."},
+        {"name": "agitate", "share": 0.25, "purpose": "Show why it matters / what it costs.", "write": "The consequence, made concrete."},
+        {"name": "solve", "share": 0.5, "purpose": "Show the fix step by step.", "write": "The solution, demonstrated, with proof."},
+        {"name": "button", "share": 0.1, "purpose": "Close with the result or a low-friction next step.", "write": "The result line or a soft CTA."}
+      ]
+    },
+    {
+      "id": "myth-truth-proof", "stf": "STF-11", "name": "Myth–Truth–Proof",
+      "goals": ["explain", "educate", "reach"], "lengths": [15, 30, 45],
+      "beats": [
+        {"name": "myth", "share": 0.15, "purpose": "State the common belief (truthfully attributed).", "write": "The belief most viewers hold, stated plainly."},
+        {"name": "truth", "share": 0.2, "purpose": "Contradict it.", "write": "What is actually true, in one sentence."},
+        {"name": "proof", "share": 0.5, "purpose": "Show the evidence.", "write": "The demonstration, source or test that proves it."},
+        {"name": "so-what", "share": 0.15, "purpose": "Why it matters to the viewer.", "write": "What the viewer should do or think differently."}
+      ]
+    },
+    {
+      "id": "tutorial-promise", "stf": "STF-23", "name": "Tutorial with a Promise",
+      "goals": ["educate", "convert"], "lengths": [15, 30, 45, 60, 90],
+      "beats": [
+        {"name": "promise", "share": 0.1, "purpose": "Show the finished result and promise the method.", "write": "The end result on screen + 'here's how in N steps'."},
+        {"name": "step-1", "share": 0.25, "purpose": "First step, shown.", "write": "Step 1, one action, shown close-up."},
+        {"name": "step-2", "share": 0.25, "purpose": "Second step; flag the common mistake.", "write": "Step 2 and the mistake most people make."},
+        {"name": "step-3", "share": 0.25, "purpose": "Final step.", "write": "Step 3, the finishing move."},
+        {"name": "result", "share": 0.15, "purpose": "Return to the result; prove it works.", "write": "The finished result again, with a quick proof."}
+      ]
+    },
+    {
+      "id": "countdown", "stf": "STF-10", "name": "Countdown with Escalating Value",
+      "goals": ["educate", "entertain", "reach"], "lengths": [30, 45, 60, 90],
+      "beats": [
+        {"name": "hook", "share": 0.1, "purpose": "Promise the list and tease the best item.", "write": "'N things about X; the last one changes ...'"},
+        {"name": "item-3", "share": 0.22, "purpose": "Good item.", "write": "Item 3: interesting, quick."},
+        {"name": "item-2", "share": 0.25, "purpose": "Better item; renew the tease.", "write": "Item 2 + 'but number 1 ...'"},
+        {"name": "item-1", "share": 0.35, "purpose": "Best item; the payoff.", "write": "Item 1: the most surprising or useful."},
+        {"name": "button", "share": 0.08, "purpose": "End fast.", "write": "One-line wrap or loop."}
+      ]
+    },
+    {
+      "id": "challenge", "stf": "STF-12", "name": "Challenge",
+      "goals": ["entertain", "reach"], "lengths": [30, 45, 60, 90, 180],
+      "beats": [
+        {"name": "stakes", "share": 0.1, "purpose": "State the challenge and what's at stake.", "write": "The challenge, the constraint and the stakes in one line."},
+        {"name": "attempt", "share": 0.3, "purpose": "Start trying; show progress.", "write": "The first attempt and early progress."},
+        {"name": "obstacle", "share": 0.3, "purpose": "Something goes wrong; tension peaks.", "write": "The setback that makes failure possible."},
+        {"name": "result", "share": 0.25, "purpose": "Reveal the outcome honestly.", "write": "Success or failure, shown, with the number."},
+        {"name": "button", "share": 0.05, "purpose": "Reflection or next challenge tease.", "write": "One line of reflection or the next challenge."}
+      ]
+    },
+    {
+      "id": "experiment", "stf": "STF-13", "name": "Experiment",
+      "goals": ["explain", "entertain"], "lengths": [30, 45, 60, 90],
+      "beats": [
+        {"name": "question", "share": 0.1, "purpose": "Pose the question the test answers.", "write": "'What happens if ...?'"},
+        {"name": "hypothesis", "share": 0.12, "purpose": "Invite a guess.", "write": "What most people (or you) expect."},
+        {"name": "test", "share": 0.4, "purpose": "Run it; show the process fairly.", "write": "The setup and the test, with any controls."},
+        {"name": "result", "share": 0.25, "purpose": "Show the result.", "write": "The measured result, honestly."},
+        {"name": "so-what", "share": 0.13, "purpose": "Explain why and why it matters.", "write": "The explanation and the takeaway."}
+      ]
+    },
+    {
+      "id": "transformation", "stf": "STF-14", "name": "Transformation",
+      "goals": ["entertain", "inspire", "convert"], "lengths": [15, 30, 45, 60, 90],
+      "beats": [
+        {"name": "before", "share": 0.15, "purpose": "Show the starting state honestly (or flash the after first).", "write": "The 'before' in one striking image."},
+        {"name": "process", "share": 0.5, "purpose": "Show the work, compressed; one struggle.", "write": "Key steps and one moment of difficulty."},
+        {"name": "reveal", "share": 0.3, "purpose": "The 'after' reveal.", "write": "The finished result, shown with contrast to the before."},
+        {"name": "button", "share": 0.05, "purpose": "Cost, time or lesson.", "write": "How long it took / what it cost / the lesson."}
+      ]
+    },
+    {
+      "id": "mystery-box", "stf": "STF-09", "name": "Mystery Box",
+      "goals": ["entertain", "reach"], "lengths": [30, 45, 60, 90, 180],
+      "beats": [
+        {"name": "mystery", "share": 0.12, "purpose": "Present the unexplained thing.", "write": "The strange fact or event, stated precisely."},
+        {"name": "clue-1", "share": 0.22, "purpose": "First clue; rule out the obvious answer.", "write": "The first clue and why the obvious guess is wrong."},
+        {"name": "clue-2", "share": 0.26, "purpose": "Deeper clue; raise the stakes.", "write": "A second clue that points toward the answer."},
+        {"name": "reveal", "share": 0.32, "purpose": "Reveal the explanation.", "write": "The answer, clearly, with evidence."},
+        {"name": "button", "share": 0.08, "purpose": "What it means now.", "write": "The implication or an open question that is honest."}
+      ]
+    },
+    {
+      "id": "in-medias-res", "stf": "STF-08", "name": "In Medias Res",
+      "goals": ["entertain", "story"], "lengths": [30, 45, 60, 90],
+      "beats": [
+        {"name": "peak-moment", "share": 0.12, "purpose": "Open at the most dramatic moment.", "write": "The climactic moment, shown mid-action."},
+        {"name": "rewind", "share": 0.2, "purpose": "Jump back to how it started.", "write": "'Three hours earlier ...' — the minimal setup."},
+        {"name": "build", "share": 0.38, "purpose": "Escalate back toward the opening moment.", "write": "The events that led there, each raising the stakes."},
+        {"name": "resolution", "share": 0.25, "purpose": "Pass the opening moment and resolve.", "write": "What happened after the opening moment."},
+        {"name": "button", "share": 0.05, "purpose": "Meaning or punchline.", "write": "One closing line."}
+      ]
+    },
+    {
+      "id": "but-therefore-chain", "stf": "STF-28", "name": "But–Therefore Chain",
+      "goals": ["story", "entertain"], "lengths": [30, 45, 60, 90, 180],
+      "beats": [
+        {"name": "want", "share": 0.12, "purpose": "Character and what they want.", "write": "Who wants what, in one line."},
+        {"name": "but-1", "share": 0.22, "purpose": "First obstacle.", "write": "'But ...' the first problem."},
+        {"name": "therefore-1", "share": 0.22, "purpose": "Response that causes the next problem.", "write": "'So ...' what they did."},
+        {"name": "but-2", "share": 0.22, "purpose": "Bigger obstacle.", "write": "'But ...' the bigger problem."},
+        {"name": "resolution", "share": 0.22, "purpose": "Final 'therefore': the outcome.", "write": "How it ended and what changed."}
+      ]
+    },
+    {
+      "id": "setup-misdirect-punch", "stf": "STF-18", "name": "Setup–Misdirect–Punch",
+      "goals": ["entertain", "comedy"], "lengths": [10, 15, 30],
+      "beats": [
+        {"name": "setup", "share": 0.3, "purpose": "Establish the normal and the expectation.", "write": "The situation and the expectation it creates."},
+        {"name": "misdirect", "share": 0.3, "purpose": "Lead the viewer toward the obvious outcome.", "write": "The beat that strengthens the wrong expectation."},
+        {"name": "punch", "share": 0.3, "purpose": "Break the expectation.", "write": "The unexpected but logical turn."},
+        {"name": "tag", "share": 0.1, "purpose": "A second, smaller laugh.", "write": "A tag or reaction shot."}
+      ]
+    },
+    {
+      "id": "versus", "stf": "STF-21", "name": "Versus / Comparison",
+      "goals": ["educate", "convert", "entertain"], "lengths": [30, 45, 60, 90],
+      "beats": [
+        {"name": "matchup", "share": 0.12, "purpose": "State the matchup and the criterion.", "write": "'A vs B: which one actually ...?'"},
+        {"name": "round-1", "share": 0.25, "purpose": "First comparison.", "write": "Criterion 1, shown side by side."},
+        {"name": "round-2", "share": 0.25, "purpose": "Second comparison; surprise.", "write": "Criterion 2, where the expected winner loses."},
+        {"name": "verdict", "share": 0.3, "purpose": "Verdict with nuance.", "write": "The winner, and who should pick the other one."},
+        {"name": "button", "share": 0.08, "purpose": "Invite the viewer's pick.", "write": "A genuine question or a one-line wrap."}
+      ]
+    },
+    {
+      "id": "news-explainer", "stf": "STF-24", "name": "News Explainer",
+      "goals": ["explain", "news"], "lengths": [30, 45, 60, 90],
+      "beats": [
+        {"name": "what", "share": 0.15, "purpose": "What happened, in one verified sentence.", "write": "The news, stated plainly, with date and source."},
+        {"name": "context", "share": 0.25, "purpose": "Minimum background.", "write": "Why this happened / the one fact needed."},
+        {"name": "why-it-matters", "share": 0.35, "purpose": "Consequences for the viewer.", "write": "What changes for the audience."},
+        {"name": "whats-next", "share": 0.2, "purpose": "What to watch for.", "write": "The next date, decision or open question."},
+        {"name": "source", "share": 0.05, "purpose": "Show sources.", "write": "Where the facts come from."}
+      ]
+    },
+    {
+      "id": "mini-doc", "stf": "STF-15", "name": "Mini-Doc",
+      "goals": ["story", "explain"], "lengths": [60, 90, 180],
+      "beats": [
+        {"name": "cold-open", "share": 0.08, "purpose": "The most compelling moment or question.", "write": "The striking moment that raises the central question."},
+        {"name": "world", "share": 0.12, "purpose": "Place, person, era.", "write": "Where and who, quickly, with an image."},
+        {"name": "inciting", "share": 0.15, "purpose": "What changed.", "write": "The event that started the story."},
+        {"name": "complication", "share": 0.25, "purpose": "Escalating problems; midpoint turn.", "write": "What went wrong, and the midpoint surprise."},
+        {"name": "climax", "share": 0.25, "purpose": "Decisive moment.", "write": "The turning point and its outcome."},
+        {"name": "meaning", "share": 0.15, "purpose": "Why it matters now.", "write": "What it means today; the lingering image."}
+      ]
+    },
+    {
+      "id": "loop", "stf": "STF-20", "name": "Loop Structure",
+      "goals": ["entertain", "reach"], "lengths": [10, 15, 30],
+      "beats": [
+        {"name": "start-mid-sentence", "share": 0.2, "purpose": "Begin with the second half of the final sentence.", "write": "An opening that only fully makes sense after the ending."},
+        {"name": "body", "share": 0.6, "purpose": "Deliver the content.", "write": "The core content, tight."},
+        {"name": "lead-in", "share": 0.2, "purpose": "End with words that flow into the opening.", "write": "A closing line that runs straight into the first frame."}
+      ]
+    }
+  ],
+  "goal_aliases": {
+    "reach": ["reach", "entertain"],
+    "education": ["educate", "explain"],
+    "community": ["story", "entertain"],
+    "conversion": ["convert", "educate"],
+    "entertainment": ["entertain", "comedy", "story"],
+    "balanced": ["explain", "entertain", "educate"]
+  }
+}
