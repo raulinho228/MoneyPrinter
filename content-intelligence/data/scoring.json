@@ -1,0 +1,319 @@
+{
+  "_about": "Video quality scoring model. Weights and caps are judgment calls [H], documented in frameworks/video-scoring.md; tune them with real results (experiments/). A score never predicts or guarantees views.",
+  "version": "1.0.0",
+  "scale": [1, 10],
+  "criteria": [
+    {
+      "id": "first_frame",
+      "name": "First-frame appeal",
+      "weight": 7,
+      "critical": true,
+      "question": "If the video were paused on frame 1 in a fast-scrolling feed, would the target viewer stop? Is the subject instantly readable on a phone?",
+      "anchors": {
+        "1": "Black, blurry, logo, or empty frame; nothing to look at.",
+        "4": "A subject is visible but generic (talking head in a plain room, stock establishing shot).",
+        "7": "A clear, high-contrast subject with a visible hint of the topic or an unusual element.",
+        "10": "An image that poses a question on its own: unexpected object, action mid-motion, a face reacting, a striking result, readable in under half a second."
+      },
+      "improve": [
+        "Start on the most interesting image in the video, not the setup.",
+        "Put a face, hands in motion, or the result on screen in frame 1.",
+        "Remove logos, intros and fades before the first frame.",
+        "Check legibility at thumbnail size: one subject, high contrast, no clutter."
+      ]
+    },
+    {
+      "id": "hook",
+      "name": "Hook strength",
+      "weight": 11,
+      "critical": true,
+      "question": "Do the first 1-3 seconds (picture, words, text, sound together) create a reason to keep watching for this audience?",
+      "anchors": {
+        "1": "Greeting, throat-clearing, or context first ('Hey guys, today...').",
+        "4": "States the topic but no tension, promise or surprise.",
+        "7": "A clear promise or question with some specificity; picture and words agree.",
+        "10": "Specific, surprising and relevant; opens a gap the viewer needs closed; every modality says the same thing within the first second."
+      },
+      "improve": [
+        "Cut everything before the first interesting sentence.",
+        "Make the promise specific: numbers, names, concrete objects.",
+        "Align frame 1, first spoken line and on-screen text on one idea.",
+        "Draft 10 hooks from different families and test the best two."
+      ]
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "weight": 8,
+      "critical": true,
+      "question": "Can a first-time viewer understand what this is about and follow every step without rewinding?",
+      "anchors": {
+        "1": "Confusing premise; jargon; viewer can't tell what the video is about.",
+        "4": "Main idea is findable but buried under detail or jumps.",
+        "7": "One clear idea, mostly plain language, logical order.",
+        "10": "One idea, said simply, shown visually, each step following from the last; nothing needs rewinding."
+      },
+      "improve": [
+        "Reduce the video to one sentence; cut what doesn't serve it.",
+        "Replace jargon with plain words or show it visually.",
+        "Use on-screen text to signal structure (steps, numbers, labels).",
+        "Read the script aloud to someone outside the niche and note where they get lost."
+      ]
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity",
+      "weight": 7,
+      "critical": false,
+      "question": "Is there an open question or anticipated reward that pulls the viewer forward through the middle?",
+      "anchors": {
+        "1": "Everything is given away at once; no reason to keep watching.",
+        "4": "A question exists at the start but is answered too early or forgotten.",
+        "7": "A main open loop plus at least one renewed question in the middle.",
+        "10": "Layered loops: a main question held to the payoff, with micro-questions renewed every few seconds and all of them paid off."
+      },
+      "improve": [
+        "Hold the main answer until the payoff; give partial answers along the way.",
+        "Add a micro-hook at each section turn ('but that's not the strange part').",
+        "Turn a statement into a question the viewer can try to answer.",
+        "Close every loop you open."
+      ]
+    },
+    {
+      "id": "audience_relevance",
+      "name": "Audience relevance",
+      "weight": 9,
+      "critical": true,
+      "question": "Is it obviously for a specific viewer, about something they care about, in their language?",
+      "anchors": {
+        "1": "No clear audience; topic matters to almost no one who will see it.",
+        "4": "Broad topic; the viewer must work out why it matters to them.",
+        "7": "Clear target viewer; their problem, interest or identity is addressed early.",
+        "10": "The target viewer feels 'this is about me' in the first seconds; references, language and stakes are theirs."
+      },
+      "improve": [
+        "Name the viewer or their situation in the first line.",
+        "Use their words (from comments, searches, forums), not industry words.",
+        "Raise personal stakes: what does the viewer gain or avoid?",
+        "Cut references that only insiders or outsiders would get, depending on the target."
+      ]
+    },
+    {
+      "id": "storytelling",
+      "name": "Storytelling",
+      "weight": 6,
+      "critical": false,
+      "question": "Is there a shape (setup, tension, turn, payoff) with cause and effect ('but/therefore'), not a list of 'and then'?",
+      "anchors": {
+        "1": "Disconnected statements; no progression.",
+        "4": "A sequence of points with weak connections ('and... and...').",
+        "7": "A clear arc with a turn; most beats are linked by 'but' or 'therefore'.",
+        "10": "Tight arc with escalation, a turn the viewer didn't see coming, and an ending that recolours the beginning."
+      },
+      "improve": [
+        "Rewrite beat links as 'but' or 'therefore'.",
+        "Add an obstacle or complication before the payoff.",
+        "Escalate: order beats from least to most surprising or valuable.",
+        "Pick a framework from databases/storytelling-frameworks.md that fits the length."
+      ]
+    },
+    {
+      "id": "pacing",
+      "name": "Pacing",
+      "weight": 7,
+      "critical": false,
+      "question": "Does every second earn its place? Is the rhythm varied without being exhausting?",
+      "anchors": {
+        "1": "Long dead stretches, slow speech, repeated points.",
+        "4": "Some sections drag; setup is too long; filler present.",
+        "7": "Tight with a few soft spots; new information or a visual change every few seconds.",
+        "10": "No wasted second; rhythm varies on purpose (fast, then a pause before the reveal); density matched to the audience."
+      },
+      "improve": [
+        "Cut filler words, repeated sentences and long setups.",
+        "Add a visual change (cut, angle, B-roll, text) where a stretch runs long without one.",
+        "Use a deliberate pause or slowdown before the key reveal.",
+        "Run `python -m shortform_intel retention` and fix the flagged dead zones."
+      ]
+    },
+    {
+      "id": "retention",
+      "name": "Retention potential",
+      "weight": 8,
+      "critical": false,
+      "question": "Taking hook, loops, pacing and payoff together, how likely is the viewer to watch to the end and rewatch?",
+      "anchors": {
+        "1": "Likely abandoned in the first seconds.",
+        "4": "Likely to lose most viewers before the midpoint.",
+        "7": "Likely to hold most viewers who pass the hook to the payoff.",
+        "10": "Built so stopping feels like missing the point; ending invites a rewatch or a loop."
+      },
+      "improve": [
+        "Remove anything after the payoff that isn't needed.",
+        "Make the ending connect back to the opening (loop) where it fits.",
+        "Place the strongest beat late but signal early that it's coming.",
+        "Shorten: choose the shortest length that tells the whole story."
+      ]
+    },
+    {
+      "id": "visual_interest",
+      "name": "Visual interest",
+      "weight": 5,
+      "critical": false,
+      "question": "Is there something worth looking at throughout, and does the picture carry meaning (not just decoration)?",
+      "anchors": {
+        "1": "Static, dark or irrelevant visuals.",
+        "4": "Watchable but repetitive; visuals illustrate loosely.",
+        "7": "Varied shots that show what is being said; good light and framing.",
+        "10": "Visuals tell the story on their own (works with sound off); striking, purposeful, varied."
+      },
+      "improve": [
+        "Show, don't tell: replace abstract lines with a demonstration.",
+        "Vary shot size and angle every few seconds where the content allows.",
+        "Fix light and framing for 9:16; keep key content out of UI zones.",
+        "Make sure it still makes sense with sound off."
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "Audio quality",
+      "weight": 4,
+      "critical": false,
+      "question": "Is speech clear and consistent? Do music and sound effects support the content without masking speech?",
+      "anchors": {
+        "1": "Unintelligible voice, clipping, loud music over speech.",
+        "4": "Understandable but echoey, uneven or noisy.",
+        "7": "Clear voice, balanced music, few distractions.",
+        "10": "Clean, close voice; music and SFX timed to the edit and used for emphasis; consistent loudness."
+      },
+      "improve": [
+        "Record closer to the mic in a soft room; remove noise.",
+        "Duck music under speech.",
+        "Use SFX to mark reveals and transitions, sparingly.",
+        "Normalise loudness so it matches other videos in the feed."
+      ]
+    },
+    {
+      "id": "emotion",
+      "name": "Emotional impact",
+      "weight": 5,
+      "critical": false,
+      "question": "Does the viewer feel something (awe, amusement, surprise, tension, warmth, outrage at a real injustice) and does it change during the video?",
+      "anchors": {
+        "1": "Flat; no feeling.",
+        "4": "Mild interest only.",
+        "7": "A clear emotion that fits the content.",
+        "10": "A strong, earned emotion with a shift (tension to relief, doubt to awe) that the viewer wants to share."
+      },
+      "improve": [
+        "Put a person and their stakes at the centre.",
+        "Build contrast: before/after, expectation/reality.",
+        "Use music and pauses to land the emotional beat.",
+        "Earn the emotion with specifics rather than telling the viewer how to feel."
+      ]
+    },
+    {
+      "id": "payoff",
+      "name": "Payoff",
+      "weight": 8,
+      "critical": true,
+      "question": "Does the video deliver what the hook promised, at least as well as expected, and at the right moment?",
+      "anchors": {
+        "1": "The hook's promise is never delivered (bait).",
+        "4": "Delivered but weaker than promised, or buried.",
+        "7": "Delivered clearly, roughly as promised.",
+        "10": "Over-delivers: the answer is surprising, useful or satisfying, and lands cleanly."
+      },
+      "improve": [
+        "Write the payoff first, then the hook that promises exactly it.",
+        "Make the payoff visual and unmistakable.",
+        "Don't trail after the payoff; end within a second or two.",
+        "If the payoff is weak, lower the hook's promise or change the topic."
+      ]
+    },
+    {
+      "id": "shareability",
+      "name": "Shareability",
+      "weight": 6,
+      "critical": false,
+      "question": "Is there a reason to send this to someone specific (useful, funny, identity-signalling, conversation-starting) or save it?",
+      "anchors": {
+        "1": "No reason to share or save.",
+        "4": "Mildly interesting; nothing anyone would send.",
+        "7": "Useful or funny enough that some viewers would send or save it.",
+        "10": "Viewers immediately think of a person to send it to, or need to save it for later."
+      },
+      "improve": [
+        "Add practical value worth saving (a step list, a number, a template).",
+        "Make it about a shared experience the viewer can tag a friend in.",
+        "Give the viewer something to say when they share it (a clear, quotable takeaway).",
+        "Prefer high-arousal emotions (awe, amusement) over low-arousal ones."
+      ]
+    },
+    {
+      "id": "originality",
+      "name": "Originality",
+      "weight": 5,
+      "critical": false,
+      "gate": 3,
+      "question": "Is this a new idea, angle, footage or execution, rather than a repost, a template copied without added value, or mass-produced content?",
+      "anchors": {
+        "1": "Reposted or lightly edited someone else's content; mass-produced template.",
+        "4": "Familiar angle and execution; little added value.",
+        "7": "A fresh angle or execution on a known topic; own footage or substantial added value.",
+        "10": "An idea or execution viewers haven't seen; clearly the creator's own."
+      },
+      "improve": [
+        "Add your own footage, voice, testing, opinion or experience.",
+        "Find the angle no competitor has taken (see frameworks/content-research.md).",
+        "Avoid reposting watermarked or other creators' content.",
+        "Check platform originality and inauthentic-content rules before mass-producing."
+      ]
+    },
+    {
+      "id": "platform_fit",
+      "name": "Platform suitability",
+      "weight": 4,
+      "critical": false,
+      "question": "Does the version fit the platform's specs, culture, length norms, text-safe zones, audio options and policies?",
+      "anchors": {
+        "1": "Wrong aspect ratio, too long, watermark from another app, or policy risk.",
+        "4": "Technically fine but culturally off for the platform.",
+        "7": "Fits specs and norms; native features used where helpful.",
+        "10": "Built natively for the platform: length, text placement, audio, caption and features all tuned."
+      },
+      "improve": [
+        "Run `python -m shortform_intel platform` and fix every failure.",
+        "Remove other platforms' watermarks; export clean masters.",
+        "Adapt length, caption and on-screen text per frameworks/platform-adaptation.md.",
+        "Use platform-native features (sounds, search keywords, links) where they help."
+      ]
+    }
+  ],
+  "profiles": {
+    "_about": "Weight multipliers by objective. 1.0 = default weight. Applied before normalising weights to 100.",
+    "balanced": {},
+    "reach": {"first_frame": 1.2, "hook": 1.2, "shareability": 1.3, "storytelling": 0.8, "audio": 0.8},
+    "education": {"clarity": 1.4, "payoff": 1.2, "shareability": 1.1, "emotion": 0.7, "first_frame": 0.9},
+    "community": {"audience_relevance": 1.3, "emotion": 1.3, "storytelling": 1.2, "shareability": 0.9},
+    "conversion": {"audience_relevance": 1.4, "clarity": 1.3, "payoff": 1.2, "curiosity": 0.8, "shareability": 0.8},
+    "entertainment": {"emotion": 1.4, "storytelling": 1.3, "retention": 1.2, "clarity": 0.8}
+  },
+  "rules": {
+    "_about": "Anti-masking rules: a strong criterion cannot hide a serious weakness.",
+    "blend_arithmetic": 0.5,
+    "blend_geometric": 0.5,
+    "critical_cap_offset": 2.5,
+    "any_cap_offset": 4.0,
+    "red_flag_below": 5,
+    "improvement_target": 8,
+    "tie_margin": 0.5,
+    "bands": [
+      {"min": 8.5, "label": "Exceptional concept: produce and test"},
+      {"min": 7.5, "label": "Strong: produce after the listed fixes"},
+      {"min": 6.0, "label": "Promising: fix the flagged weaknesses first"},
+      {"min": 4.5, "label": "Weak: rework the concept or hook"},
+      {"min": 0.0, "label": "Do not produce in this form"}
+    ]
+  }
+}
