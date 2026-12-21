@@ -1,0 +1,19 @@
+PLATFORM FIT AND ADAPTATION
+========================================================================
+
+TikTok  (0 fail, 0 warn) — research/tiktok.md
+  ok   length       42s is within 600s. [spec: reported]
+  ok   aspect       9:16 vertical. [spec: unverified]
+  ok   caption      Caption 105/2200 characters. [spec: reported]
+  ok   hashtags     3 hashtags. [spec: unverified]
+  ok   safe-zone    'hook text' is inside the approximate safe zone.
+  Length: Use the shortest length that completes the idea; go over 60 s only when the content needs it or when targeting Creator Rewards eligibility (which requires >60 s).
+  Adapt:
+    - Open on the action or claim in frame 1; TikTok viewers swipe fast.
+    - Keep key text out of the bottom ~20% and right ~15% (caption and buttons).
+    - Put searchable keywords in the caption, on-screen text and the first spoken line.
+    - Use a native or trending sound only if it fits; for business accounts use the Commercial Music Library.
+    - If monetising through Creator Rewards, the video must be over 1 minute: only extend if the content earns the time.
+    - Remove watermarks from other apps; export a clean master.
+
+Specs marked 'reported' or 'unverified' are planning defaults: re-check them before publishing.

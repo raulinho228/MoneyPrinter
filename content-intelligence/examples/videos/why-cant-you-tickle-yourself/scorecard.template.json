@@ -1,0 +1,66 @@
+{
+  "title": "Why you can't tickle yourself",
+  "objective": "education",
+  "scores": {
+    "first_frame": {
+      "score": null,
+      "why": "If the video were paused on frame 1 in a fast-scrolling feed, would the target viewer stop? Is the subject instantly readable on a phone?"
+    },
+    "hook": {
+      "score": null,
+      "why": "Do the first 1-3 seconds (picture, words, text, sound together) create a reason to keep watching for this audience?"
+    },
+    "clarity": {
+      "score": null,
+      "why": "Can a first-time viewer understand what this is about and follow every step without rewinding?"
+    },
+    "curiosity": {
+      "score": null,
+      "why": "Is there an open question or anticipated reward that pulls the viewer forward through the middle?"
+    },
+    "audience_relevance": {
+      "score": null,
+      "why": "Is it obviously for a specific viewer, about something they care about, in their language?"
+    },
+    "storytelling": {
+      "score": null,
+      "why": "Is there a shape (setup, tension, turn, payoff) with cause and effect ('but/therefore'), not a list of 'and then'?"
+    },
+    "pacing": {
+      "score": null,
+      "why": "Does every second earn its place? Is the rhythm varied without being exhausting?"
+    },
+    "retention": {
+      "score": null,
+      "why": "Taking hook, loops, pacing and payoff together, how likely is the viewer to watch to the end and rewatch?"
+    },
+    "visual_interest": {
+      "score": null,
+      "why": "Is there something worth looking at throughout, and does the picture carry meaning (not just decoration)?"
+    },
+    "audio": {
+      "score": null,
+      "why": "Is speech clear and consistent? Do music and sound effects support the content without masking speech?"
+    },
+    "emotion": {
+      "score": null,
+      "why": "Does the viewer feel something (awe, amusement, surprise, tension, warmth, outrage at a real injustice) and does it change during the video?"
+    },
+    "payoff": {
+      "score": null,
+      "why": "Does the video deliver what the hook promised, at least as well as expected, and at the right moment?"
+    },
+    "shareability": {
+      "score": null,
+      "why": "Is there a reason to send this to someone specific (useful, funny, identity-signalling, conversation-starting) or save it?"
+    },
+    "originality": {
+      "score": null,
+      "why": "Is this a new idea, angle, footage or execution, rather than a repost, a template copied without added value, or mass-produced content?"
+    },
+    "platform_fit": {
+      "score": null,
+      "why": "Does the version fit the platform's specs, culture, length norms, text-safe zones, audio options and policies?"
+    }
+  }
+}

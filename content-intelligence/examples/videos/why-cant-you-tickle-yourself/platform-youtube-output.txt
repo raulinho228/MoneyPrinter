@@ -1,0 +1,18 @@
+PLATFORM FIT AND ADAPTATION
+========================================================================
+
+YouTube Shorts  (0 fail, 0 warn) — research/youtube-shorts.md
+  ok   length       42s is within 180s.
+  ok   aspect       9:16 vertical.
+  ok   title        Title 49/100 characters.
+  ok   hashtags     3 hashtags.
+  ok   safe-zone    'hook text' is inside the approximate safe zone.
+  Length: Up to 3 minutes is allowed; shorter is safer for completion and loops. Avoid claimed music in Shorts over 60 s.
+  Adapt:
+    - Write a real title: it is searchable and shown on the Shorts shelf.
+    - Link a related long-form video when there is one.
+    - Check 'viewed vs swiped away' after posting: it measures the hook.
+    - Avoid Content ID-claimed music in Shorts over 60 s.
+    - Add own narration, analysis or footage when using stock or AI material (inauthentic content policy).
+
+Specs marked 'reported' or 'unverified' are planning defaults: re-check them before publishing.

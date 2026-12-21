@@ -1,0 +1,17 @@
+title: Why you can't tickle yourself
+objective: reach
+first_frame: 8  # POV hand reaching for your own ribs: instantly readable, self-relevant, motion in frame 1
+hook: 8  # a dare the viewer can do right now + "robot" adds a second, specific gap
+clarity: 8  # one mechanism (prediction cancels the feeling), shown with one animation
+curiosity: 8  # two loops (why / robot) held to 31-36 s
+audience_relevance: 8  # everyone has tried it; the viewer is literally doing it
+storytelling: 7  # and-but-therefore; the robot experiment is the turn
+pacing: 7  # cut every ~3.8 s; 2.6 words/s; could trim 2-3 s in the "and" beat
+retention: 8  # payoff late, ending echoes the opening, short tail
+visual_interest: 7  # robot/lab shots need a good prop or clean animation
+audio: 6  # depends on recording; plan a tick SFX on the reveal
+emotion: 6  # playful surprise, light
+payoff: 8  # surprising experimental result + memorable one-line answer
+shareability: 8  # final line invites sending it to "that" friend; people test it on each other
+originality: 6  # topic is known; the robot-delay angle and POV dare are less common
+platform_fit: 8  # 42 s, 9:16, text in safe zones, no licensed music needed

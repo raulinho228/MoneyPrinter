@@ -1,0 +1,715 @@
+{
+  "brief": {
+    "idea": "Why you can't tickle yourself",
+    "category": "science",
+    "audience": "curious teens and adults who like quick science they can try",
+    "platforms": [
+      "youtube-shorts",
+      "tiktok"
+    ],
+    "length_s": 45,
+    "objective": "education",
+    "notes": ""
+  },
+  "audience": {
+    "who": "curious teens and adults who like quick science they can try",
+    "questions_to_answer": [
+      "What does curious teens and adults who like quick science they can try already believe or know about Why you can't tickle yourself?",
+      "What do they want from it: to learn, to laugh, to feel something, to decide, to belong?",
+      "Which words do they use for it? (Check comments, search suggestions, forums.)",
+      "What would make them send it to someone? Who would they send it to?",
+      "What would make them scroll away in the first second?"
+    ],
+    "category_motivation": "Default objective for science: education (see databases/category-playbooks.md).",
+    "method": "research/audience-research.md"
+  },
+  "research_checklist": [
+    "List every factual claim the video will make about 'Why you can't tickle yourself' and find a primary source for each.",
+    "Mark any number, date or quote you cannot source: cut it or say it is uncertain.",
+    "Search the topic on each target platform: note the top 5 videos, their hooks and what they miss (templates/competitor-analysis.md).",
+    "Find the one detail competitors leave out: that is your angle (frameworks/content-research.md).",
+    "Collect the visuals you need (own footage first; licensed stock; archive with rights).",
+    "Category risk: Overstating single studies; unsafe experiments."
+  ],
+  "angles": [
+    {
+      "id": "hidden-why",
+      "name": "The hidden why",
+      "pitch": "Explain the surprising reason behind something about why you can't tickle yourself that curious teens and adults who like quick science they can try sees but never questions.",
+      "frameworks": [
+        "abt",
+        "mystery-box"
+      ],
+      "families": [
+        "curiosity",
+        "question"
+      ],
+      "goals": [
+        "explain",
+        "educate",
+        "reach"
+      ],
+      "categories": [
+        "education",
+        "science",
+        "facts-trivia",
+        "history",
+        "technology"
+      ],
+      "fit": 4.0
+    },
+    {
+      "id": "myth",
+      "name": "Myth vs truth",
+      "pitch": "Take the most common belief about why you can't tickle yourself and show, with proof, what is actually true.",
+      "frameworks": [
+        "myth-truth-proof"
+      ],
+      "families": [
+        "contrarian",
+        "authority"
+      ],
+      "goals": [
+        "explain",
+        "educate",
+        "reach"
+      ],
+      "categories": [
+        "education",
+        "science",
+        "business",
+        "technology",
+        "motivation"
+      ],
+      "fit": 4.0
+    },
+    {
+      "id": "test",
+      "name": "I tested it",
+      "pitch": "Run a fair test of a claim about why you can't tickle yourself and show the real result.",
+      "frameworks": [
+        "experiment",
+        "challenge"
+      ],
+      "families": [
+        "question",
+        "challenge",
+        "results"
+      ],
+      "goals": [
+        "entertain",
+        "explain"
+      ],
+      "categories": [
+        "experiments",
+        "reviews",
+        "science",
+        "product-demo",
+        "technology"
+      ],
+      "fit": 3.0
+    },
+    {
+      "id": "scale",
+      "name": "Make the number real",
+      "pitch": "Take a number in why you can't tickle yourself that is too big or small to feel, and make it visible.",
+      "frameworks": [
+        "hook-escalation-payoff",
+        "countdown"
+      ],
+      "families": [
+        "visual",
+        "curiosity"
+      ],
+      "goals": [
+        "explain",
+        "reach"
+      ],
+      "categories": [
+        "science",
+        "facts-trivia",
+        "education",
+        "news"
+      ],
+      "fit": 3.0
+    },
+    {
+      "id": "what-if",
+      "name": "What would happen if",
+      "pitch": "Follow a vivid hypothetical about why you can't tickle yourself to its surprising conclusion.",
+      "frameworks": [
+        "experiment",
+        "hook-escalation-payoff"
+      ],
+      "families": [
+        "question",
+        "curiosity"
+      ],
+      "goals": [
+        "explain",
+        "entertain"
+      ],
+      "categories": [
+        "science",
+        "facts-trivia",
+        "fiction",
+        "education"
+      ],
+      "fit": 3.0
+    },
+    {
+      "id": "mistake",
+      "name": "The costly mistake",
+      "pitch": "Show the mistake curious teens and adults who like quick science they can try makes with why you can't tickle yourself, what it costs, and the fix.",
+      "frameworks": [
+        "pas",
+        "tutorial-promise"
+      ],
+      "families": [
+        "educational",
+        "contrarian"
+      ],
+      "goals": [
+        "educate",
+        "convert"
+      ],
+      "categories": [
+        "tutorials",
+        "business",
+        "technology",
+        "product-demo"
+      ],
+      "fit": 1.0
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Concept A: The hidden why",
+      "angle": "hidden-why",
+      "premise": "Explain the surprising reason behind something about why you can't tickle yourself that curious teens and adults who like quick science they can try sees but never questions.",
+      "format": "experiment",
+      "framework": "And–But–Therefore",
+      "framework_id": "abt",
+      "hook_families": [
+        "curiosity",
+        "question"
+      ],
+      "payoff": "[WRITE: the specific answer/result the viewer gets — decide this before the hook]",
+      "why_it_could_work": "[H] fits the category's default objective and hook families; check against the audience questions in step 1.",
+      "risk": "Weak if the payoff is not genuinely surprising or useful for this audience."
+    },
+    {
+      "name": "Concept B: Myth vs truth",
+      "angle": "myth",
+      "premise": "Take the most common belief about why you can't tickle yourself and show, with proof, what is actually true.",
+      "format": "B-roll explainer",
+      "framework": "Myth–Truth–Proof",
+      "framework_id": "myth-truth-proof",
+      "hook_families": [
+        "contrarian",
+        "authority"
+      ],
+      "payoff": "[WRITE: the specific answer/result the viewer gets — decide this before the hook]",
+      "why_it_could_work": "[H] fits the category's default objective and hook families; check against the audience questions in step 1.",
+      "risk": "Weak if the payoff is not genuinely surprising or useful for this audience."
+    },
+    {
+      "name": "Concept C: I tested it",
+      "angle": "test",
+      "premise": "Run a fair test of a claim about why you can't tickle yourself and show the real result.",
+      "format": "animation",
+      "framework": "Experiment",
+      "framework_id": "experiment",
+      "hook_families": [
+        "question",
+        "challenge",
+        "results"
+      ],
+      "payoff": "[WRITE: the specific answer/result the viewer gets — decide this before the hook]",
+      "why_it_could_work": "[H] fits the category's default objective and hook families; check against the audience questions in step 1.",
+      "risk": "Weak if the payoff is not genuinely surprising or useful for this audience."
+    }
+  ],
+  "chosen_concept": {
+    "name": "Concept A: The hidden why",
+    "angle": "hidden-why",
+    "premise": "Explain the surprising reason behind something about why you can't tickle yourself that curious teens and adults who like quick science they can try sees but never questions.",
+    "format": "experiment",
+    "framework": "And–But–Therefore",
+    "framework_id": "abt",
+    "hook_families": [
+      "curiosity",
+      "question"
+    ],
+    "payoff": "[WRITE: the specific answer/result the viewer gets — decide this before the hook]",
+    "why_it_could_work": "[H] fits the category's default objective and hook families; check against the audience questions in step 1.",
+    "risk": "Weak if the payoff is not genuinely surprising or useful for this audience."
+  },
+  "hooks": [
+    {
+      "id": "CUR-001",
+      "name": "The Withheld Reason",
+      "family": "curiosity",
+      "fit": 7.3,
+      "draft": "[SURPRISING BUT TRUE FACT]. The reason [HINT THAT POINTS AT THE DOMAIN OF THE CAUSE WITHOUT GIVING IT].",
+      "open_slots": [
+        "SURPRISING BUT TRUE FACT",
+        "HINT THAT POINTS AT THE DOMAIN OF THE CAUSE WITHOUT GIVING IT"
+      ],
+      "model_example": "Every passenger-plane window has rounded corners. The reason was learned the hard way in 1954.",
+      "first_frame": "Close-up from a passenger seat of an oval aircraft window, the curved corner of the frame filling the left third, clouds outside, on-screen text 'rounded on purpose'.",
+      "payoff_requirement": "State the real reason clearly by about second 10-15 of a 30-second video (by second 6 in an under-15s cut), then add one consequence or extra detail so the reveal is not the end of the value.",
+      "ethics_risk": "medium",
+      "evidence": "M"
+    },
+    {
+      "id": "CON-001",
+      "name": "Stop Doing It",
+      "family": "contrarian",
+      "fit": 7.05,
+      "draft": "Stop [COMMON HABIT]. [THE CONSEQUENCE OR A HINT AT THE BETTER WAY].",
+      "open_slots": [
+        "COMMON HABIT",
+        "THE CONSEQUENCE OR A HINT AT THE BETTER WAY"
+      ],
+      "model_example": "Stop rinsing raw chicken in the sink. It doesn't clean it, it sprays it.",
+      "first_frame": "Hands holding a raw chicken under a running tap, droplets spraying onto a nearby chopping board and a bowl of salad leaves, red on-screen text 'STOP'.",
+      "payoff_requirement": "Show why within 5-10 seconds (the consequence) and give the better method by the end; name the authority behind safety or health corrections.",
+      "ethics_risk": "medium",
+      "evidence": "M"
+    },
+    {
+      "id": "QUE-001",
+      "name": "Countdown Knowledge Quiz",
+      "family": "question",
+      "fit": 7.0,
+      "draft": "[QUESTION ON SCREEN] - [A], [B] or [C]? You have [N] seconds.",
+      "open_slots": [
+        "QUESTION ON SCREEN",
+        "A",
+        "B",
+        "C",
+        "N"
+      ],
+      "model_example": "Which planet has the longest day? A) Jupiter, B) Venus, C) Neptune. Five seconds.",
+      "first_frame": "A question card with three options in bold over a dark starfield, a circular five-second timer already ticking in the corner.",
+      "payoff_requirement": "Reveal the answer exactly as the timer ends, with a one-line explanation; in multi-question videos, keep a visible score.",
+      "ethics_risk": "low",
+      "evidence": "M"
+    },
+    {
+      "id": "QUE-005",
+      "name": "Rhetorical Frustration Question",
+      "family": "question",
+      "fit": 7.0,
+      "draft": "Ever [SPECIFIC, RELATABLE FRUSTRATION]? [IMPLIED CAUSE, FIX OR POINT COMING].",
+      "open_slots": [
+        "SPECIFIC, RELATABLE FRUSTRATION",
+        "IMPLIED CAUSE, FIX OR POINT COMING"
+      ],
+      "model_example": "Ever opened a new jar of peanut butter and found a pool of oil sitting on top?",
+      "first_frame": "A spoon lifting out of a freshly opened jar of natural peanut butter, a glossy layer of oil on the surface.",
+      "payoff_requirement": "Deliver a genuinely useful cause, fix or punchline within 5-10 seconds; the strength of this follow-up is what the hook depends on.",
+      "ethics_risk": "low",
+      "evidence": "M"
+    },
+    {
+      "id": "CUR-013",
+      "name": "The Price Mismatch",
+      "family": "curiosity",
+      "fit": 6.8,
+      "draft": "This [ORDINARY-LOOKING ITEM] costs [SURPRISING PRICE OR PRICE COMPARISON]. [HINT AT WHY].",
+      "open_slots": [
+        "ORDINARY-LOOKING ITEM",
+        "SURPRISING PRICE OR PRICE COMPARISON",
+        "HINT AT WHY"
+      ],
+      "model_example": "This little jar of red threads costs more per gram than silver, and you can grow it in a pot on a balcony.",
+      "first_frame": "A small glass jar of saffron threads on a kitchen scale beside a silver coin, handwritten price tags on masking tape, on-screen text 'more per gram than silver'.",
+      "payoff_requirement": "Explain what drives the price (labour, rarity, process) by mid-video, with the source and date of the price on screen.",
+      "ethics_risk": "medium",
+      "evidence": "O"
+    },
+    {
+      "id": "DEM-007",
+      "name": "Counterintuitive Material Behaviour",
+      "family": "demonstration",
+      "fit": 6.65,
+      "draft": "Watch what [MATERIAL OR OBJECT] does when I [ORDINARY ACTION]: [BEHAVIOUR THAT BREAKS EVERYDAY INTUITION].",
+      "open_slots": [
+        "MATERIAL OR OBJECT",
+        "ORDINARY ACTION",
+        "BEHAVIOUR THAT BREAKS EVERYDAY INTUITION"
+      ],
+      "model_example": "This is cornstarch and water. I punch it: it's solid and my fist bounces off. I rest my hand on it: my hand sinks right in.",
+      "first_frame": "A glass baking dish filled with smooth white liquid, a fist mid-swing about to strike its surface.",
+      "payoff_requirement": "Show the effect in the first 3 seconds, explain the real mechanism in plain language by the midpoint, and finish with a bigger version of the effect.",
+      "ethics_risk": "low",
+      "evidence": "O"
+    },
+    {
+      "id": "DEM-008",
+      "name": "Open It Up Reveal",
+      "family": "demonstration",
+      "fit": 6.65,
+      "draft": "Let's [CUT, CRACK, SAW OR TEAR] [OBJECT] open. [OPENING IN PROGRESS], then [INSIDE REVEALED].",
+      "open_slots": [
+        "CUT, CRACK, SAW OR TEAR",
+        "OBJECT",
+        "OPENING IN PROGRESS",
+        "INSIDE REVEALED"
+      ],
+      "model_example": "Sawing a 1970s golf ball in half: under the cover, it's packed with tightly wound rubber thread.",
+      "first_frame": "A dimpled, yellowed golf ball clamped in a bench vice with a hacksaw blade resting on its seam.",
+      "payoff_requirement": "Finish the opening within 5-8 seconds, show the inside in clear close-up, and explain what it is and why it's built that way.",
+      "ethics_risk": "low",
+      "evidence": "O"
+    },
+    {
+      "id": "CON-007",
+      "name": "Viral Tip Fails On Camera",
+      "family": "contrarian",
+      "fit": 6.35,
+      "draft": "[POPULAR TIP BEING TRIED AND FAILING ON SCREEN] + '[POPULAR TIP] doesn't work. [THE MEASURED RESULT AND WHAT DOES WORK].'",
+      "open_slots": [
+        "POPULAR TIP BEING TRIED AND FAILING ON SCREEN",
+        "POPULAR TIP",
+        "THE MEASURED RESULT AND WHAT DOES WORK"
+      ],
+      "model_example": "Salt doesn't make your pasta water boil faster. Same pots, same burner, here's the stopwatch.",
+      "first_frame": "Two identical pots on twin burners, a hand tipping a spoon of salt into one, a stopwatch overlay at 00:00, on-screen text 'faster? no'.",
+      "payoff_requirement": "Show the measured result within 10-15 seconds and the method that works by the end; state the limits of your test.",
+      "ethics_risk": "medium",
+      "evidence": "O"
+    },
+    {
+      "id": "AUT-006",
+      "name": "Single Chart Lead",
+      "family": "authority",
+      "fit": 6.2,
+      "draft": "[ONE CLEAN FULL-FRAME CHART WITH A STRIKING SHAPE, E.G. SPIKE, CLIFF, CROSSOVER] + 'This is [WHAT IS MEASURED] since [START]. Look at [POINT].' → [WHAT CAUSED IT]",
+      "open_slots": [
+        "ONE CLEAN FULL-FRAME CHART WITH A STRIKING SHAPE, E.G. SPIKE, CLIFF, CROSSOVER",
+        "WHAT IS MEASURED",
+        "START",
+        "POINT",
+        "WHAT CAUSED IT"
+      ],
+      "model_example": "'This is how many hours my watch says I slept every night this year. Look at March.' A deep dip in the line. 'That's the month we got the puppy.'",
+      "first_frame": "A full-frame line chart, flat across most months with a sharp dip in March, the March point circled and the vertical axis labelled 'hours slept'.",
+      "payoff_requirement": "Explain the anomaly with evidence within the video, show axes and source, and avoid implying causation the data can't support.",
+      "ethics_risk": "medium",
+      "evidence": "O"
+    },
+    {
+      "id": "AUT-009",
+      "name": "Trend Context Explainer",
+      "family": "authority",
+      "fit": 6.2,
+      "draft": "'You've seen [VIRAL TREND OR TOPIC] everywhere this week. Here's [CONTEXT FROM RELEVANT EXPERTISE].' + [CLIP OR IMAGE OF THE TREND, VERIFIED]",
+      "open_slots": [
+        "VIRAL TREND OR TOPIC",
+        "CONTEXT FROM RELEVANT EXPERTISE",
+        "CLIP OR IMAGE OF THE TREND, VERIFIED"
+      ],
+      "model_example": "'You've seen that hailstone the size of a tennis ball all over your feed. I'm a meteorologist: here's how hail grows that big.'",
+      "first_frame": "A creator in front of a green-screen still of a tennis-ball-sized hailstone resting in a palm, with text 'Meteorologist explains' at the top of the frame.",
+      "payoff_requirement": "Deliver new context, not a recap, within the first third, and verify the viral clip before building on it.",
+      "ethics_risk": "medium",
+      "evidence": "O"
+    },
+    {
+      "id": "CHL-003",
+      "name": "Daily Habit Experiment",
+      "family": "challenge",
+      "fit": 6.05,
+      "draft": "I [DID ONE BEHAVIOUR] every day for [DURATION] and tracked [MEASURABLE METRIC]. Day 1: [BASELINE READING].",
+      "open_slots": [
+        "DID ONE BEHAVIOUR",
+        "DURATION",
+        "MEASURABLE METRIC",
+        "BASELINE READING"
+      ],
+      "model_example": "I walked 10,000 steps every day for 30 days and logged my resting heart rate each morning. Day 1: 68 beats per minute.",
+      "first_frame": "A wrist with a fitness watch showing '68 BPM' held beside a paper calendar with day 1 circled in red and 29 empty squares.",
+      "payoff_requirement": "Show the baseline metric in the first 3 seconds and the final measurement by the end, presented honestly as a personal result rather than a general finding.",
+      "ethics_risk": "medium",
+      "evidence": "O"
+    },
+    {
+      "id": "RES-013",
+      "name": "One-Variable Twin Comparison",
+      "family": "results",
+      "fit": 5.9,
+      "draft": "These two [ITEMS] had identical [CONDITIONS] except one thing: [SINGLE VARIABLE]. [BOTH OUTCOMES SIDE BY SIDE].",
+      "open_slots": [
+        "ITEMS",
+        "CONDITIONS",
+        "SINGLE VARIABLE",
+        "BOTH OUTCOMES SIDE BY SIDE"
+      ],
+      "model_example": "Two tomato seedlings, same soil, same window, same water. The only difference: the one on the right got 10 minutes in front of a desk fan every day for three weeks.",
+      "first_frame": "Two potted tomato seedlings side by side on a windowsill, the left one tall and spindly, the right one shorter with a visibly thicker stem.",
+      "payoff_requirement": "State the single variable within 5 seconds, explain the likely mechanism, and say how many times it was tested and how far the result generalises.",
+      "ethics_risk": "medium",
+      "evidence": "O"
+    }
+  ],
+  "structure": {
+    "framework_id": "abt",
+    "name": "And–But–Therefore",
+    "stf": "STF-04",
+    "beats": [
+      {
+        "beat": "hook",
+        "start": 0.0,
+        "end": 5.4,
+        "seconds": 5.4,
+        "word_budget": 11,
+        "purpose": "State the hook as the start of the 'and'.",
+        "write": "The familiar situation, phrased with a twist of surprise."
+      },
+      {
+        "beat": "and",
+        "start": 5.4,
+        "end": 14.4,
+        "seconds": 9.0,
+        "word_budget": 19,
+        "purpose": "Set up the familiar situation.",
+        "write": "What everyone knows or assumes (the 'and')."
+      },
+      {
+        "beat": "but",
+        "start": 14.4,
+        "end": 27.9,
+        "seconds": 13.5,
+        "word_budget": 29,
+        "purpose": "Introduce the problem or contradiction.",
+        "write": "The complication that breaks the assumption."
+      },
+      {
+        "beat": "therefore",
+        "start": 27.9,
+        "end": 42.8,
+        "seconds": 14.9,
+        "word_budget": 32,
+        "purpose": "Resolve with the consequence or answer.",
+        "write": "What follows: the answer, the fix, the new understanding."
+      },
+      {
+        "beat": "button",
+        "start": 42.8,
+        "end": 45.0,
+        "seconds": 2.2,
+        "word_budget": 4,
+        "purpose": "Land it.",
+        "write": "One memorable closing line."
+      }
+    ]
+  },
+  "script": "TITLE: Why you can't tickle yourself\nTOPIC: Why you can't tickle yourself\nPLATFORM: youtube-shorts\nCATEGORY: science\n---\n## hook\n[0:00] VISUAL: [FIRST FRAME: the most striking image of why you can't tickle yourself (model from CUR-001: Close-up from a passenger seat of an oval aircraft window, the curved corner of the...)] | TEXT: [TEXT: hook in ≤ 6 words] | VO: [WRITE from hook draft: [SURPRISING BUT TRUE FACT]. The reason [HINT THAT POINTS AT THE DOMAIN OF THE CAUSE WITHOUT GIVING IT]. — ≤ 5 words] {open:main}\n[0:03] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The familiar situation, phrased with a twist of surprise. — ≤ 5 words]\n## and\n[0:05] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]\n[0:08] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]\n[0:11] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]\n## but\n[0:14] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]\n[0:18] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]\n[0:21] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]\n[0:25] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]\n## therefore\n[0:28] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words] {payoff:main}\n[0:32] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words]\n[0:35] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words]\n[0:39] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words]\n## button\n[0:43] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: One memorable closing line. — ≤ 4 words]\n",
+  "script_status": "skeleton: fill every [WRITE] slot, then run the retention analyser",
+  "scenes": [
+    {
+      "time": "0:00–0:05",
+      "beat": "hook",
+      "vo": "The familiar situation, phrased with a twist of surprise. (≤ 11 words)",
+      "on_screen_text": "Hook in ≤ 6 words",
+      "visual": "Most striking image first",
+      "camera": "Close, eye-level, subject centred in safe zone",
+      "edit": "Cut on the first word; no intro",
+      "audio": "Voice clear and dry; music low"
+    },
+    {
+      "time": "0:05–0:14",
+      "beat": "and",
+      "vo": "What everyone knows or assumes (the 'and'). (≤ 19 words)",
+      "on_screen_text": "Key word or number only",
+      "visual": "Show what is said; new shot every ~3.5 s",
+      "camera": "Close, eye-level, subject centred in safe zone",
+      "edit": "Cut on action or on the 'but'",
+      "audio": "Duck music under VO; SFX only on reveals"
+    },
+    {
+      "time": "0:14–0:28",
+      "beat": "but",
+      "vo": "The complication that breaks the assumption. (≤ 29 words)",
+      "on_screen_text": "Key word or number only",
+      "visual": "Show what is said; new shot every ~3.5 s",
+      "camera": "Close, eye-level, subject centred in safe zone",
+      "edit": "Cut on action or on the 'but'",
+      "audio": "Duck music under VO; SFX only on reveals"
+    },
+    {
+      "time": "0:28–0:43",
+      "beat": "therefore",
+      "vo": "What follows: the answer, the fix, the new understanding. (≤ 32 words)",
+      "on_screen_text": "Key word or number only",
+      "visual": "Show what is said; new shot every ~3.5 s",
+      "camera": "Close, eye-level, subject centred in safe zone",
+      "edit": "Cut on action or on the 'but'",
+      "audio": "Duck music under VO; SFX only on reveals"
+    },
+    {
+      "time": "0:43–0:45",
+      "beat": "button",
+      "vo": "One memorable closing line. (≤ 4 words)",
+      "on_screen_text": "Key word or number only",
+      "visual": "Show what is said; new shot every ~3.5 s",
+      "camera": "Close, eye-level, subject centred in safe zone",
+      "edit": "Cut on action or on the 'but'",
+      "audio": "Duck music under VO; SFX only on reveals"
+    }
+  ],
+  "editing": [
+    "Visual change (cut, angle, B-roll, zoom or text) roughly every 3.5 s [O]; vary it on purpose and hold still before the reveal.",
+    "Burned-in captions, 2–4 words at a time, high contrast, inside the safe zone; highlight one key word (research/editing.md).",
+    "On-screen text must be readable at ~15 characters per second (data/retention_rules.json).",
+    "Duck music under speech; use one sound effect to mark the payoff.",
+    "No logo intro, no fade from black, no 'hey guys'.",
+    "Export a clean 9:16 master per platform; no other app's watermark.",
+    "Formats that suit science: experiment, B-roll explainer, animation.",
+    "Technique catalogue: databases/editing-techniques.md."
+  ],
+  "retention_plan": [
+    "0–1 s: frame 1, first spoken words and on-screen text all state the same promise.",
+    "By 3 s: the viewer knows the topic and why it matters to them.",
+    "Open the main loop in the hook; pay it off at ~0:28 (not earlier than ~60% of runtime unless the format is a list).",
+    "Micro-hooks (tease, complication or question) near: 0:06, 0:12, 0:18, 0:24",
+    "End within ~2 s of the payoff; make the last line lead back into the first frame if it fits.",
+    "Run `python -m shortform_intel retention script.txt` after writing and fix high/medium flags."
+  ],
+  "platform_versions": {
+    "youtube-shorts": {
+      "name": "YouTube Shorts",
+      "checks": [
+        {
+          "platform": "youtube-shorts",
+          "check": "length",
+          "status": "pass",
+          "message": "45s is within 180s.",
+          "spec_status": "verified"
+        },
+        {
+          "platform": "youtube-shorts",
+          "check": "aspect",
+          "status": "pass",
+          "message": "9:16 vertical.",
+          "spec_status": "verified"
+        }
+      ],
+      "fails": 0,
+      "warnings": 0,
+      "adapt": [
+        "Write a real title: it is searchable and shown on the Shorts shelf.",
+        "Link a related long-form video when there is one.",
+        "Check 'viewed vs swiped away' after posting: it measures the hook.",
+        "Avoid Content ID-claimed music in Shorts over 60 s.",
+        "Add own narration, analysis or footage when using stock or AI material (inauthentic content policy)."
+      ],
+      "length_guidance": "Up to 3 minutes is allowed; shorter is safer for completion and loops. Avoid claimed music in Shorts over 60 s.",
+      "native_features": [
+        "Title (shown in search and on the Shorts shelf)",
+        "Related video link to long-form",
+        "Remix",
+        "Search and Shorts shelf",
+        "Engaged views and 'viewed vs swiped away' in analytics"
+      ],
+      "research": "research/youtube-shorts.md"
+    },
+    "tiktok": {
+      "name": "TikTok",
+      "checks": [
+        {
+          "platform": "tiktok",
+          "check": "length",
+          "status": "pass",
+          "message": "45s is within 600s.",
+          "spec_status": "reported"
+        },
+        {
+          "platform": "tiktok",
+          "check": "aspect",
+          "status": "pass",
+          "message": "9:16 vertical.",
+          "spec_status": "unverified"
+        }
+      ],
+      "fails": 0,
+      "warnings": 0,
+      "adapt": [
+        "Open on the action or claim in frame 1; TikTok viewers swipe fast.",
+        "Keep key text out of the bottom ~20% and right ~15% (caption and buttons).",
+        "Put searchable keywords in the caption, on-screen text and the first spoken line.",
+        "Use a native or trending sound only if it fits; for business accounts use the Commercial Music Library.",
+        "If monetising through Creator Rewards, the video must be over 1 minute: only extend if the content earns the time.",
+        "Remove watermarks from other apps; export a clean master."
+      ],
+      "length_guidance": "Use the shortest length that completes the idea; go over 60 s only when the content needs it or when targeting Creator Rewards eligibility (which requires >60 s).",
+      "native_features": [
+        "Sounds / trending audio (business accounts: Commercial Music Library only)",
+        "Stitch and Duet",
+        "Reply to comment with video",
+        "Search keywords in caption, on-screen text and speech",
+        "Photo mode / carousels",
+        "Series"
+      ],
+      "research": "research/tiktok.md"
+    }
+  },
+  "titles_captions": {
+    "title_formulas": [
+      "[Specific claim about Why you can't tickle yourself] (≤ 60 characters reads best on the Shorts shelf [O])",
+      "Why [surprising detail] — Why you can't tickle yourself",
+      "[Number] [things/steps] for Why you can't tickle yourself — only if the video is a list"
+    ],
+    "caption_formula": "Line 1 restates the hook in searchable words; line 2 adds context or a genuine question; then 3–5 relevant hashtags (Instagram allows at most 5).",
+    "keywords": [
+      "can't",
+      "tickle",
+      "yourself"
+    ],
+    "hashtags": "3–5 specific tags: 1 topic tag, 1–2 niche tags, 1 format/series tag. No unrelated trending tags.",
+    "cta": "Ask viewers to predict before the reveal.",
+    "rules": "Captions and titles must not promise more than the video delivers (research/copywriting.md)."
+  },
+  "evaluation": {
+    "status": "Score after the script is written: fill templates/scorecard (or scorecard.json) and run `python -m shortform_intel score scorecard.json`.",
+    "criteria": [
+      "first_frame",
+      "hook",
+      "clarity",
+      "curiosity",
+      "audience_relevance",
+      "storytelling",
+      "pacing",
+      "retention",
+      "visual_interest",
+      "audio",
+      "emotion",
+      "payoff",
+      "shareability",
+      "originality",
+      "platform_fit"
+    ]
+  },
+  "weaknesses": [
+    "Script not written yet: weaknesses are assessed after drafting.",
+    "The chosen concept's payoff is not defined yet: decide it before writing the hook."
+  ],
+  "improvements": [
+    "Write three versions of the hook from different families and keep the most specific.",
+    "Read the script aloud with a timer; cut until it fits the beat word budgets.",
+    "Ask: what is the one thing a viewer would repeat to a friend? Make sure it is on screen."
+  ],
+  "pre_delivery_checklist": [
+    "Every factual claim has a source; every [VERIFY] is resolved.",
+    "The hook's promise is delivered, and no question is left unanswered.",
+    "First frame works as a still at thumbnail size.",
+    "Captions are accurate, readable and inside the safe zone.",
+    "No watermark from another app; clean master per platform.",
+    "AI-generated or altered realistic content is labelled where the platform requires it.",
+    "Music is licensed for the account type and the video length.",
+    "Score ≥ 7.5 with no critical criterion below 5 (frameworks/video-scoring.md)."
+  ]
+}

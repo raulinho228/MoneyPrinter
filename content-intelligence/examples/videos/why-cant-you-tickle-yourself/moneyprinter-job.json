@@ -1,0 +1,8 @@
+{
+  "videoSubject": "Why you can't tickle yourself",
+  "voice": "en_us_001",
+  "paragraphNumber": 1,
+  "customPrompt": "Return the following script exactly as written, word for word, as plain text. Do not add, remove or change anything. Do not add a title, quotes or formatting.\n\nTry to tickle yourself. Right now. Nothing. Scientists built a robot to find out why. When someone else does it, you can't predict the exact touch. But when you move, your brain predicts the feeling before it lands. So it turns that feeling down. Your own touch arrives already muted. In London, researchers let people tickle their own palm through a robot. You move a handle, the robot strokes your palm. Barely tickles. Then they added a tiny delay. And it started to tickle. The prediction missed, so the touch got through. You can't tickle yourself because you can't surprise yourself. Your friends, though, absolutely can.\n\n",
+  "useMusic": false,
+  "automateYoutubeUpload": false
+}

@@ -1,0 +1,34 @@
+SCORECARD: Why you can't tickle yourself  (objective: reach)
+========================================================================
+Criterion                Score  Weight  Why
+------------------------------------------------------------------------
+*First-frame appeal          8     8.1  POV hand reaching for your own ribs: instantly readable, self-relevant, motion in frame 1
+*Hook strength               8    12.8  a dare the viewer can do right now + "robot" adds a second, specific gap
+*Clarity                     8     7.7  one mechanism (prediction cancels the feeling), shown with one animation
+ Curiosity                   8     6.8  two loops (why / robot) held to 31-36 s
+*Audience relevance          8     8.7  everyone has tried it; the viewer is literally doing it
+ Storytelling                7     4.6  and-but-therefore; the robot experiment is the turn
+ Pacing                      7     6.8  cut every ~3.8 s; 2.6 words/s; could trim 2-3 s in the "and" beat
+ Retention potential         8     7.7  payoff late, ending echoes the opening, short tail
+ Visual interest             7     4.8  robot/lab shots need a good prop or clean animation
+ Audio quality               6     3.1  depends on recording; plan a tick SFX on the reveal
+ Emotional impact            6     4.8  playful surprise, light
+*Payoff                      8     7.7  surprising experimental result + memorable one-line answer
+ Shareability                8     7.5  final line invites sending it to "that" friend; people test it on each other
+ Originality                 6     4.8  topic is known; the robot-delay angle and POV dare are less common
+ Platform suitability        8     3.9  42 s, 9:16, text in safe zones, no licensed music needed
+------------------------------------------------------------------------
+* = critical criterion (a low score caps the total)
+Weighted mean 7.58 · geometric 7.55 · blended 7.56
+OVERALL: 7.56 / 10 — Strong: produce after the listed fixes
+Top 3 improvements:
+  1. Emotional impact (6/10): Does the viewer feel something (awe, amusement, surprise, tension, warmth, outrage at a real injustice) and does it change during the video?
+     → Put a person and their stakes at the centre.
+     → Build contrast: before/after, expectation/reality.
+  2. Originality (6/10): Is this a new idea, angle, footage or execution, rather than a repost, a template copied without added value, or mass-produced content?
+     → Add your own footage, voice, testing, opinion or experience.
+     → Find the angle no competitor has taken (see frameworks/content-research.md).
+  3. Pacing (7/10): Does every second earn its place? Is the rhythm varied without being exhausting?
+     → Cut filler words, repeated sentences and long setups.
+     → Add a visual change (cut, angle, B-roll, text) where a stretch runs long without one.
+A score is a structured judgment, not a prediction of views.

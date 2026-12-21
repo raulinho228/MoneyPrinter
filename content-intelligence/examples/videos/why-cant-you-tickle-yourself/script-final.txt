@@ -1,0 +1,23 @@
+TITLE: Why you can't tickle yourself
+TOPIC: tickle yourself
+PLATFORM: youtube-shorts
+CATEGORY: science
+AUDIENCE: curious teens and adults who like quick science they can try
+---
+## hook
+[0:00] VISUAL: POV close-up, your own fingers creeping toward your ribs | TEXT: Try to tickle yourself | VO: Try to tickle yourself. Right now. {open:why}
+[0:03] CUT | VISUAL: Same shot, fingers wiggling, nothing happens, deadpan face | VO: Nothing. Scientists built a robot to find out why. {open:robot}
+## and
+[0:07] CUT | VISUAL: A friend's fingers on a forearm, person flinches and laughs | TEXT: Someone else = tickles | VO: When someone else does it, you can't predict the exact touch.
+[0:11] CUT | VISUAL: Animated brain sending a "forecast" arrow down the arm | TEXT: Your brain predicts your own touch | VO: But when you move, your brain predicts the feeling before it lands.
+## but
+[0:15] CUT | VISUAL: Two waves meeting and flattening | VO: So it turns that feeling down. Your own touch arrives already muted.
+[0:19] CUT | VISUAL: Lab-style shot of a robot arm with a soft foam tip | TEXT: UCL, 1999 | VO: In London, researchers let people tickle their own palm through a robot.
+[0:24] CUT | VISUAL: Close-up of palm under the foam tip, calm | VO: You move a handle, the robot strokes your palm. Barely tickles.
+[0:28] CUT | VISUAL: Timer graphic ticking up a fraction of a second | TEXT: Add a tiny delay | VO: Then they added a tiny delay.
+## therefore
+(pause 0.4)
+[0:31] VISUAL: Palm twitches, hand jerks away | TEXT: It tickles again | VO: And it started to tickle. The prediction missed, so the touch got through. {payoff:robot}
+[0:36] CUT | VISUAL: Back to the POV hand at the ribs, hand drops | TEXT: You can't surprise yourself | VO: You can't tickle yourself because you can't surprise yourself. {payoff:why}
+## button
+[0:40] CUT | VISUAL: Friend's hand sneaking into frame from the side | VO: Your friends, though, absolutely can.

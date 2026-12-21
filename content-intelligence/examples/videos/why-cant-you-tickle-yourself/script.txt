@@ -1,0 +1,24 @@
+TITLE: Why you can't tickle yourself
+TOPIC: Why you can't tickle yourself
+PLATFORM: youtube-shorts
+CATEGORY: science
+---
+## hook
+[0:00] VISUAL: [FIRST FRAME: the most striking image of why you can't tickle yourself (model from CUR-001: Close-up from a passenger seat of an oval aircraft window, the curved corner of the...)] | TEXT: [TEXT: hook in ≤ 6 words] | VO: [WRITE from hook draft: [SURPRISING BUT TRUE FACT]. The reason [HINT THAT POINTS AT THE DOMAIN OF THE CAUSE WITHOUT GIVING IT]. — ≤ 5 words] {open:main}
+[0:03] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The familiar situation, phrased with a twist of surprise. — ≤ 5 words]
+## and
+[0:05] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]
+[0:08] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]
+[0:11] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What everyone knows or assumes (the 'and'). — ≤ 6 words]
+## but
+[0:14] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]
+[0:18] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]
+[0:21] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]
+[0:25] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: The complication that breaks the assumption. — ≤ 7 words]
+## therefore
+[0:28] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words] {payoff:main}
+[0:32] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words]
+[0:35] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words]
+[0:39] CUT | VISUAL: [VISUAL: show what the line says] | VO: [WRITE: What follows: the answer, the fix, the new understanding. — ≤ 8 words]
+## button
+[0:43] CUT | VISUAL: [VISUAL: show what the line says] | TEXT: [TEXT: key word] | VO: [WRITE: One memorable closing line. — ≤ 4 words]
