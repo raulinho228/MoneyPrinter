@@ -1,6 +1,6 @@
 # Case Studies: Viral and Consistently Successful Short-Form Accounts
 > Part of the Content Intelligence knowledge base · Last updated: 2026-12-20
-> Scope: 17 case studies of creators, brands and genres on TikTok, YouTube Shorts, Instagram Reels, Facebook Reels and Snapchat Spotlight. Each one keeps observable patterns, sourced statements, and our interpretation apart. · Related: [viral patterns](viral-patterns.md) · [psychology](../research/psychology.md) · [hooks research](../research/hooks.md) · [hook library](hook-library.md) · [content formats](content-formats.md) · [content research framework](../frameworks/content-research.md)
+> Scope: 21 case studies of creators, brands, genres and one song on TikTok, YouTube Shorts, Instagram Reels, Facebook Reels and Snapchat Spotlight. Each one keeps observable patterns, sourced statements, and our interpretation apart. · Related: [viral patterns](viral-patterns.md) · [psychology](../research/psychology.md) · [hooks research](../research/hooks.md) · [hook library](hook-library.md) · [content formats](content-formats.md) · [content research framework](../frameworks/content-research.md)
 
 ---
 
@@ -69,9 +69,16 @@ summaries; check the original before you quote them in public work.
 | [CS-15](#cs-15-hank-green) | Hank Green | creator / educator | education, science, news | tiktok, youtube-shorts |
 | [CS-16](#cs-16-alex-hormozi) | Alex Hormozi | business creator | business, motivation | all (clip distribution) |
 | [CS-17](#cs-17-genre-reddit-story--faceless-narration-channels) | Reddit-story / faceless narration | genre | storytelling | tiktok, youtube-shorts |
+| [CS-18](#cs-18-camman18) | camman18 | creator | gaming (Minecraft) | youtube-shorts, tiktok |
+| [CS-19](#cs-19-cam-casey-snapchat-spotlight) | Cam Casey | creator | entertainment | snapchat-spotlight, youtube-shorts |
+| [CS-20](#cs-20-lil-nas-x-old-town-road-music-breakthrough-via-tiktok) | Lil Nas X, "Old Town Road" | music artist / song | entertainment (music) | tiktok |
+| [CS-21](#cs-21-kl-bro-biju-rithvik-india-regional-language-family-channel) | KL BRO Biju Rithvik | creator (family) | comedy | youtube-shorts |
 
 Requested cases that could **not** be researched this session (see gaps): a gaming creator,
-Mark Rober, a Snapchat Spotlight-native creator.
+Mark Rober, a Snapchat Spotlight-native creator. *Update 2026-12-20 (second pass):* gaming
+(CS-18), Snapchat Spotlight (CS-19), a music breakthrough (CS-20) and a non-English market
+(CS-21) were added. Mark Rober is still missing: no Shorts-specific source was found within the
+search budget.
 
 ---
 
@@ -913,6 +920,267 @@ Mark Rober, a Snapchat Spotlight-native creator.
 
 ---
 
+## CS-18: camman18
+
+- **Account / platforms:** camman18 (Cameron Manning). Started on TikTok; built his YouTube
+  presence through Shorts from April 2021.
+- **Category / format:** gaming (Minecraft); scripted voiceover over gameplay he captures himself.
+- **Typical length:** Shorts-length (not measured; feed not re-reviewed this session).
+
+**Observable patterns** (feed not reviewed this session; taken from his described process and
+launch plan, so treat as provisional)
+- Each Short is built from a written script that he reads as a voiceover, laid over his own
+  gameplay capture.
+- The YouTube channel launched with a back catalogue of already-tested TikToks posted at a fixed
+  time every day.
+
+**What the creator has said** (Tubefilter "Creators on the Rise", 2021-08-04; via search summary)
+- He was 17 and from Texas when profiled, and started on TikTok [O].
+- Before posting a single YouTube video, he gathered about 40 of his highest-quality TikTok videos
+  and scheduled them to go out every day at 10 a.m. [O].
+- He described Shorts as the most revolutionary addition to YouTube since its creation for
+  accumulating views [O] (paraphrase in the search summary; check the original before quoting).
+- His workflow: write a script, record himself reading it, capture gameplay, edit, post [O].
+- The profile says the channel took off after he began posting Shorts in April 2021, and that he
+  would adapt (for example by switching to long-form) if viewers stopped watching his Shorts [O].
+- The profile dates his involvement with Minecraft to about 2010, "when my brother got it" [O]
+  (as quoted in search summary).
+
+**Related genre evidence**
+- Tubefilter's "YouTube Millionaires" profile of Lucky Maker (2021-07-08), a Kazakhstan-based
+  creator, reported that he had begun uploading Minecraft gameplay clips to Shorts about six months
+  earlier [O] (via search summary).
+- Tubefilter's interview with Minecraft creator SystemZee (2025-12-03; about 1.7 million subscribers
+  at the time, per the summary) discusses the pressure that Shorts-driven growth puts on creators [O]
+  (via search summary).
+- Minecraft is owned by Microsoft, but its video rules sit in Mojang's separate guidelines, not in
+  Microsoft's Game Content Usage Rules (see [category playbooks P15](category-playbooks.md#p15--game-publisher-video-content-rules)).
+
+**Apparent reasons for success**
+- Back-catalogue seeding: 40 already-tested videos meant the channel launched with proven material
+  and a daily cadence, early in the life of the Shorts feed [H].
+- A game with a huge young audience and many hidden mechanics supplies concrete information gaps
+  (Loewenstein 1994) [S for mechanism; H for this case].
+- Scripted voiceover over your own capture is the kind of transformation that YouTube's reused-
+  content rules and game-commentary guidance ask for (P13 in [category playbooks](category-playbooks.md))
+  [V for the rule; H that it helped here].
+
+**Transferable lessons**
+1. When you join a new platform or surface, launch with your best already-tested videos on a fixed
+   schedule, not a single upload.
+2. In gaming, script and voice your own commentary over your own capture: better content and safer
+   policy (P13, P15).
+3. Treat a format as provisional: he planned to move to long-form if Shorts stopped working.
+
+**What is NOT transferable**
+- The 2021 Shorts launch window and Minecraft's early-Shorts moment.
+
+**Risks / limits**
+- The evidence is one 2021 profile seen through a summary; no current performance data.
+- Shorts-driven growth can bring pressure and burnout (SystemZee interview) [O].
+- A young audience brings child-safety and "made for kids" duties (not researched here; gap).
+- Publisher rules differ by game and can be revoked (P15).
+
+**Sources:** Tubefilter, "Creators on the Rise: camman18", 2021-08-04 · Tubefilter, "YouTube Millionaires: Lucky Maker", 2021-07-08 · Tubefilter, SystemZee interview, 2025-12-03 · EverybodyWiki stub (weak). URLs in [Sources](#sources).
+
+---
+
+## CS-19: Cam Casey (Snapchat Spotlight)
+
+- **Account / platforms:** Cam Casey. Snapchat Spotlight from its launch period (Spotlight launched
+  November 2020); expanded to YouTube Shorts in April 2021 (Tubefilter, 2021-07-07).
+- **Category / format:** entertainment; short phone-shot clips, at first old videos from his own
+  camera roll.
+- **Typical length:** short (not measured).
+
+**Observable patterns** (feed not reviewed this session; from reporting)
+- He reused his own back catalogue: old camera-roll videos uploaded when Spotlight opened.
+- Extreme volume: reports say about 100 uploads a day (one every five minutes), and up to 120 a day
+  in a later report; one 2021 piece says 100 a day was Snapchat's per-account limit at the time.
+
+**What the creator / platform said**
+- Business Insider (syndicated via Yahoo) reported that he tested old camera-roll videos when
+  Spotlight launched and turned them into $2.7 million [O, self-reported] (via search summary).
+  Other 2021 reports put his Spotlight total at about $3 million, and a secondary post (Indie
+  Hackers) claims about $1.5 million in his third week, with 70 of his videos in Spotlight's top 100
+  (unverified stat). The figures disagree; none is audited.
+- At launch Snap said it would share at least $1 million a day among the creators of the most
+  popular Snaps; the formula was never published, and Tubefilter (2021-01-15) noted that it was not
+  known how many creators were paid each day or what the average payout was [V for the pledge as
+  reported; O for the commentary] (via search summary).
+- Other self-reports from the same window: Joey Rogoff earned at least $1.2 million through Spotlight
+  (Business Insider via Yahoo); David Dobrik said on his podcast he made $103,000 in a week from three
+  or four Spotlight posts (Tubefilter, 2021-01-15) [O] (via search summary).
+- Tubefilter (2021-07-07) said he still uploaded to Snapchat, but it was no longer his only
+  platform [O] (via search summary).
+
+**What has changed since**
+- Snap moved creators to a Unified Monetization Program (announced 2024-12-16) and ended per-Snap
+  Spotlight Rewards in January 2025; pay now comes from ads in Spotlight videos over one minute, with
+  follower, posting and view thresholds (SNP-07, SNP-08; [platform algorithms PLT-14](../research/platform-algorithms.md#plt-14-monetisation-models-differ-more-than-ranking-does)) [V].
+  Tubefilter (2023-10-20) had already reported a shift towards ad-revenue splits [O]. The daily cash
+  pool that rewarded his volume no longer exists in that form.
+
+**Apparent reasons for success**
+- A new surface paying a fixed daily pool to top Snaps rewarded whoever supplied the most candidates;
+  each upload was another lottery ticket [H].
+- Early Spotlight had few competing creators, so even recycled clips could rank [H].
+
+**Transferable lessons**
+1. Watch for new surfaces and creator funds: their first months often reward supply.
+2. Your own archive is an asset: clips you own can be republished on a new surface (export clean,
+   without other apps' watermarks; PLT-09).
+3. Read the payout rules and build a format that still works when the fund ends.
+
+**What is NOT transferable**
+- The $1M-a-day pool and the 2020–21 Spotlight launch window. Snap's current programme pays for
+  videos over one minute above thresholds (SNP-07).
+- 100 uploads a day: today's originality and account-level rules (PLT-08, PLT-11) make mass posting
+  of low-variation clips riskier [H].
+
+**Risks / limits**
+- Earnings figures are self-reported and inconsistent across reports.
+- Payout-driven strategies collapse when the payout changes.
+- High-volume, low-variation posting is what account-level penalties target on other platforms (PLT-11).
+
+**Sources:** Business Insider via Yahoo, "How to make money on Snapchat, according to creators" · AOL (Business Insider), "Snapchat has been dishing out millions to lure creators from TikTok" · Tubefilter, 2021-01-15 · Tubefilter, "Creators on the Rise: Cam Casey", 2021-07-07 · Tubefilter podcast, 2021-01-22 · Tubefilter podcast, 2023-10-20 · Complex, 2021-01 · Indie Hackers (secondary). URLs in [Sources](#sources).
+
+---
+
+## CS-20: Lil Nas X, "Old Town Road" (music breakthrough via TikTok)
+
+- **Account / platforms:** Lil Nas X (Montero Hill); the song "Old Town Road". Promoted through memes
+  on Twitter and elsewhere; broke through on TikTok in early 2019.
+- **Category / format:** entertainment (music). The song spread as the soundtrack to a user-made
+  challenge, not as a performance video.
+- **Typical length:** user videos built on a short section of the song (not measured).
+
+**Observable patterns**
+- Before the challenge, the song circulated as a meme soundtrack, for example under a 29-second clip
+  of a man dancing at a rodeo (search summary of coverage of the song's history).
+- The #Yeehaw Challenge: people filmed themselves turning into cowboys and cowgirls after drinking
+  "yee juice", set to the song (Know Your Meme; Wikipedia; via search summary). Every participant
+  performs the same simple before/after transformation, timed to the music.
+- Genre incongruity: country imagery over a trap beat.
+- A remix with Billy Ray Cyrus followed (Dazed interview).
+
+**What the artist / platform said**
+- He estimated he made about 100 memes to promote the song (Wikipedia, via search summary) [O].
+- Coverage says he wrote the song for the internet: lines aimed at active Twitter users, and timing
+  that took account of the cowboy video game Red Dead Redemption 2 [O] (via search summary; partly
+  his own after-the-fact account).
+- "I was pretty familiar with TikTok: I always thought its videos would be ironically hilarious."
+  [O] (as quoted in search summary; source among Rolling Stone, NPR and other interviews; check
+  before quoting).
+- In TikTok's newsroom post (2019-04-05): "TikTok brought my song to several different audiences at
+  once." [O, quoted in a platform promotional post] (as quoted in search summary).
+- On the country-chart controversy (the song was removed from Billboard's country chart in March
+  2019; Spin): "I just thought it would be a nice song that would do good for me." [O] (as quoted in
+  search summary).
+- KQED reported that it set the record for the longest-running No. 1 song in U.S. chart history
+  (2019) [O, press report of a chart fact] (via search summary).
+
+**Apparent reasons for success**
+- Participation: a sound with a built-in transformation moment lets any viewer become a creator, and
+  every challenge video advertises the song [H].
+- Incongruity (country plus trap; a cowboy costume in a bedroom) is a humour engine (benign
+  violation; McGraw & Warren 2010) [S for mechanism; H for this case].
+- Cumulative advantage: early TikTok momentum fed charts, controversy and remixes, each adding
+  attention (Salganik, Dodds & Watts 2006) [S for mechanism; H for this case].
+- Timing with an existing cultural moment (cowboy memes, Red Dead Redemption 2) [H; his own
+  account is O].
+
+**Transferable lessons**
+1. If you make sound (a song, jingle or catchphrase), design a moment others can perform: a beat
+   drop, a transformation cue, a line to lip-sync.
+2. Seed many variants (he estimated about 100 memes) instead of one "launch" post.
+3. Attach to a reference people already share rather than inventing one from nothing.
+
+**What is NOT transferable**
+- TikTok in early 2019, when one sound could dominate the app, and the chart controversy that
+  amplified it.
+
+**Risks / limits**
+- One hit is not a repeatable template, and we do not see the many songs that tried the same.
+- For creators who *use* popular songs in their own videos, music rights are the main risk:
+  claimed Shorts over 60 s are blocked (P12), and on Meta some business accounts cannot use the
+  licensed library (P17 in [category playbooks](category-playbooks.md#p17--music-in-reels-on-facebook-and-instagram-meta)).
+- TikTok's newsroom post is promotional.
+
+**Sources:** Rolling Stone interview · NPR, 2019-04-10 · TikTok Newsroom, 2019-04-05 · Spin, 2019-03 · Dazed interview · Wikipedia ("Lil Nas X"; "Old Town Road") · Know Your Meme · KQED · Highsnobiety history of the song. URLs in [Sources](#sources).
+
+---
+
+## CS-21: KL BRO Biju Rithvik (India, regional-language family channel)
+
+- **Account / platforms:** KL BRO Biju Rithvik, run by Biju P, a former private bus driver from
+  Kannur district, Kerala, with his family. YouTube, Shorts-led. A Kerala channel covered mainly by
+  Malayalam-language press; whether its Shorts depend on Malayalam dialogue was **not confirmed**
+  this session.
+- **Category / format:** comedy; family skits and everyday family moments, mostly Shorts.
+- **Typical length:** Shorts-length (not measured).
+
+**Observable patterns**
+- Feed not reviewed this session. Coverage describes a recurring family cast (Biju, his wife Kavitha
+  and other relatives) in comedy and everyday family situations.
+
+**Documented performance** (snapshots; trackers disagree)
+- Kerala Kaumudi called it India's most-subscribed individual YouTube channel, with 91.7 million
+  subscribers (article date not shown; via search summary).
+- vidIQ (vendor stats): 91.9 million subscribers and about 121 billion total views as of 2026-12-11;
+  channel started 2020-07-21 [M at best] (via search summary). Another source gave 76 million in
+  August 2025.
+- Wikipedia: launched July 2020; passed CarryMinati in subscribers in March 2024; its Shorts hold the
+  top places among the most-viewed videos of Indian individual channels (via search summary; check).
+- Tubefilter (2024-08-08) reported that Shorts content in India had reached one trillion views, "led
+  by channels like Anaya Kandhal and KL BRO Biju Rithvik" (as quoted in search summary).
+
+**What the creator has said**
+- No interview text was read this session. Wikipedia cites Malayalam-language interviews and features
+  (Samayam, Madhyamam, Mathrubhumi, Kerala Kaumudi) and a December 2025 Indian Express long read.
+  These are leads, not evidence here (gap).
+
+**Context: what YouTube and other Indian creators say about Shorts**
+- YouTube CEO Neal Mohan said more than 11,000 Indian channels had over a million subscribers, up
+  50% year on year (The Hans India; date not shown; via search summary) [O, platform statement as
+  reported].
+- A YouTube India executive said Hindi-language content took off in metro cities first, then spread
+  into the Hindi-speaking heartland [O] (via search summary).
+- On YouTube's India blog, one creator said they began posting Shorts "as an experiment" to grow a
+  new channel and built a Shorts programming strategy after analysing audience preferences; beauty
+  creator Mousumi Kundu said Shorts "fetch a good amount of both views and subscribers. But my
+  audience wants to watch my long format videos as well." [O] (as quoted in search summary).
+
+**Apparent reasons for success**
+- Family comedy is relatable across ages and suits shared family viewing [H].
+- A recurring real family builds parasocial ties (Horton & Wohl 1956) [S for the concept; H for this case].
+- India's very large Shorts audience, which YouTube says is spreading beyond metros and into regional
+  languages, gives a scale no single English-speaking market matches [H, consistent with the
+  statements above].
+- If many skits read from action and expression, they can travel beyond Malayalam speakers
+  (unverified) [H].
+
+**Transferable lessons**
+1. A regional-language market can be large enough to top a national platform; English is not
+   required.
+2. A real recurring cast with clear roles is a durable template.
+3. Shorts and long-form audiences can differ (Kundu): check whether Shorts viewers want long-form
+   before investing in it.
+
+**What is NOT transferable**
+- The family and its chemistry; India's 2020–2024 Shorts growth wave.
+
+**Risks / limits**
+- If minors appear, child-safety rules apply (YouTube child safety policy; P10 in
+  [category playbooks](category-playbooks.md#p10--dangerous-challenges-stunts-and-pranks)), and family
+  privacy needs care.
+- Subscriber figures differ across trackers and dates.
+- We did not view the feed or read an interview: the case rests on press and stats pages.
+
+**Sources:** Kerala Kaumudi (English) · Wikipedia ("KL Bro Biju") · vidIQ channel stats (vendor) · Tubefilter, 2024-08-08 · The Hans India · YouTube India blog (Google) · exchange4media / Storyboard18. URLs in [Sources](#sources).
+
+---
+
 ## Cross-case synthesis
 
 | Case | Core mechanisms (controlled vocab) | Needs language? | Production cost per video | Repeatable template? | Biggest transferable lesson |
@@ -934,6 +1202,10 @@ Mark Rober, a Snapchat Spotlight-native creator.
 | CS-15 Hank Green | information-gap, authority, self-relevance | yes | low | yes (reply videos) | Real audience questions make honest hooks |
 | CS-16 Hormozi | specificity, authority, identity | yes | low per clip | yes (clips) | Record long, publish many hooked clips |
 | CS-17 Reddit stories | conflict, information-gap, motion-salience | yes | very low | yes | Start in conflict, but do not copy content or fake stories |
+| CS-18 camman18 | information-gap, concreteness, novelty | yes (voiceover) | low–medium | yes (scripted voiceover over own gameplay) | Launch a new surface with your best tested videos on a fixed daily schedule |
+| CS-19 Cam Casey | not assessed (feed not reviewed); volume | not confirmed | very low | yes (volume) | Early creator funds reward supply; build for the day the fund ends |
+| CS-20 "Old Town Road" | audio-salience, humor, contrast, identity | low | very low (memes) | yes (participatory challenge) | Make a sound with a moment other people can perform |
+| CS-21 KL BRO Biju Rithvik | humor, identity, self-relevance | not confirmed | low | yes (family skits) | A regional-language market can be big enough to top a national platform |
 
 **Patterns across cases [H]:**
 1. **Every case has a repeatable template.** None relies on one-off ideas. The template lets
@@ -951,6 +1223,20 @@ Mark Rober, a Snapchat Spotlight-native creator.
 7. **Risk clusters around people and rights:** reliance on one face (WaPo, Lynja, Ryanair's
    team), content rights (NBA footage, Reddit stories, reactions) and culture (MrBeast production,
    Ryanair).
+8. **Launch windows and payout rules pick winners (added 2026-12-20).** camman18 (Shorts, 2021),
+   Cam Casey (Spotlight, 2020–21) and "Old Town Road" (TikTok, 2019) each rode a moment when a
+   surface was new. Spotlight's daily pool rewarded raw volume; Snap later replaced it with rules
+   that pay for longer videos above thresholds. A strategy tuned to one payout scheme expires with it.
+9. **Formats other people can join spread themselves.** "Old Town Road" (a challenge anyone could
+   perform) and Khaby Lame (stitches and duets of existing clips) gained distribution through other
+   people's accounts, not only their own.
+10. **Back catalogues are assets.** camman18 launched Shorts with about 40 tested TikToks and Cam
+    Casey began Spotlight with old camera-roll clips. Owned, already-tested footage lets a creator
+    start fast on a new surface, provided each export is clean (PLT-09).
+11. **Big home markets need no translation.** KL BRO Biju Rithvik became India's most-subscribed
+    individual channel with family comedy from Kerala; India's Shorts views passed one trillion
+    (Tubefilter, 2024). Language-free content (pattern 3) is one route to global reach; depth in a
+    large regional-language market is another.
 
 **Contradictions recorded**
 - Volume vs. craft: Zack D. Films, Hormozi and Ryanair post at high volume; Zach King (about two
@@ -960,6 +1246,15 @@ Mark Rober, a Snapchat Spotlight-native creator.
 - "Authentic lo-fi" vs. expensive: Zach King's videos are built to look DIY at high cost. "Lo-fi"
   is often an aesthetic, not a budget.
 - Retention: summaries of Jenny Hoyos's interviews disagree on how much retention matters.
+- Volume (added 2026-12-20): Cam Casey reportedly posted about 100 Spotlight videos a day, while
+  camman18 scheduled one Short a day. The first suited a 2021 payout pool; current account-level
+  originality rules (PLT-08, PLT-11) make extreme volume riskier (contested; depends on platform rules
+  at the time).
+- Language (added 2026-12-20): language-free content travels across markets (CS-03, CS-14), yet a
+  regional-language family channel (CS-21) leads India. Global reach and home-market depth are
+  different strategies, not one rule.
+- Cam Casey's Spotlight earnings: reports give about $1.5 million in his third week, $2.7 million and
+  about $3 million. All are self-reported or secondary (unverified stat).
 
 ---
 
@@ -1114,6 +1409,44 @@ this session). "(via search summary)" applies to every URL below.
 - [YouTube crackdown on repetitive, non-original content](https://www.tubefilter.com/2025/07/03/youtube-crackdown-repetitive-non-original-content/amp/), Tubefilter, 2025-07-03 (via search summary)
 - [YouTube targets "inauthentic" content](https://www.plagiarismtoday.com/2025/07/08/youtube-targets-inauthentic-content/), Plagiarism Today, 2025-07-08 (via search summary)
 
+**camman18 (CS-18)**
+- [Creators on the Rise: camman18](https://www.tubefilter.com/2021/08/04/creators-on-the-rise-camman18/amp/), Tubefilter, 2021-08-04 (via search summary)
+- [camman18 tag page](https://www.tubefilter.com/tag/camman18/), Tubefilter (via search summary)
+- [YouTube Millionaires: Lucky Maker](https://www.tubefilter.com/2021/07/08/youtube-millionaires-lucky-maker/amp/), Tubefilter, 2021-07-08 (via search summary)
+- [SystemZee creator interview](https://www.tubefilter.com/2025/12/03/systemzee-creator-interview/), Tubefilter, 2025-12-03 (via search summary)
+- [Camman18](https://en.everybodywiki.com/Camman18), EverybodyWiki (stub; weak) (via search summary)
+
+**Cam Casey / Snapchat Spotlight (CS-19)**
+- [How to make money on Snapchat, according to creators](https://ca.news.yahoo.com/money-snapchat-according-creators-110000927.html), Business Insider via Yahoo (via search summary)
+- [Snapchat has been dishing out millions to lure creators from TikTok](https://www.aol.com/snapchat-dishing-millions-lure-creators-195014187.html), Business Insider via AOL (via search summary)
+- [Spotlight: Snapchat creator payouts (David Dobrik)](https://tubefilter.com/2021/01/15/spotlight-snapchat-creator-payouts-david-dobrik/), Tubefilter, 2021-01-15 (via search summary)
+- [Creators on the Rise: Cam Casey](https://www.tubefilter.com/2021/07/07/creators-on-the-rise-cam-casey/amp/), Tubefilter, 2021-07-07 (via search summary)
+- [On the Podcast: Can Snapchat give away $1 million a day forever?](https://www.tubefilter.com/2021/01/22/on-the-podcast-can-snapchat-give-away-1-million-a-day-forever/), Tubefilter, 2021-01-22 (via search summary)
+- [On the Podcast: Snap's serving up the dough (Jim Shepherd)](https://www.tubefilter.com/2023/10/20/on-the-podcast-jim-shepherd-snapchat-spotlight-revenue-split/), Tubefilter, 2023-10-20 (via search summary)
+- [Snapchat is paying creators millions for viral content on Spotlight](https://www.complex.com/life/2021/01/snapchat-is-paying-creators-millions-viral-content-spotlight), Complex, 2021-01 (via search summary)
+- [A 19yo made $2.7m in a month using Snapchat](https://www.indiehackers.com/post/a-19yo-made-2-7m-in-a-month-using-snapchat-8549af1aba), Indie Hackers (secondary; figures unverified) (via search summary)
+- Lead not read: [Tubefilter, 2021-12-14](https://www.tubefilter.com/2021/12/14/snapchat-spotlight-250-million-dollars-12000-creators/amp/) — the URL suggests a 2021 Spotlight payout total across creators; text not seen, so no figure is used.
+
+**Lil Nas X, "Old Town Road" (CS-20)**
+- [Lil Nas X's havoc-wreaking meme is a hit. He's as surprised as you are](https://www.rollingstone.com/music/music-features/lil-nas-x-old-town-road-country-trap-interview-815846/), Rolling Stone (via search summary)
+- [Wrangler on his booty: Lil Nas X on the making and the magic of "Old Town Road"](https://www.npr.org/2019/04/10/711167412/wrangler-on-his-booty-lil-nas-x-on-the-making-and-the-magic-of-old-town-road), NPR, 2019-04-10 (via search summary)
+- [Lil Nas X takes the Old Town Road from TikTok to the top of the charts](https://newsroom.tiktok.com/lil-nas-x-takes-the-old-town-road-from-tiktok-to-the-top-of-the-charts/?lang=en), TikTok Newsroom, 2019-04-05 (platform promotional post) (via search summary)
+- [Lil Nas X discusses Billboard country chart removal, viral success on TikTok](https://www.spinmagazine.com/2019/03/lil-nas-x-discusses-billboard-country-chart-removal-viral-success-on-tiktok/), Spin, 2019-03 (via search summary)
+- [Lil Nas X interview (Old Town Road, Billy Ray Cyrus, Young Thug)](https://www.dazeddigital.com/music/article/45415/1/lil-nas-x-interview-old-town-road-billy-ray-cyrus-young-thug), Dazed (via search summary)
+- [Old Town Road](https://en.wikipedia.org/wiki/Old_Town_Road) and [Lil Nas X](https://www.wikipedia.org/wiki/Lil%20Nas%20X), Wikipedia (via search summary)
+- [Old Town Road](https://knowyourmeme.com/memes/old-town-road), Know Your Meme (via search summary)
+- [Lil Nas X lassos the record for longest-running No. 1 song in U.S. chart history](https://kqed.org/arts/13862433/lil-nas-x-lassos-the-record-for-longest-running-no-1-song-in-u-s-chart-history), KQED, 2019 (via search summary)
+- [The history of "Old Town Road"](https://www.highsnobiety.com/p/lil-nas-x-old-town-road-history), Highsnobiety (via search summary; the summary did not say which history piece carried the rodeo-clip detail)
+
+**KL BRO Biju Rithvik (CS-21)**
+- [KL Bro Biju Rithvik: Kannur bus driver to India's most subscribed YouTuber](https://www.keralakaumudi.com/en/lifestyle/general/kl-bro-biju-rithvik-kannur-bus-driver-indias-most-subscribed-youtuber-1833457), Kerala Kaumudi (via search summary)
+- [KL Bro Biju](https://en.wikipedia.org/wiki/KL_Bro_Biju), Wikipedia (via search summary)
+- [KL BRO Biju Rithvik YouTube stats](https://vidiq.com/youtube-stats/channel/@klbrobijurithvik1/index.md), vidIQ (vendor), snapshot 2026-12-11 (via search summary)
+- [Indian creators are dominating YouTube Shorts to the tune of 1 trillion views](https://www.tubefilter.com/2024/08/08/india-youtube-shorts-one-trillion-views/amp/), Tubefilter, 2024-08-08 (via search summary)
+- [YouTube Shorts now has trillions of views in India: CEO Neal Mohan](https://thehansindia.com/business/youtube-shorts-now-has-trillions-of-views-in-india-ceo-neal-mohan-897671), The Hans India (via search summary)
+- [5 ways YouTube Shorts can help superpower your channel](https://blog.google/intl/en-in/products/platforms/5-ways-youtube-shorts-can-help-superpower-your-channel/) and [Two years of YouTube Shorts](https://blog.google/intl/en-in/products/platforms/two-years-of-youtube-shorts-what-weve-learned-so-far/), Google India blog (official) (via search summary; the summary did not say which post carries each quote)
+- ['We're proud of how quickly YouTube Shorts has become popular in India'](https://www.exchange4media.com/digital-news/were-proud-of-how-quickly-youtube-shorts-has-become-popular-in-india-123129.html), exchange4media, and [What moves India has the potential to shape the world](https://stgcms.storyboard18.com/?p=2277), Storyboard18 (via search summary; source of the Hindi-content remark is one of these)
+
 **Research references (bibliographic; no URL retrieved this session)**
 - Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., & Pollak, S. D. (2019). Emotional expressions reconsidered. *Psychological Science in the Public Interest*, 20(1).
 - Berger, J., & Milkman, K. L. (2012). What makes online content viral? *Journal of Marketing Research*, 49(2).
@@ -1158,3 +1491,18 @@ this session). "(via search summary)" applies to every URL below.
    interview.
 8. **Nas Daily accuracy criticism** and the **MrBeast production / Beast Games allegations** were
    only touched on; they matter for the ethics guidance.
+9. **Update to gap 2 (2026-12-20, second pass).** Gaming (CS-18), Snapchat Spotlight (CS-19), a music
+   breakthrough (CS-20) and a non-English market (CS-21) are now covered. Still missing: **Mark Rober**
+   (searches found only long-form material: a Business Insider interview, reported by
+   [Entrepreneur](https://www.entrepreneur.com/business-news/he-has-85-7-million-youtube-subscribers-this-is-how-to-differentiate-your-videos-from-ai-slop),
+   on competing with AI slop by doing noteworthy things in the real world, and a
+   [WorkLife podcast transcript](https://www.ted.com/podcasts/why-chasing-the-algorithm-leads-to-burnout-with-mark-rober-transcript)
+   on not posting to a fixed schedule — both via search summary; nothing on his Shorts), a Facebook Reels-native creator, a Douyin
+   or Kuaishou case, a dance creator, an animal account and a B2B brand.
+10. **New cases are thin.** CS-18 rests on one 2021 profile; CS-19's earnings figures conflict; CS-21
+    has no creator statement and we did not confirm whether its skits rely on Malayalam dialogue
+    (read the Malayalam interviews and the December 2025 Indian Express long read); CS-20's quotes
+    should be checked against Rolling Stone and NPR before public use.
+11. **Snapchat Spotlight after 2025.** No case covers a creator who succeeded under Snap's Unified
+    Monetization Program (over 1 min, thresholds). CS-19 describes a payout system that no longer
+    exists in that form.
