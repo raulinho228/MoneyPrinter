@@ -13,12 +13,13 @@
 
 ## Next (highest priority first)
 
-- [ ] Find official keyword/search guidance for TikTok, YouTube and Instagram captions (none found in session 1).
-- [ ] Verify the unverified/reported specs in `data/platforms.json`; update statuses.
-- [ ] Verify YouTube 2027 YPP thresholds and the July 2026 inauthentic-content clarification.
-- [ ] Add URLs for the † citations in `research/attention.md`.
+- [ ] When the help-centre hosts are allowed: open each official page behind the `reported`/`unverified`
+      specs in `data/platforms.json`, the Facebook Reels system card and the YouTube YPP/inauthentic-content
+      pages; update statuses and findings.
+
+- [ ] Add URLs for the remaining 10 † citations in `research/attention.md` (mostly books).
 - [ ] Run the first experiments (EXP-02 hook text, EXP-03 payoff timing, EXP-13 pipeline vs default).
-- [ ] Add gaming, Snapchat, music and non-English case studies.
+- [ ] Add Mark Rober / science-engineering and more non-English case studies.
 
 ## Later
 
@@ -26,6 +27,12 @@
       scripts don't depend on the LLM copying text (needs a separate, reviewed change to Backend).
 - [ ] Optional: audio/visual analysis of rendered videos (cut detection, loudness) with FFmpeg.
 - [ ] Monthly: fill `reports/monthly-review.md`; re-check platform specs and policies.
+
+## Done (session 2, 2026-12-20/21)
+
+- [x] Platform specs and policy re-check; MoneyPrinter input risks (Pexels, TikTok TTS)
+- [x] Psychology/attention, search/trends/niches/personas/editing, case-study and policy gaps closed
+- [x] MASTER_KNOWLEDGE, knowledge gaps and progress report updated
 
 ## Done (session 1, 2026-12-20)
 

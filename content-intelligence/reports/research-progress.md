@@ -3,6 +3,21 @@
 > Scope: what has been researched and built, when, and what changed. Newest session first.
 > Related: [TODO](../TODO.md) · [knowledge gaps](./knowledge-gaps.md) · [ROADMAP](../ROADMAP.md) · [MASTER_KNOWLEDGE](../MASTER_KNOWLEDGE.md)
 
+## Session 2 · 2026-12-20/21 — finishing the research
+
+| Area | What was added |
+|------|----------------|
+| Platform specs and policies | Re-check of YouTube (title, description, hashtags, 2027 YPP, July 2026 inauthentic content), Instagram (upload length, 5-hashtag cap, search indexing IGR-30, political content IGR-31), Snapchat (length, monetisation SNP-15, originality SNP-16), Facebook (monetisation FBR-18), TikTok (upload/caption limits, AI labels, Creator Rewards, US JV, posting-frequency claim TT-32, Commercial Music Library TT-33); `data/platforms.json` statuses updated |
+| MoneyPrinter inputs | Pexels licence limits and the unofficial TikTok TTS endpoint risk (F-41; docs) |
+| Psychology / attention | PSY-36–45 (commenting, parasocial, regulation incl. EU DSA finding against TikTok and March 2026 US verdicts, spot-checked against the Commission release and NPR); 22 of 32 citation URLs |
+| Search, trends, niches, audience, editing | CPY-25, TRD-21–23, NIC-22, AUD-18, EDT-20/28 re-checks, sourced speaking-rate table |
+| Case studies / policies / audiences | CS-18–21 (gaming, Snapchat, music, India regional-language), game/sports/Meta-music policy notes, PLT-21 (non-US audiences) |
+| Integration | MASTER_KNOWLEDGE principles 8a–8c, 26a–26b and new myths; knowledge-gaps rewritten |
+
+Method: three research agents with a 25-search cap each plus direct verification; official help
+centres are still blocked by the network settings, so citations remain "(via search summary)".
+The usage limit stopped one agent at its last step; its saved work was reviewed and completed.
+
 ## Session 1 · 2026-12-20
 
 ### Completed

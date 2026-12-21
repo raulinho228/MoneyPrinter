@@ -51,6 +51,19 @@
    loses recommendation ([PLT-12](research/platform-algorithms.md), [IGR-26](research/instagram-reels.md),
    [YTS-28](research/youtube-shorts.md), [TT-30](research/tiktok.md)). [V]
 
+8a. **Regulators now treat addictive feed design as a legal risk.** The European Commission
+   preliminarily found TikTok's design (infinite scroll, autoplay, notifications, personalised
+   recommendations) in breach of the DSA (2026-02-06); US juries found Meta and Google negligent over
+   design harms to a young user (2026-03) ([PSY-40](research/psychology.md)–[PSY-45](research/psychology.md)). [V]
+   For creators: no fake urgency, no exploitative variable-reward tricks, extra care with minors.
+8b. **Search reads different text on each platform.** YouTube names title, tags, description and the
+   video's content; Instagram names usernames, bios, captions, hashtags and places, and public
+   professional-account posts are indexed by Google/Bing since 2025-07-10; TikTok publishes nothing on
+   reading on-screen text or speech ([CPY-25](research/copywriting.md), [IGR-30](research/instagram-reels.md)). [V]
+8c. **Short video is a mainstream news habit outside the US,** strongest in Southeast Asia, Africa and
+   Latin America and weakest in Western Europe — localise hooks, references and platform priority by
+   country, not just age ([PLT-21](research/platform-algorithms.md)). [S]
+
 ### B. How attention works (why people stop, stay and leave)
 
 9. **The first frame works before the video "starts".** Feed content can register in about a
@@ -110,6 +123,13 @@
     [story-length matrix](databases/storytelling-frameworks.md)). [H]
 26. **Stories help understanding and memory a lot, persuasion a little**
     ([STO-22](research/storytelling.md), [STO-27](research/storytelling.md)). [S]
+26a. **Trends are short.** In measured TikTok data (Australia; Publicis with TikTok) the median hashtag
+    trend lasted about 3 days and only about 27% lasted beyond 14 days; sound lifespans quoted online are
+    unsourced ([TRD-21](research/trends.md), [TRD-23](research/trends.md)). [M] Ship trend videos fast or
+    make the evergreen version.
+26b. **Comments are social acts:** people write comments mainly to interact and read them for
+    information and entertainment; give viewers something to say to someone, not bait
+    ([PSY-36](research/psychology.md), [PSY-28](research/psychology.md)). [M]
 27. **Write for the ear, test aloud, avoid machine-sounding phrasing**
     ([CPY-17](research/copywriting.md), [CPY-18](research/copywriting.md),
     [CPY-20](research/copywriting.md)). [O]
@@ -138,7 +158,10 @@
 | "Post N times a day" | No official cadence | [TT-26](research/tiktok.md), [YTS-05](research/youtube-shorts.md) |
 | "Spoilers ruin enjoyment" / "spoilers improve it" | Contested both ways | [PSY-12](research/psychology.md), [STO-15](research/storytelling.md) |
 | "Platforms normalise to −14 LUFS" | Undocumented by short-form platforms | [EDT-28](research/editing.md) |
-| "Hashtags drive reach" | Classification aids with caps (Instagram: 5) | [PLT-16](research/platform-algorithms.md), [IGR-21](research/instagram-reels.md) |
+| "Hashtags drive reach" | Classification aids with caps (Instagram: 5; Mosseri: they help search, not reach) | [PLT-16](research/platform-algorithms.md), [IGR-21](research/instagram-reels.md) |
+| "TikTok says post 1–4 times a day" | No current official page found | [TT-32](research/tiktok.md) |
+| "The narrower the niche, the better" | Little evidence; one study points the other way | [NIC-22](research/niches.md) |
+| "Parasocial fans are lonely people" | Meta-analysis: bonds extend normal social life | [PSY-38](research/psychology.md) |
 
 ## Platform cheat sheet
 
