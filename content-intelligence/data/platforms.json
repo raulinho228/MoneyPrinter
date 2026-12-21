@@ -1,6 +1,6 @@
 {
   "_about": "Platform specs and adaptation notes used by `python -m shortform_intel platform`. Every spec has a status: 'verified' (official source seen), 'reported' (reputable press or vendor reporting of an official change, official page not opened), or 'unverified' (commonly published value we could not confirm). 'planning_value' is the conservative number the checker uses; re-verify anything that is not 'verified' before relying on it. Details and sources: research/<platform>.md.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "platforms": {
     "tiktok": {
       "name": "TikTok",
@@ -9,17 +9,18 @@
         "max_length_s": {
           "planning_value": 600,
           "status": "reported",
-          "note": "In-app recording up to 10 minutes (Feb 2022). Uploads via TikTok Studio: Help Center reportedly says up to 30 minutes on web, Creator Academy (updated 2026-01-13) reportedly up to 60 minutes; some accounts get 60-minute app uploads. Planning value stays at 10 minutes for short-form.",
+          "note": "In-app recording up to 10 minutes (2022). TikTok Support (via search summary, 2026-12-21): TikTok Studio web uploads up to 30 minutes and under 10 GB (MP4/WebM, at least 720x1280); 60-minute app uploads reported for some accounts. Planning value stays at 10 minutes for short-form.",
           "source": "https://techcrunch.com/2022/02/28/tiktok-expands-max-video-length-to-10-minutes-up-from-3-minutes/",
           "date": "2022-02-28",
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
         },
         "monetization_min_length_s": {
           "planning_value": 60,
           "status": "verified",
-          "note": "Creator Rewards Program pays only for videos over 1 minute (qualified views of 5 s+).",
+          "note": "TikTok Support (via search summary, 2026-12-21): original videos at least 1 minute; 10,000 followers, 100,000 views in 30 days, Personal account, 18+; rewards start after 1,000 qualified For You views (unique, 5 s+, not paid/promoted/fraudulent/disliked).",
           "source": "https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program?lang=en",
-          "date": "2024-03-18"
+          "date": "2024-03-18",
+          "checked": "2026-12-21"
         },
         "aspect_ratio": {
           "planning_value": "9:16",
@@ -87,14 +88,16 @@
           "status": "verified",
           "note": "Since 15 Oct 2024, square or vertical uploads up to 3 minutes are Shorts. Some music/artist-channel exceptions apply.",
           "source": "https://support.google.com/youtube/answer/15424877",
-          "date": "2024-10-15"
+          "date": "2024-10-15",
+          "checked": "2026-12-21"
         },
         "content_id_over_60s": {
           "planning_value": 60,
-          "status": "reported",
-          "note": "Shorts longer than 1 minute with an active Content ID claim may be blocked globally; keep claimed music to Shorts of 60 s or less. Confirm in research/youtube-shorts.md.",
+          "status": "verified",
+          "note": "YouTube Help (opened 2026-12-21): any Short over one minute with an active copyright claim of any type (including manual claims) is blocked. Most songs from YouTube's library can be used for up to 90 s in a 3-minute Short; some tracks are limited to 60 or 30 s; YouTube Audio Library music is not claimed.",
           "source": "https://support.google.com/youtube/answer/15424877",
-          "date": "2024-10-15"
+          "date": "2024-10-15",
+          "checked": "2026-12-21"
         },
         "aspect_ratio": {
           "planning_value": "9:16",
@@ -111,23 +114,30 @@
         "title_limit_chars": {
           "planning_value": 100,
           "status": "verified",
-          "note": "YouTube Help (Edit video settings) sets the title limit at 100 characters; angle brackets are invalid. Read via search summary. Titles display truncated well before 100 characters (aim for ~60).",
+          "note": "YouTube Help (opened 2026-12-21): 'Video titles have a character limit of 100 characters'. Displayed titles truncate well before that (aim ~60).",
           "source": "https://support.google.com/youtube/answer/57404",
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
         },
         "description_limit_chars": {
           "planning_value": 5000,
           "status": "verified",
-          "note": "YouTube Help (Edit video details) sets the description limit at 5,000 characters (one third-party tool says bytes). Read via search summary.",
+          "note": "YouTube Help (opened 2026-12-21): 'Video descriptions have a character limit of 5,000 characters'.",
           "source": "https://support.google.com/youtube/answer/187594",
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
         },
         "hashtag_limit": {
-          "planning_value": 15,
-          "status": "reported",
-          "note": "Contested: research/youtube-shorts.md YTS-16 read the official page (via search summary) as 'more than 60 hashtags and all are ignored'; third-party guides consistently say more than 15. Planning value 15 is safe under either rule. Use 1-3 relevant hashtags.",
+          "planning_value": 60,
+          "status": "verified",
+          "note": "YouTube Help (opened 2026-12-21): more than 60 hashtags and every hashtag on the video is ignored; over-tagging may get the video removed from uploads or search. Up to 3 hashtags show by the title. Use 1-3 relevant hashtags. The 'more than 15' figure in third-party guides is outdated.",
           "source": "https://support.google.com/youtube/answer/6390658",
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
+        },
+        "monetization_note": {
+          "planning_value": null,
+          "status": "verified",
+          "note": "From 2027-02-01: Shorts Creator Pool earnings need 10M qualified Shorts views in the last 90 days; new YPP applicants need 1,000 subscribers + 8,000 watch hours (365 d) or 20M Shorts views (90 d).",
+          "source": "https://support.google.com/youtube/answer/12843009",
+          "checked": "2026-12-21"
         }
       },
       "safe_zone": {
@@ -164,11 +174,11 @@
       "specs": {
         "max_length_s": {
           "planning_value": 180,
-          "status": "reported",
-          "note": "3 minutes from Jan 2025. 2026 guides citing Instagram's Help Center report uploads up to 20 minutes, but Reels over 3 minutes reportedly are not recommended to non-followers; planning value uses the 3-minute recommendation limit.",
-          "source": "research/instagram-reels.md#specs-table",
+          "status": "verified",
+          "note": "Instagram Help (official text via search summary, 2026-12-21): Reels can be recorded and edited up to 20 minutes, and Reels over 3 minutes won't be recommended to new audiences. Planning value uses the 3-minute recommendation limit.",
+          "source": "https://help.instagram.com/2720958398006062/",
           "date": "2025-01-19",
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
         },
         "aspect_ratio": {
           "planning_value": "9:16",
@@ -191,17 +201,17 @@
         "hashtag_limit": {
           "planning_value": 5,
           "status": "reported",
-          "note": "Adam Mosseri announced on 2025-12-19 that the limit for Reels and posts is being gradually reduced from 30 to 5; he said hashtags help search but do not increase reach.",
+          "note": "Mosseri announced on 2025-12-19 a gradual reduction from 30 to 5 hashtags per Reel/post; Instagram's hashtag help page (via search summary, 2026-12-21) still says 30, apparently not yet updated. Plan for 5.",
           "source": "https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/",
           "date": "2025-12-18",
           "checked": "2026-12-20"
         },
         "max_upload_s": {
           "planning_value": 1200,
-          "status": "reported",
-          "note": "Up to 20 minutes reported by multiple 2026 guides citing the Help Center (checked 2026-11 by one guide); not opened directly.",
-          "source": "https://instapect.com/blog/instagram-reel-length",
-          "checked": "2026-12-20"
+          "status": "verified",
+          "note": "Instagram Help (via search summary, 2026-12-21): up to 20 minutes.",
+          "source": "https://help.instagram.com/2720958398006062/",
+          "checked": "2026-12-21"
         }
       },
       "safe_zone": {
@@ -306,12 +316,19 @@
           "source": "research/snapchat-spotlight.md"
         },
         "monetization_min_length_s": {
-          "planning_value": 60,
+          "planning_value": 30,
           "status": "verified",
-          "note": "Snap Newsroom (2024-12-16, via search summary): Spotlight videos must be longer than 1 minute to be monetisable under the unified monetisation programme. See research/snapchat-spotlight.md.",
-          "source": "research/snapchat-spotlight.md",
+          "note": "Snap help page (opened 2026-12-21): Spotlight videos must be at least 30 seconds long to earn revenue (supersedes the 2024 '> 1 minute'). Invitation criteria: 50,000 followers and 15,000 hours view time in 28 days (3,000 from Spotlight); from 2026-05-07, 100 hours of Spotlight view time in 28 days for maximum rewards.",
+          "source": "https://help.snapchat.com/hc/en-us/articles/14669003687444-About-Snapchat-s-Monetization-Program",
           "date": "2024-12-16",
-          "checked": "2026-12-20"
+          "checked": "2026-12-21"
+        },
+        "min_length_s": {
+          "planning_value": 5,
+          "status": "verified",
+          "note": "Snap help page (opened 2026-12-21): the Spotlight Post button appears for videos 5 seconds or longer (users 16+, enabled regions).",
+          "source": "https://help.snapchat.com/hc/en-us/articles/7012288096532-How-do-I-post-Snaps-to-Spotlight",
+          "checked": "2026-12-21"
         }
       },
       "safe_zone": {

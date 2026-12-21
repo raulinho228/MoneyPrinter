@@ -437,6 +437,17 @@ as defaults to check, not facts.
 - **Evidence:** [V] (Meta/Mosseri statements via reporting) (dated 2025-01) · **Confidence:** Medium
 - **Sources:** [Meta to phase back in political content on Facebook, Instagram and Threads](https://techcrunch.com/2025/01/07/meta-to-phase-back-in-political-content-on-facebook-instagram-and-threads), TechCrunch, 2025-01-07 (via search summary); [Threads and Instagram will recommend political content after all](https://www.engadget.com/social-media/threads-and-instagram-will-recommend-political-content-after-all-232343107.html), Engadget (via search summary); [Meta is limiting how much political content users see](https://www.npr.org/2024/03/25/1240737627/meta-limit-political-content-instagram-opt-out), NPR, 2024-03-25 (superseded context, via search summary). Accessed 2026-12-20.
 
+### IGR-32: The Instagram Reels Chaining system card's named predictions (opened 2026-12-21)
+- **What:** Meta's Transparency Center card "Instagram Reels Chaining" (rendered and read 2026-12-21) says a lightweight model selects approximately **100** of the most relevant reels before scoring. Named predictions include: how likely you are to **watch less than three seconds** of a reel; to **watch more of a reel than 95% of users who watched reels of the same length**; to comment; to reshare; to **share a reel off Instagram**; to follow the author; to use the reel's audio in your own reel; to click a tall reel in Explore to view it full screen; and to tap "Interested" when the Interested/Not interested options appear.
+- **Implications:** (1) The skip prediction (< 3 s) matches the skip-rate metric (IGR-08): the first three seconds are explicitly modelled. (2) Watch time is judged **relative to reels of the same length** — official support for comparing videos only within length bands ([RET-06](./retention.md)). (3) Sharing (in and off the app), following and audio reuse are named outcomes.
+- **Evidence:** [V] (official card opened 2026-12-21) · **Confidence:** High
+- **Sources:** [Instagram Reels Chaining](https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/), Meta Transparency Center, accessed 2026-12-21.
+
+### IGR-33: Instagram Help: Reels up to 20 minutes; Reels over 3 minutes are not recommended to new audiences
+- **What:** Instagram's Help Center (official page content via search restricted to help.instagram.com, 2026-12-21; the page could not be rendered from this environment) says "You can record and edit videos up to 20 minutes with Instagram Reels" and "Reels over 3 minutes won't be recommended to new audiences." Instagram's hashtag help page still says up to 30 tags per post; it appears to predate the five-hashtag cap announced by Adam Mosseri on 2025-12-19 (IGR-21), which is rolling out gradually.
+- **Evidence:** [V] (official help text via search summary) · **Confidence:** Medium-High
+- **Sources:** [Record a reel on Instagram](https://help.instagram.com/2720958398006062/); [How do I use hashtags?](https://help.instagram.com/351460621611097) — Instagram Help Center (via search summary), accessed 2026-12-21.
+
 ## Practical checklist
 
 - Export every Reel from the edit project without any other platform's watermark.

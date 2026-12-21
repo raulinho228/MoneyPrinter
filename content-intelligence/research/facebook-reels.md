@@ -252,6 +252,12 @@ See [platform adaptation](../frameworks/platform-adaptation.md) for the cross-pl
 - **Evidence:** [V] (Meta newsroom via search summary) + [O] (third-party criteria) · **Confidence:** Medium
 - **Sources:** [Creator Fast Track: a new way to quickly grow your audience and earn money on Facebook](https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/), Meta Newsroom, 2026-03-18 (via search summary); [Facebook launches a new monetization program to attract popular creators from TikTok, YouTube](https://techcrunch.com/2026/03/18/facebook-launches-a-new-monetization-program-to-attract-popular-creators-from-tiktok-youtube/), TechCrunch, 2026-03-18 (via search summary); [How to make money on Facebook in 2026](https://buffer.com/resources/how-to-make-money-on-facebook/), Buffer (via search summary). Accessed 2026-12-20.
 
+### FBR-19: The Facebook Reels system card's named predictions (opened 2026-12-21)
+- **What:** Meta's Transparency Center card for Facebook Reels (rendered and read 2026-12-21) describes the pipeline (gather inventory from followed and similar accounts plus a sequence model; apply input signals such as reel length, similarity and topic match; a lightweight model narrows the set; integrity processes; prediction models; rank by relevance score). The significant predictions it lists are: how long you're likely to watch a reel; how likely you are to keep watching reels after opening one in full screen; to click a reel in Feed to view it full screen; to like a reel; to **watch a reel rather than skip past it**; to **watch a reel to completion**; to ask to see less content like this; to hide a reel; to start a viewing session after clicking a reel rather than leaving; and to move on to the next reel. Input signals include total watch time from people who watched to the end, completions in Feed, view counts, topic match and the author. If Facebook and Instagram are in the same Meta account, Instagram activity (likes, saves, shares, comments, watches) can inform predictions.
+- **Implication:** On Facebook, watching (not skipping, finishing, continuing the session) dominates the named predictions; shares and comments appear as input signals rather than named predictions.
+- **Evidence:** [V] (official card opened 2026-12-21) · **Confidence:** High
+- **Sources:** [Facebook Reels AI system](https://transparency.meta.com/features/explaining-ranking/fb-reels/), Meta Transparency Center, accessed 2026-12-21.
+
 ## Practical checklist
 
 - Read the live Facebook Reels system card on transparency.meta.com before each quarterly planning cycle.
@@ -312,7 +318,7 @@ See [platform adaptation](../frameworks/platform-adaptation.md) for the cross-pl
 
 ## Open questions / gaps
 
-- **Full system card.** The complete list of Facebook Reels predictions and signals (and the "Reels chaining" card) needs reading on the live Transparency Center page; summaries were partial.
+- **Full system card.** Named predictions now recorded (FBR-19, read 2026-12-21); the "Reels chaining" card is not covered. Previous note: The complete list of Facebook Reels predictions and signals (and the "Reels chaining" card) needs reading on the live Transparency Center page; summaries were partial.
 - **Survey model.** The reported January 2026 "User True Interest Survey" model is unconfirmed.
 - **Specs.** Recommended resolution, frame rate, file size, caption and hashtag limits, cover and safe zones for Facebook Reels were not confirmed from Meta this session.
 - **Facebook-specific metrics.** Definitions of views, retention and any skip-rate equivalent in Facebook insights were not researched.

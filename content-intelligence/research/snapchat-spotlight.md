@@ -179,7 +179,7 @@ are flagged as dated.
 | Max length (camera recording) | 3 minutes (since March 2024) | Snap Newsroom 2024-03-28 (via search summary) |
 | Max length (upload) | 5 minutes for Chats, Stories and Spotlight | Snap Newsroom 2024-03-28 (via search summary) |
 | Old limits (superseded) | 5–60 seconds | Third-party guides, dated (via search summary) |
-| Monetisable Spotlight length | Longer than 1 minute | Snap Newsroom 2024-12-16 (via search summary) |
+| Monetisable Spotlight length | At least 30 seconds (current help page, opened 2026-12-21); the 2024 newsroom said longer than 1 minute (superseded) | [About Snapchat's Monetization Program](https://help.snapchat.com/hc/en-us/articles/14669003687444-About-Snapchat-s-Monetization-Program) |
 | Orientation | Portrait (vertical) | Third-party guide (via search summary); official pixel spec not verified this session |
 | Links / attachments | Not allowed on Spotlight Snaps; off-platform links ineligible for recommendation | Snap recommendation guidelines 2024-05-13; third-party guide (via search summary) |
 | Strobe / flashing | Needs a warning or is ineligible | Snap recommendation guidelines (via search summary) |
@@ -220,8 +220,8 @@ See [platform adaptation](../frameworks/platform-adaptation.md).
 
 ## Additions (re-check 2026-12-20)
 
-### SNP-15: Unified monetisation (from 2025-02-01) is invite-only with high thresholds
-- **What:** Snap's Unified Monetization Program replaced Spotlight Rewards (which ended 2025-01-31) from 2025-02-01. Snap's December 2024 announcement listed at least **50,000 followers**, at least **25 posts per month** to Saved Stories or Spotlight, and posting on at least **10 of the last 28 days**; view-time thresholds are reported differently by different outlets (e.g. 12,000 or 15,000 hours of view time in 28 days, one source citing at least 3,000 from Spotlight). Invitations are sent to qualifying creators; meeting the criteria does not guarantee entry. Spotlight videos must be longer than 1 minute to be monetised (SNP specs table).
+### SNP-15: Unified monetisation (from 2025-02-01) is invite-only with high thresholds (partly superseded by SNP-18)
+- **What:** Snap's Unified Monetization Program replaced Spotlight Rewards (which ended 2025-01-31) from 2025-02-01. Snap's December 2024 announcement listed at least **50,000 followers**, at least **25 posts per month** to Saved Stories or Spotlight, and posting on at least **10 of the last 28 days**; view-time thresholds are reported differently by different outlets (e.g. 12,000 or 15,000 hours of view time in 28 days, one source citing at least 3,000 from Spotlight). Invitations are sent to qualifying creators; meeting the criteria does not guarantee entry. ~~Spotlight videos must be longer than 1 minute to be monetised~~ (superseded: the current help page says at least 30 seconds, and gives the view-time criterion as 15,000 hours in 28 days with 3,000 from Spotlight — see SNP-18).
 - **How it works:** Revenue comes from ads inserted in eligible Stories and Spotlight videos.
 - **When to use:** Plan Spotlight as reach for creators below the bar; for monetisation, the volume requirement (25+ posts/month) shapes the production plan.
 - **When NOT to use:** Do not quote a single view-time figure as official until confirmed on Snap's help page.
@@ -234,6 +234,18 @@ See [platform adaptation](../frameworks/platform-adaptation.md).
 - **When NOT to use:** Do not mass-produce AI or template content for Spotlight expecting distribution.
 - **Evidence:** [V] (Snap policy pages via search summary) + [O] (watermark claim) · **Confidence:** Medium
 - **Sources:** [Content Guidelines for Recommendation Eligibility](https://snap.com/content-recommendation-guidelines), Snap (via search summary); [Creator Monetization Policy](https://values.snap.com/policy/creator-monetization-policy), Snap (via search summary); [Spotlight Terms](https://snap.com/terms/spotlight-terms), Snap (via search summary). Accessed 2026-12-20.
+
+### SNP-17: Snap's current official description of Spotlight ranking (help page)
+- **What:** Snap's help page "How We Rank Content on Spotlight" (opened 2026-12-21) says the indicators that "tend to have the highest importance" for Spotlight are: the viewer's country, language, age and gender (to show local, appropriate content); content or creators similar to what the viewer has been watching or engaging with; information about the content such as posted location, language and hashtags; and content the viewer chose to hide or report. Lower-importance indicators include preferred content categories and information about the creator (country, language, and whether the creator is liked by similar users). Predictions produce a score per item; ranking then applies "further adjustments and limits so a diverse range of content is shown." Users are grouped with similar users in their age group. This supersedes the 2020 statement as the current description (SNP-01).
+- **How to use it:** Localise (language, location tag), use accurate #topics/hashtags, and expect early distribution to similar-demographic viewers.
+- **Evidence:** [V] (official help page opened 2026-12-21) · **Confidence:** High
+- **Sources:** [How We Rank Content on Spotlight](https://help.snapchat.com/hc/en-us/articles/8961653169940-How-We-Rank-Content-on-Spotlight), Snapchat Support, accessed 2026-12-21.
+
+### SNP-18: Official monetisation and posting rules (help pages, current)
+- **What:** Snap's "About Snapchat's Monetization Program" page (opened 2026-12-21): invitation criteria are at least **50,000 followers** and **15,000 hours of view time over the last 28 days, with at least 3,000 of those hours from Spotlight**, age 18+ (or local majority), and original, advertiser-friendly content; ads are served mainly according to time spent watching a creator's Stories and Spotlights; **"In order for Spotlight videos to be eligible to earn revenue, they must be at least 30 seconds long"**; from **2026-05-07** creators must keep at least **100 hours of Total Spotlight View Time over 28 days** to qualify for maximum Creator Rewards (shown under "Daily Rewards Eligibility" in Insights). "How do I post Snaps to Spotlight?": the Post button appears for users 16+, in enabled regions, for videos **5 seconds or longer**; an **"Add AI Label"** toggle is provided for AI-made content; posts are also shared to the creator's Story by default.
+- **Supersedes:** the "> 1 minute" monetisable length (2024 newsroom) and the conflicting view-time figures in SNP-15.
+- **Evidence:** [V] (official help pages opened 2026-12-21) · **Confidence:** High
+- **Sources:** [About Snapchat's Monetization Program](https://help.snapchat.com/hc/en-us/articles/14669003687444-About-Snapchat-s-Monetization-Program); [How do I post Snaps to Spotlight?](https://help.snapchat.com/hc/en-us/articles/7012288096532-How-do-I-post-Snaps-to-Spotlight). Snapchat Support, accessed 2026-12-21.
 
 ## Practical checklist
 

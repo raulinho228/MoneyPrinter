@@ -109,8 +109,9 @@
     ([RET-12](research/retention.md), [RET-13](research/retention.md), [RET-27](research/retention.md)). [M]
 21. **Endings are remembered disproportionately: make the payoff the peak and end fast**
     ([RET-24](research/retention.md), [RET-31](research/retention.md)). [M]/[O]
-22. **Length confounds watch time.** Compare videos only within similar lengths; no platform says
-    longer ranks better ([RET-06](research/retention.md), [PLT-13](research/platform-algorithms.md)). [M]/[V]
+22. **Length confounds watch time.** Compare videos only within similar lengths — Instagram's own
+    system card predicts watching "more of a reel than 95% of users who watched reels of the same length"
+    ([IGR-32](research/instagram-reels.md)); no platform says longer ranks better ([RET-06](research/retention.md), [PLT-13](research/platform-algorithms.md)). [M]/[V]
 
 ### D. Story and writing
 
@@ -160,6 +161,7 @@
 | "Platforms normalise to −14 LUFS" | Undocumented by short-form platforms | [EDT-28](research/editing.md) |
 | "Hashtags drive reach" | Classification aids with caps (Instagram: 5; Mosseri: they help search, not reach) | [PLT-16](research/platform-algorithms.md), [IGR-21](research/instagram-reels.md) |
 | "TikTok says post 1–4 times a day" | No current official page found | [TT-32](research/tiktok.md) |
+| "YouTube ignores all hashtags if you use more than 15" | Official page says more than 60 (and only 3 show by the title) | [YTS-32](research/youtube-shorts.md) |
 | "The narrower the niche, the better" | Little evidence; one study points the other way | [NIC-22](research/niches.md) |
 | "Parasocial fans are lonely people" | Meta-analysis: bonds extend normal social life | [PSY-38](research/psychology.md) |
 
@@ -170,7 +172,7 @@
 | Graph | Interest | Interest | Interest + social | Social + interest | Mixed |
 | Opening metric | Retention graph | Viewed vs swiped away [V] | Skip rate [V] | Retention | — |
 | Length | ≤ 10 min in app; Studio uploads 30–60 min (reported) | ≤ 3 min [V] | Recommended ≤ 3 min; uploads to 20 min (reported) | No cap (reported 2025) | ≤ 3 min recorded / 5 min uploaded [V] |
-| Money | Creator Rewards: > 1 min only [V] | Shorts pool needs 10M qualified views/90 d from 2027-02-01; new YPP bar 8,000 h or 20M Shorts views (reported) | Bonuses, gifts, subscriptions | Content Monetization (invite-only); Creator Fast Track (2026) | Unified programme: invite-only, 50K followers, videos > 1 min [V] |
+| Money | Creator Rewards: > 1 min only [V] | Shorts pool needs 10M qualified views/90 d from 2027-02-01; new YPP bar 8,000 h or 20M Shorts views (reported) | Bonuses, gifts, subscriptions | Content Monetization (invite-only); Creator Fast Track (2026) | Invite-only: 50K followers + 15,000 h view time/28 d; Spotlight videos ≥ 30 s earn [V] |
 | Biggest risk | FYF ineligibility for unoriginal content | Inauthentic/mass-produced content | Watermarks, reposts | Repeat reposting | Reposts |
 | Details | [tiktok](research/tiktok.md) | [youtube-shorts](research/youtube-shorts.md) | [instagram-reels](research/instagram-reels.md) | [facebook-reels](research/facebook-reels.md) | [snapchat-spotlight](research/snapchat-spotlight.md) |
 
