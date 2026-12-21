@@ -1,0 +1,72 @@
+{
+ "sr": 24000,
+ "duration": 45.238,
+ "lines": [
+  {
+   "key": "alarm",
+   "text": "Five thirty a.m. Alarm. Coffee. Boots on.",
+   "start": 0.3,
+   "end": 2.851
+  },
+  {
+   "key": "notlift",
+   "text": "And no, the hardest part isn't the heavy lifting.",
+   "start": 3.051,
+   "end": 5.75
+  },
+  {
+   "key": "gear",
+   "text": "Six forty five. Hard hat, high-vis, steel toes. No exceptions.",
+   "start": 6.0,
+   "end": 10.0
+  },
+  {
+   "key": "talk",
+   "text": "Seven o'clock. Safety talk. Today's plan: pour the slab.",
+   "start": 10.2,
+   "end": 13.687
+  },
+  {
+   "key": "rebar",
+   "text": "First, check every bar of steel before it disappears under concrete.",
+   "start": 13.887,
+   "end": 17.916
+  },
+  {
+   "key": "truck",
+   "text": "Nine a.m. The mixer truck shows up. And this is the hard part.",
+   "start": 18.166,
+   "end": 21.989
+  },
+  {
+   "key": "nopause",
+   "text": "Once the concrete starts pouring, there's no pause button. Rain, heat, lunch, it all waits.",
+   "start": 22.339,
+   "end": 27.717
+  },
+  {
+   "key": "finish",
+   "text": "Spread it, level it, smooth it, before it starts to set.",
+   "start": 27.917,
+   "end": 30.797
+  },
+  {
+   "key": "lunch",
+   "text": "Twelve thirty. Lunch on the tailgate. Finally.",
+   "start": 31.047,
+   "end": 33.71
+  },
+  {
+   "key": "future",
+   "text": "By sunset, it's set. People will walk on it for years and never think about it.",
+   "start": 33.96,
+   "end": 38.336
+  },
+  {
+   "key": "next",
+   "text": "What job should we follow next? Comment it. If we use your idea, your name goes in that video.",
+   "start": 38.686,
+   "end": 44.438
+  }
+ ]
+}

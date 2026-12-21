@@ -1,0 +1,13 @@
+[
+ ["alarm",   "Five thirty a.m. Alarm. Coffee. Boots on.", 0.2],
+ ["notlift", "And no, the hardest part isn't the heavy lifting.", 0.25],
+ ["gear",    "Six forty five. Hard hat, high-vis, steel toes. No exceptions.", 0.2],
+ ["talk",    "Seven o'clock. Safety talk. Today's plan: pour the slab.", 0.2],
+ ["rebar",   "First, check every bar of steel before it disappears under concrete.", 0.25],
+ ["truck",   "Nine a.m. The mixer truck shows up. And this is the hard part.", 0.35],
+ ["nopause", "Once the concrete starts pouring, there's no pause button. Rain, heat, lunch, it all waits.", 0.2],
+ ["finish",  "Spread it, level it, smooth it, before it starts to set.", 0.25],
+ ["lunch",   "Twelve thirty. Lunch on the tailgate. Finally.", 0.25],
+ ["future",  "By sunset, it's set. People will walk on it for years and never think about it.", 0.35],
+ ["next",    "What job should we follow next? Comment it. If we use your idea, your name goes in that video.", 0.8]
+]
