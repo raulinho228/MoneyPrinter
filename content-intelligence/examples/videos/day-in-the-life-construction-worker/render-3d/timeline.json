@@ -1,0 +1,78 @@
+{
+ "sr": 24000,
+ "duration": 32.559,
+ "lines": [
+  {
+   "key": "alarm",
+   "text": "Your alarm goes off at five thirty.",
+   "start": 0.3,
+   "end": 2.133
+  },
+  {
+   "key": "gear",
+   "text": "You grab your hard hat, your vest, and your steel toe boots.",
+   "start": 2.253,
+   "end": 5.291
+  },
+  {
+   "key": "talk",
+   "text": "By seven, the whole crew is at the safety talk.",
+   "start": 5.411,
+   "end": 7.872
+  },
+  {
+   "key": "rebar",
+   "text": "Then you check every bar of steel,",
+   "start": 7.992,
+   "end": 9.673
+  },
+  {
+   "key": "forever",
+   "text": "because once the concrete covers it, it's gone forever.",
+   "start": 9.723,
+   "end": 12.571
+  },
+  {
+   "key": "truck",
+   "text": "At nine, the mixer truck pulls in,",
+   "start": 12.691,
+   "end": 14.477
+  },
+  {
+   "key": "secret",
+   "text": "and here's the part nobody tells you.",
+   "start": 14.527,
+   "end": 16.437
+  },
+  {
+   "key": "pour",
+   "text": "Once it starts pouring, there's no pause button.",
+   "start": 16.537,
+   "end": 19.014
+  },
+  {
+   "key": "smooth",
+   "text": "You spread it, level it, and smooth it before it sets.",
+   "start": 19.134,
+   "end": 21.908
+  },
+  {
+   "key": "lunch",
+   "text": "Lunch is on a tailgate.",
+   "start": 22.028,
+   "end": 23.316
+  },
+  {
+   "key": "sunset",
+   "text": "And by sunset, you're standing on something people will walk on for years.",
+   "start": 23.436,
+   "end": 27.356
+  },
+  {
+   "key": "next",
+   "text": "Which job should we do next? Comment it, and if we pick yours, we'll shout you out.",
+   "start": 27.556,
+   "end": 31.959
+  }
+ ]
+}

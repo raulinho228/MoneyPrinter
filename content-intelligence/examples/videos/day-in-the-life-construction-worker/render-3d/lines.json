@@ -1,0 +1,14 @@
+[
+ ["alarm",   "Your alarm goes off at five thirty.", 0.12],
+ ["gear",    "You grab your hard hat, your vest, and your steel toe boots.", 0.12],
+ ["talk",    "By seven, the whole crew is at the safety talk.", 0.12],
+ ["rebar",   "Then you check every bar of steel,", 0.05],
+ ["forever", "because once the concrete covers it, it's gone forever.", 0.12],
+ ["truck",   "At nine, the mixer truck pulls in,", 0.05],
+ ["secret",  "and here's the part nobody tells you.", 0.1],
+ ["pour",    "Once it starts pouring, there's no pause button.", 0.12],
+ ["smooth",  "You spread it, level it, and smooth it before it sets.", 0.12],
+ ["lunch",   "Lunch is on a tailgate.", 0.12],
+ ["sunset",  "And by sunset, you're standing on something people will walk on for years.", 0.2],
+ ["next",    "Which job should we do next? Comment it, and if we pick yours, we'll shout you out.", 0.6]
+]
