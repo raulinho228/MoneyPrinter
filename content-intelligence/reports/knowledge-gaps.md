@@ -3,19 +3,19 @@
 > Scope: what we don't know yet, ranked by how much it matters for making better videos. Each research file's "Open questions / gaps" section has the detail. Closed gaps are listed at the end with where they were closed.
 > Related: [research progress](./research-progress.md) · [experiments](../experiments/experiments.md) · [TODO](../TODO.md)
 
-## Priority 1 — needs the official pages (blocked by this environment's network settings)
+## Priority 1 — verification still outstanding
 
-1. **Read the official help pages directly** for every "(via search summary)" platform citation. The
-   specs still marked `reported` or `unverified` in [data/platforms.json](../data/platforms.json):
-   TikTok upload length (30 vs 60 min) and caption limit, Instagram upload length (20 min) and caption
-   limit, Facebook Reels length and specs, YouTube hashtag threshold (15 vs 60), resolutions and safe
-   zones. Hosts: support.tiktok.com, support.google.com, help.instagram.com, help.snapchat.com,
-   transparency.meta.com.
-2. **Facebook Reels system card** (full list of predictions) on transparency.meta.com
-   ([facebook-reels](../research/facebook-reels.md)).
-3. **YouTube 2027 YPP figures and the July 2026 inauthentic-content wording** on YouTube's own pages
-   (corroborated by many secondary sources on 2026-12-20; official text not opened) — YTS-22, YTS-25.
-4. **Snapchat monetisation view-time thresholds** (sources conflict) — SNP-15.
+Official pages were opened directly on 2026-12-21 after the help-centre hosts were allowed (see the
+"Closed" table). Still open:
+
+1. **TikTok help pages** redirect to www.tiktok.com, which is not allowed; TikTok facts are confirmed
+   only through searches restricted to support.tiktok.com (TT-34). No official TikTok caption length
+   was found anywhere (4,000 remains third-party).
+2. **Instagram help pages** need Meta's CDN to render; Instagram facts come from searches restricted to
+   help.instagram.com (IGR-33). The hashtag help page still says 30 while Mosseri announced 5 (rolling out).
+3. **Snapchat Spotlight maximum length** is not stated on Snap's help pages (3 min recorded / 5 min
+   uploaded comes from the 2024 newsroom).
+4. Resolutions, safe zones and loudness are not officially documented for organic posts on any platform.
 
 ## Priority 2 — evidence that doesn't exist yet (test it ourselves)
 
@@ -42,6 +42,11 @@
 
 | Gap | Closed by |
 |-----|-----------|
+| Official pages opened directly (2026-12-21): YouTube hashtags (>60, not 15), Shorts length and claimed-music blocking, title/description limits, inauthentic-content wording, 2027 YPP changes | YTS-32 |
+| Facebook Reels and Instagram Reels Chaining system cards | FBR-19, IGR-32 |
+| Snapchat ranking, monetisation (≥ 30 s to earn; 50K followers; 15,000 h), posting minimum, AI label | SNP-17, SNP-18 |
+| Instagram 20-minute Reels / 3-minute recommendation limit | IGR-33 |
+| TikTok web upload limit, Creator Rewards criteria | TT-34 |
 | YouTube title/description limits | Verified (YouTube Help via search summary): [youtube-shorts](../research/youtube-shorts.md) specs table |
 | YouTube 2027 YPP changes; July 2026 inauthentic-content groups | Corroborated: YTS-22, YTS-25 re-checks |
 | Instagram length, 5-hashtag cap, search indexing, political content | IGR specs table, IGR-30, IGR-31 |

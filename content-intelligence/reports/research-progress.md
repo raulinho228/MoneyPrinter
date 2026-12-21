@@ -14,6 +14,8 @@
 | Case studies / policies / audiences | CS-18–21 (gaming, Snapchat, music, India regional-language), game/sports/Meta-music policy notes, PLT-21 (non-US audiences) |
 | Integration | MASTER_KNOWLEDGE principles 8a–8c, 26a–26b and new myths; knowledge-gaps rewritten |
 
+Official verification (2026-12-21): after the owner allowed five help-centre hosts, YouTube Help, Snapchat Support and Meta's Transparency Center pages were opened directly (YTS-32, SNP-17/18, FBR-19, IGR-32); TikTok and Instagram help text was confirmed via domain-restricted search (TT-34, IGR-33). Three corrections: YouTube ignores hashtags above 60 (not 15); Snapchat Spotlight earns from 30 s (not > 1 min); Snap's current ranking page replaces the 2020 description.
+
 Method: three research agents with a 25-search cap each plus direct verification; official help
 centres are still blocked by the network settings, so citations remain "(via search summary)".
 The usage limit stopped one agent at its last step; its saved work was reviewed and completed.

@@ -28,5 +28,9 @@ None yet: no videos have been measured with this system.
 - **2026-12-20 · Platform specs disagree across sources** (TikTok caption length, upload length,
   Snapchat length). · [data/platforms.json](../data/platforms.json) · Every spec carries a
   verified/reported/unverified status and the checker uses conservative planning values.
+- **2026-12-21 · Third-party "spec" guides were wrong on key numbers.** Official pages showed YouTube
+  ignores hashtags above 60 (guides: 15) and Snapchat Spotlight earns from 30 s (2024 newsroom: > 1 min). ·
+  [YTS-32](../research/youtube-shorts.md), [SNP-18](../research/snapchat-spotlight.md) · Specs used by tools
+  now carry `checked` dates; re-verify on official pages before relying on a number.
 - **2026-12-20 · Parallel research agents exhausted the usage limit twice.** · Session log ·
   Run at most two or three research agents at a time and commit after each.
