@@ -1,5 +1,5 @@
 # Why you can't tickle yourself — production sheet
-> YouTube Shorts + TikTok · 42 s · 9:16 · science · audience: curious teens and adults who like quick science they can try
+> YouTube Shorts + TikTok · animated version rendered: 35.8 s (see [render/](render/README.md)) · planned live-action cut: 42 s · 9:16 · science · audience: curious teens and adults who like quick science they can try
 > Score **7.56 / 10 (Strong)** · retention analyser: **no flags** · platform checks: **no fails or warnings**
 > Workbook (all 15 steps): [package.md](package.md) · tool outputs: [score](score-output.txt), [YouTube check](platform-youtube-output.txt), [TikTok check](platform-tiktok-output.txt)
 

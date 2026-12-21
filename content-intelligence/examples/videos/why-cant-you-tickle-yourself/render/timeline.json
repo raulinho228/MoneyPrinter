@@ -1,0 +1,72 @@
+{
+ "sr": 24000,
+ "duration": 35.789,
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Try to tickle yourself. Right now.",
+   "start": 0.3,
+   "end": 2.172
+  },
+  {
+   "key": "nothing",
+   "text": "Nothing. Scientists built a robot to find out why.",
+   "start": 2.422,
+   "end": 5.296
+  },
+  {
+   "key": "someone",
+   "text": "When someone else does it, you can't predict the exact touch.",
+   "start": 5.496,
+   "end": 8.358
+  },
+  {
+   "key": "predict",
+   "text": "But when you move, your brain predicts the feeling before it lands.",
+   "start": 8.558,
+   "end": 11.747
+  },
+  {
+   "key": "muted",
+   "text": "So it turns that feeling down. Your own touch arrives already muted.",
+   "start": 11.947,
+   "end": 15.73
+  },
+  {
+   "key": "london",
+   "text": "In London, researchers let people tickle their own palm through a robot.",
+   "start": 15.98,
+   "end": 19.908
+  },
+  {
+   "key": "stroke",
+   "text": "You move a handle, the robot strokes your palm. Barely tickles.",
+   "start": 20.108,
+   "end": 23.46
+  },
+  {
+   "key": "delay",
+   "text": "Then they added a tiny delay.",
+   "start": 23.71,
+   "end": 25.267
+  },
+  {
+   "key": "tickles",
+   "text": "And it started to tickle. The prediction missed, so the touch got through.",
+   "start": 25.817,
+   "end": 29.412
+  },
+  {
+   "key": "surprise",
+   "text": "You can't tickle yourself, because you can't surprise yourself.",
+   "start": 29.712,
+   "end": 32.706
+  },
+  {
+   "key": "friends",
+   "text": "Your friends, though? Absolutely can.",
+   "start": 32.956,
+   "end": 34.889
+  }
+ ]
+}
