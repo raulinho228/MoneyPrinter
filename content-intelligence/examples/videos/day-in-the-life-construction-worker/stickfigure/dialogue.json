@@ -1,0 +1,21 @@
+[
+ ["vet", "First day, huh? Rule one: the hardest part of this job isn't the lifting.", 0.25, "wall", "vet", "6:45 AM"],
+ ["new", "Then what is it?", 0.2, "wall", "new", "6:45 AM"],
+ ["vet", "You'll see. Where's your hard hat?", 0.2, "wall", "vet", "6:45 AM"],
+ ["new", "It's six forty five. Nobody's even awake.", 0.2, "wall", "new", "6:45 AM"],
+ ["vet", "Hard hat. High-vis. Steel toes. Or you go home.", 0.45, "wall", "wide", "6:46 AM"],
+ ["vet", "Seven o'clock, safety talk. Today we pour the slab.", 0.3, "wall", "vet", "7:00 AM"],
+ ["vet", "Check every bar of steel. Once concrete covers it, it's gone forever.", 0.2, "slab", "vet", "7:20 AM"],
+ ["new", "Forever forever?", 0.15, "slab", "new", "7:20 AM"],
+ ["vet", "Forever forever.", 0.35, "slab", "vet", "7:20 AM"],
+ ["new", "Truck's here!", 0.2, "slab", "wide", "9:00 AM"],
+ ["vet", "And that's the hard part. Once it pours, there's no pause button.", 0.2, "slab", "vet", "9:01 AM"],
+ ["new", "What if it rains?", 0.15, "slab", "new", "9:01 AM"],
+ ["vet", "Then we get wet. Spread it, level it, smooth it. Go!", 0.4, "slab", "wide", "9:02 AM"],
+ ["new", "I can't feel my arms.", 0.2, "tailgate", "new", "12:30 PM"],
+ ["vet", "That's lunch. Eat fast.", 0.4, "tailgate", "vet", "12:30 PM"],
+ ["new", "People are gonna walk on this for years and never know we made it.", 0.2, "sunset", "wide", "6:15 PM"],
+ ["vet", "Yep. That's the job.", 0.35, "sunset", "vet", "6:15 PM"],
+ ["vet", "Alright, comments. What job should this guy try next? If we pick yours, your name's in the episode.", 0.15, "sunset", "camera", "6:16 PM"],
+ ["new", "Please not sewers.", 0.8, "sunset", "new", "6:16 PM"]
+]
