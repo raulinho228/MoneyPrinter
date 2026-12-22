@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: "Lucky"; src: url("fonts/Luckiest.ttf"); }
+  @font-face { font-family: "Oswald"; src: url("fonts/Oswald.ttf"); font-weight: 200 700; }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  #wrap { position: relative; width: 1080px; height: 1920px; }
+  canvas { display: block; }
+  #cap { position: absolute; left: 0; right: 0; top: 1085px; text-align: center; font-family: "Lucky"; font-size: 132px;
+    line-height: 1; color: #fff; letter-spacing: 2px; paint-order: stroke fill; -webkit-text-stroke: 22px #000;
+    text-shadow: 0 8px 0 #000, 0 12px 24px rgba(0,0,0,0.55); transform-origin: 50% 50%; }
+  #cap.y { color: #eef53c; }
+  #vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(0,0,0,0.28) 100%); }
+</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head><body><div id="wrap"><div id="vig"></div><div id="cap"></div></div>
+<script type="module" src="scene.js"></script></body></html>
