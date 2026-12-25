@@ -114,7 +114,7 @@ const dustG = new THREE.BufferGeometry(), DN0 = 700, dp = new Float32Array(DN0 *
 function dustAt(t, z0) { const w = (x, m) => ((x % m) + m) % m; for (let i = 0; i < DN0; i++) { dp[i * 3] = -5.6 + w(hash(i) * 11.2 + 0.12 * t * (hash(i + 5) - 0.5) + 0.15 * Math.sin(t * 0.5 + i), 11.2); dp[i * 3 + 1] = w(hash(i + 900) * 9.2 - 0.09 * t * (0.3 + hash(i + 3)), 9.2); dp[i * 3 + 2] = z0 - 12 + w(hash(i + 1800) * 24 - 0.25 * t, 24); if (Math.hypot(dp[i * 3] - camera.position.x, dp[i * 3 + 1] - camera.position.y, dp[i * 3 + 2] - camera.position.z) < 2.2) dp[i * 3 + 1] = -20; } dustG.attributes.position.needsUpdate = true; }
 let NOW = 0, TL, T = {}; const at = (k, i = 0) => TL.by[k].words[i].s, end = k => TL.by[k].end;
 // flicker: constant faint buzz, plus blackout windows on story beats
-function power(t) { let p = 0.92 + 0.08 * Math.sin(t * 47) * Math.sin(t * 13); for (const [a, b] of T.dips) if (t >= a && t < b) p *= ((t - a) * 2.6) % 1 < 0.42 ? 0.1 : 0.97; for (const [a, b] of T.off) if (t >= a && t < b) p = 0.0; return p; }
+function power(t) { let p = 0.92 + 0.08 * Math.sin(t * 47) * Math.sin(t * 13); for (const [a, b] of T.dips) if (t >= a && t < b) p *= ((t - a) * (a === T.dips[1][0] ? 1.25 : 2.6)) % 1 < 0.42 ? 0.1 : 0.97; for (const [a, b] of T.off) if (t >= a && t < b) p = 0.0; return p; }
 // distance travelled: 46 units/s, then braking to a stop
 function dist(t) { const v = 46, a = T.brake, d = T.stop - T.brake; if (t < a) return v * t; const x = Math.min(t, T.stop) - a; return v * a + v * (x - x * x / (2 * d)); }
 const speed = t => t < T.brake ? 1 : clamp(1 - (t - T.brake) / (T.stop - T.brake));
