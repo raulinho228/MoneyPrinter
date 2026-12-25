@@ -114,7 +114,7 @@ const dustG = new THREE.BufferGeometry(), DN0 = 700, dp = new Float32Array(DN0 *
 function dustAt(t, z0) { const w = (x, m) => ((x % m) + m) % m; for (let i = 0; i < DN0; i++) { dp[i * 3] = -5.6 + w(hash(i) * 11.2 + 0.12 * t * (hash(i + 5) - 0.5) + 0.15 * Math.sin(t * 0.5 + i), 11.2); dp[i * 3 + 1] = w(hash(i + 900) * 9.2 - 0.09 * t * (0.3 + hash(i + 3)), 9.2); dp[i * 3 + 2] = z0 - 12 + w(hash(i + 1800) * 24 - 0.25 * t, 24); if (Math.hypot(dp[i * 3] - camera.position.x, dp[i * 3 + 1] - camera.position.y, dp[i * 3 + 2] - camera.position.z) < 2.2) dp[i * 3 + 1] = -20; } dustG.attributes.position.needsUpdate = true; }
 let NOW = 0, TL, T = {}; const at = (k, i = 0) => TL.by[k].words[i].s, end = k => TL.by[k].end;
 // flicker: constant faint buzz, plus blackout windows on story beats
-function power(t) { let p = 0.92 + 0.08 * Math.sin(t * 47) * Math.sin(t * 13); for (const [a, b] of T.dips) if (t >= a && t < b) p *= hash(Math.floor((t - a) * 17) + a * 3) > 0.5 ? 0.95 : 0.08; for (const [a, b] of T.off) if (t >= a && t < b) p = 0.0; return p; }
+function power(t) { let p = 0.92 + 0.08 * Math.sin(t * 47) * Math.sin(t * 13); for (const [a, b] of T.dips) if (t >= a && t < b) p *= ((t - a) * 2.6) % 1 < 0.42 ? 0.1 : 0.97; for (const [a, b] of T.off) if (t >= a && t < b) p = 0.0; return p; }
 // distance travelled: 46 units/s, then braking to a stop
 function dist(t) { const v = 46, a = T.brake, d = T.stop - T.brake; if (t < a) return v * t; const x = Math.min(t, T.stop) - a; return v * a + v * (x - x * x / (2 * d)); }
 const speed = t => t < T.brake ? 1 : clamp(1 - (t - T.brake) / (T.stop - T.brake));
@@ -149,7 +149,7 @@ const SH = {
     [0, S(V(1.0, 5.6, -0.5), V(-2.0, 7.6, 26), V(-0.5, 6.4, 9), V(-3.0, 8.0, 26), 46), c => { sit({ hx: -0.2, hy: -0.35, face: "neutral" }); c.spk = c.t > at("crackle", 3) ? 1 : 0; }],
     [at("crackle", 3) - 0.03, S(V(-2.4, 7.3, 21.8), V(3.6 - 7.2, 8.35, 26.5), V(-2.9, 7.7, 23.2), V(-3.6, 8.38, 26.5), 40), c => { c.spk = 1; c.shake = 1; }]],
   pa: () => [
-    [0, S(V(-4.6, 7.4, 21.5), V(-3.4, 8.3, 26.5), V(-4.0, 7.8, 23.0), V(-3.5, 8.38, 26.5), 42), c => { c.spk = 1; }],
+    [0, S(V(-3.0, 7.3, 21.5), V(-3.4, 8.3, 26.5), V(-3.3, 7.7, 23.0), V(-3.5, 8.38, 26.5), 42), c => { c.spk = 1; }],
     [at("pa", 2) - 0.06, S(V(1.8, 3.6, 4.4), V(4.3, 4.6, -0.3), V(2.6, 3.8, 3.4), V(4.3, 4.65, -0.3), 46), c => { sit({ hx: -0.25, hy: -0.3, face: "worry" }); c.spk = 1; }],
     [at("pa", 7) - 0.06, S(V(0, 6.2, 11), V(0, 8.3, 26.4), V(0, 7.0, 17.5), V(0, 8.42, 26.4), 40), c => { c.spk = 1; }]],
   paper: () => [
@@ -158,7 +158,7 @@ const SH = {
   reads: () => [[0, S(V(2.2, 4.7, 3.9), V(4.1, 4.1, 0.1), V(2.6, 4.7, 3.2), V(4.25, 4.2, 0.2), 48), c => { sit({ hx: 0.3, face: "neutral" }); holdNote(ease(c.st / 0.35)); }]],
   note: () => [
     [0, S(V(4.35, 5.3, -0.45), V(4.35, 3.98, 1.9), V(4.35, 5.2, -0.2), V(4.35, 4.0, 1.9), 50), c => { noteHands(c); }],
-    [at("note", 4) - 0.05, S(V(4.35, 5.08, 0.1), V(4.35, 4.03, 1.9), V(4.35, 4.95, 0.35), V(4.35, 4.05, 1.9), 46), c => { noteHands(c); c.shake = 0.5; }],
+    [at("note", 4) - 0.05, S(V(4.35, 5.08, 0.1), V(4.35, 4.03, 1.9), V(4.35, 5.02, 0.2), V(4.35, 4.04, 1.9), 49), c => { noteHands(c); c.shake = 0.5; }],
     [at("note", 10) + 0.55, S(V(3.9, 4.75, 2.2), V(4.35, 4.65, -0.3), V(4.1, 4.7, 1.7), V(4.35, 4.68, -0.3), 46), c => { sit({ hx: 0.12, face: "scared" }); }]],
   slow: () => [
     [0, S(V(3.2, 4.9, 3.6), V(4.3, 4.5, -0.2), V(3.5, 4.8, 3.0), V(4.3, 4.55, -0.2), 46), c => { sit({ hx: 0.3 * (1 - ease((c.st - 0.6) / 0.3)), hy: 0.0, face: "scared" }); holdNote(1); }],
@@ -195,8 +195,8 @@ window.renderAt = t => { NOW = t;
   me.g.visible = it.g.visible = phone.visible = note.visible = plat.visible = eyesFar.visible = false; me.torso.visible = me.head.visible = true; cool.intensity = key2.intensity = moon.intensity = 0; scene.fog.density = 0.016; M.glass.emissive.setHex(0); M.glass.opacity = 0.3; cool.color.setHex(0x9fc7ff); headL.intensity = 0; sparks.forEach(s => (s.visible = false));
   const pw = power(t); cut.fn(c); const D = dist(t), v = speed(t);
   outside.visible = true; sleepers.forEach((s, i) => (s.position.z = ((((i * 6 - D) % 360) + 360) % 360) - 180)); poles.forEach((p, i) => (p.position.z = ((((i * 90 - D) % 450) + 450) % 450) - 225));
-  plat.position.z = 6 + (dist(T.stop) - D); lampP.forEach((m, i) => m.color.setHex(0x9fc7b8).multiplyScalar(t > T.dark ? 0.12 : 0.55 + 0.45 * (hash(Math.floor(t * 12) + i) > 0.25 ? 1 : 0)));
-  lampMats.forEach(([m, i, j]) => { const loc = i === 0 ? pw : pw * (hash(i * 7 + j) > 0.45 ? 0.75 : 0.06) * (hash(Math.floor(t * 9) + i * 5 + j) > 0.12 ? 1 : 0.2); m.color.setHex(0xffe6b0).multiplyScalar(0.05 + 0.95 * loc); });
+  plat.position.z = 6 + (dist(T.stop) - D); lampP.forEach((m, i) => m.color.setHex(0x9fc7b8).multiplyScalar(t > T.dark ? 0.12 : 0.55 + 0.45 * (hash(Math.floor(t * 2.4) + i) > 0.25 ? 1 : 0)));
+  lampMats.forEach(([m, i, j]) => { const loc = i === 0 ? pw : pw * (hash(i * 7 + j) > 0.45 ? 0.75 : 0.06) * (hash(Math.floor(t * 2.4) + i * 5 + j) > 0.12 ? 1 : 0.2); m.color.setHex(0xffe6b0).multiplyScalar(0.05 + 0.95 * loc); });
   pl.forEach((l, i) => (l.intensity = [30, 30, 30, 18, 42][i] * pw)); spot.intensity = 150 * pw; hemi.intensity = 0.16 + 0.14 * pw; coneM.uniforms.k.value = pw; cones.forEach(m => (m.visible = !c.ext)); dust.visible = !c.ext; dustM.opacity = 0.12 + 0.5 * pw; if (!key2.intensity && !c.ext) { key2.position.set(10, 6.2, 1.6); key2.intensity = 24; }
   if (c.ext) { eyesFar.visible = !c.spark; eyesFar.position.set(-4, 6.4, -62); hemi.intensity = c.spark ? 0.9 : 2.6; moon.intensity = c.spark ? 0.8 : 2.4; scene.fog.density = 0.006; if (!c.spark) { M.glass.emissive.setHex(0xffb45a); M.glass.opacity = 0.42; } if (!c.front) { eyesFar.position.set(-26, 16, -52); eyesFar.lookAt(camera.position); } else { headL.position.set(0, 4, 88); headL.target.position.set(0, -6, 122); headL.intensity = 1500; moon.position.set(-30, 25, 90); eyesFar.position.set(20, 14, 40); } }
   if (c.spark) { headL.position.set(16, 6, 26); headL.target.position.set(4, -3, 14); headL.intensity = 150; sparks.forEach((s, i) => { const T0 = 0.28 + 0.2 * hash(i), n = Math.floor(t / T0 + hash(i + 7)), f = t / T0 + hash(i + 7) - n, r = k => hash(i * 13 + n * 3 + k); s.visible = true; s.position.set(4.9 + r(1) * 3.4 * f, -3.7 + r(2) * 5 * f - 5 * f * f, (r(5) > 0.5 ? 15 : 21) - f * (5 + 9 * r(3))); s.scale.setScalar(1.6 - f); s.lookAt(s.position.x + r(1), s.position.y + r(2) - 1.6 * f, s.position.z - 3); }); }
