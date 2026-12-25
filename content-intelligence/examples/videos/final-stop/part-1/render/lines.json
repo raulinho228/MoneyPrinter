@@ -1,0 +1,80 @@
+[
+[
+"wake",
+"You slowly ^open your ^eyes.",
+"narr",
+0.8
+],
+[
+"train",
+"You're sitting inside an old ^passenger ^train.",
+"narr",
+0.5
+],
+[
+"dark",
+"Outside the windows, there's nothing but ^darkness.",
+"narr",
+1.2
+],
+[
+"lights",
+"The lights above you ^flicker, and the sound of the train moving echoes through the ^empty ^carriages.",
+"narr",
+0.6
+],
+[
+"look",
+"You look around. ^Nobody else is there.",
+"narr",
+1.6
+],
+[
+"phone",
+"You check your phone, but there's no ^signal.",
+"narr",
+1.0
+],
+[
+"memory",
+"You don't ^remember getting on the train, and you have no idea where you're ^going.",
+"narr",
+1.0
+],
+[
+"crackle",
+"Suddenly, the speakers ^crackle.",
+"narr",
+2.0
+],
+[
+"pa",
+"Welcome aboard. We apologize for the delay. Your destination will be announced shortly.",
+"pa",
+1.2
+],
+[
+"paper",
+"You notice a small piece of ^paper on the seat next to you.",
+"narr",
+0.5
+],
+[
+"reads",
+"It reads.",
+"narr",
+0.5
+],
+[
+"note",
+"If you're reading this, ^don't ^get ^off at the next station.",
+"whisper",
+1.4
+],
+[
+"slow",
+"Before you can think about what it means, the train begins ^slowing ^down.",
+"narr",
+6.4
+]
+]

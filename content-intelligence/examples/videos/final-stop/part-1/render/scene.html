@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: "M"; src: url("fonts/M8.woff2"); font-weight: 800; }
+  @font-face { font-family: "M"; src: url("fonts/M6.woff2"); font-weight: 600; }
+  @font-face { font-family: "M"; src: url("fonts/M6i.woff2"); font-weight: 600; font-style: italic; }
+  @font-face { font-family: "CZ"; src: url("fonts/CZ.woff2"); font-weight: 600; }
+  @font-face { font-family: "PM"; src: url("fonts/PM.woff2"); }
+  @font-face { font-family: "VT"; src: url("fonts/VT.woff2"); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #wrap { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "M"; font-weight: 600; color: #fff; }
+  canvas { display: block; } #wrap > div { position: absolute; }
+  #blk { inset: 0; background: #000; opacity: 0; }
+  .lid { left: -20%; right: -20%; height: 60%; background: #030202; filter: blur(26px); } #lidT { top: 0; border-radius: 0 0 50% 50% / 0 0 22% 22%; } #lidB { bottom: 0; border-radius: 50% 50% 0 0 / 22% 22% 0 0; }
+  .lb { left: 0; right: 0; height: 112px; background: #000; } #lbT { top: 0; } #lbB { bottom: 0; }
+  #ttl, #end { left: 0; right: 0; text-align: center; font-family: "CZ"; }
+  #ttl { top: 300px; font-size: 112px; line-height: 1.08; letter-spacing: 10px; text-shadow: 0 4px 30px rgba(0,0,0,.9), 0 0 8px rgba(0,0,0,.6); } #ttl small { display: block; font-size: 44px; letter-spacing: 20px; margin-top: 26px; color: #e8cf9c; }
+  #end { top: 800px; font-size: 92px; line-height: 1.12; letter-spacing: 4px; } #end small { display: block; font-size: 42px; letter-spacing: 10px; margin-top: 60px; color: #e8cf9c; }
+  #cap { left: 90px; right: 90px; text-wrap: balance; top: 1330px; text-align: center; font-size: 64px; line-height: 1.24; text-shadow: 0 0 4px #000, 0 3px 8px rgba(0,0,0,.95), 0 0 26px rgba(0,0,0,.8); } #cap.q { font-style: italic; }
+</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head><body><div id="wrap"><div class="lid" id="lidT"></div><div class="lid" id="lidB"></div><div id="blk"></div><div class="lb" id="lbT"></div><div class="lb" id="lbB"></div><div id="ttl"></div><div id="cap"></div><div id="end"></div></div>
+<script type="module" src="scene.js"></script></body></html>
