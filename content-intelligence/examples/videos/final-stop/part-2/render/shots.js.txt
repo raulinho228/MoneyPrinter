@@ -1,0 +1,61 @@
+// ============================================================ shots: [from, look, to, look2, fov]
+let NOW = 0, TL, T = {}; const at = (k, i = 0) => TL.by[k].words[i].s, end = k => TL.by[k].end;
+const S = (a, b, a2, b2, fov) => ({ a, b, a2, b2, fov });
+const DZ = 22.8, HOME = V(16, PY, 56.2); // train door, hero's place at the desk
+const inTrain = z => ({ z });
+const SH = {
+  stop: () => [
+    [0, S(V(20.2, 2.2, 37), V(10.5, 5.8, 9), V(19.6, 2.6, 34), V(11, 5.6, 6), 52), c => { c.rig = "arrive"; hang.visible = false; c.move = 1; c.ap = 0.5; }],
+    [at("stop", 5) - 0.05, S(V(17.5, 1.4, -8), V(13.5, 5.4, 16), V(16.6, 1.6, -4), V(13.5, 5.6, 18), 56), c => { c.rig = "station"; hang.visible = false; c.focus = V(14, 5, 30); c.ap = 0.8; }]],
+  doors: () => [
+    [0, S(V(-4.6, 5.6, 21.0), V(5.2, 3.9, 23.0), V(-3.6, 5.4, 21.2), V(5.6, 3.9, 22.9), 70), c => { pose(me, 3.4, 0, 23.7, Math.PI / 2, { hx: 0.05 }); c.rig = "train"; c.door = ease((c.t - at("doors", 2) + 0.05) / 0.75); c.focus = V(3.5, 4.4, DZ); }],
+    [at("doors", 3), S(V(13.6, 2.6, 26.6), V(5.2, 3.5, 22.6), V(12.4, 2.8, 25.8), V(5, 3.7, 22.7), 58), c => { pose(me, 4.4, 0, DZ, Math.PI / 2, { hx: -0.05, hy: 0.35 * Math.sin(c.st * 2.2), face: "worry" }); c.rig = "platform"; c.door = ease((c.t - at("doors", 2) + 0.05) / 0.75); c.focus = V(4.4, 4.6, DZ); }]],
+  pa: () => [
+    [0, S(V(15.6, 6.4, 17.6), V(10.5, 8.0, 14.5), V(14.9, 6.7, 17.3), V(10.5, 8.1, 14.5), 58), c => { c.rig = "horn"; c.wz = 17; c.spk = 1; c.door = 1; }],
+    [at("pa", 4) - 0.08, S(V(11.6, 0.55, 25.4), V(6.7, 0.1, 22.7), V(10.6, 0.5, 24.8), V(6.9, 0.05, 22.7), 58), c => { c.rig = "platform"; c.door = 1; const q = clamp((c.t - at("pa", 5)) / 0.75), e = ease(q); pose(me, lerp(5.1, 7.4, e), lerp(0, PY, ease((q - 0.45) / 0.55)), DZ, Math.PI / 2); me.legs[1].rotation.x = -0.75 * Math.sin(q * Math.PI); me.legs[1].userData.kn.rotation.x = 0.5 * Math.sin(q * Math.PI); me.legs[0].rotation.x = 0.42 * Math.sin(q * Math.PI); puffAt(8.1, PY, DZ - 0.5, c.t - at("pa", 5) - 0.62); c.focus = V(7.3, 0.2, DZ); }]],
+  step: () => [
+    [0, S(V(17.6, 4.4, 30.2), V(8.6, 3.0, 22.6), V(16.2, 4.2, 28.6), V(9.6, 3.2, 22.6), 54), c => { c.rig = "platform"; c.door = 1; const x = lerp(7.6, 11.2, clamp(c.st / 1.45)); pose(me, x, PY, DZ, Math.PI / 2 - 0.25, { hy: 0.45 * Math.sin(c.st * 2.6), face: "worry" }); stride(me, c.t * WS, 0.8); c.focus = V(x, 4, DZ); }],
+    [at("step", 3) - 0.05, S(V(17.0, 7.6, 34), V(14.0, 2.6, 14), V(16.4, 6.8, 32), V(14.0, 3.0, 10), 66), c => { c.rig = "station"; c.door = 1; pose(me, 13.6, PY, lerp(24.5, 20, c.k), Math.PI, { hy: 0.4 * Math.sin(c.t * 1.7) }); stride(me, c.t * WS * 0.8, 0.7); c.focus = me.g.position.clone(); c.ap = 0.6; }],
+    [at("step", 9) - 0.03, S(V(11.6, 4.6, 8.6), V(22.6, 4.1, 7.4), V(11.6, 4.5, 2.4), V(22.6, 4.1, 1.2), 72), c => { c.rig = "wall"; const z = lerp(10.0, 3.9, c.k); pose(me, 18.4, PY, z, Math.PI - 0.12, { hy: -0.85, face: "neutral" }); stride(me, c.t * WS * 0.8, 0.7); c.focus = V(22.6, 4.8, z); c.ap = 0.9; }]],
+  clocks: () => [
+    [0, S(V(16.4, 5.0, -18.4), V(22.6, 5.9, -21), V(17.2, 5.3, -19.0), V(22.6, 5.9, -21), 54), c => { c.rig = "wall"; c.wz = -20; }],
+    [at("clocks", 3) - 0.05, S(V(15.9, 2.7, 46.2), V(14.8, 6.3, 35), V(15.6, 3.0, 45.0), V(14.8, 6.5, 35), 62), c => { c.rig = "wall"; c.wz = 41; pose(me, 12.9, PY, 40.2, Math.PI - 0.3, { hx: -0.42 }); c.focus = V(15, 8.2, 35.3); c.ap = 1.1; }],
+    [at("clocks", 7) - 0.25, S(V(18.8, 3.4, -25.0), V(19.5, 2.9, -34), V(19.3, 3.4, -26.2), V(19.5, 2.9, -34), 56), c => { c.rig = "flip"; }]],
+  room: () => [
+    [0, S(V(15.6, 5.0, 26.4), V(14.0, 3.9, 40), V(15.0, 5.0, 27.8), V(13.2, 4.0, 50), 54), c => { c.rig = "roomglow"; pose(me, 16.7, PY, 33.4, -0.2, { hy: 0.1, face: "neutral" }); c.focus = V(16, 4.4, lerp(33, 50, ease((c.st - 0.55) / 0.7))); }],
+    [at("room", 6) - 0.05, S(V(14.0, 3.2, 34), V(13.4, 4.2, 50), V(12.8, 3.8, 39.0), V(12.7, 4.2, 50), 62), c => { c.rig = "roomglow"; c.ap = 0.7; }]],
+  key: () => [
+    [0, S(V(10.1, 4.3, 45.7), V(12.9, 2.6, 49.4), V(10.4, 4.1, 46.1), V(12.9, 2.6, 49.4), 58), c => { c.rig = "doorlit"; pose(me, 14.4, PY, 47.8, -0.1, { hx: 0.35, hy: -0.3, face: "worry" }); const j = c.st > 0.3 ? Math.sin(c.t * 26) * (Math.sin(c.t * 5) > -0.2 ? 1 : 0) : 0; knob.rotation.z = 0.3 * j; reach(me, 0, 13.25, 2.66 + 0.02 * j, 49.3); c.focus = V(12.8, 2.7, 49.6); }],
+    [at("key", 4) - 0.05, S(V(18.4, 3.6, 21.8), V(15.2, 3.4, 30), V(18.0, 3.4, 16.8), V(16.0, 3.4, 25), 56), c => { c.rig = "station"; const z = lerp(31, 23.5, c.k); pose(me, 15.6, PY, z, Math.PI - 0.1, { hy: 0.75 * Math.sin(c.st * 4.2), hx: 0.15, lean: 0.1, face: "worry" }); stride(me, c.t * WS * 1.15, 1); c.focus = V(15.6, 4.3, z); }],
+    [at("key", 10) - 0.05, S(V(21.4, 1.5, 12.6), V(19.2, -0.75, 14.6), V(21.0, 1.3, 13.0), V(19.2, -0.75, 14.6), 56), c => { c.rig = "under"; keyG.visible = true; keyG.position.set(19.3, PY + 0.07, 15.0); keyG.rotation.y = 0.9; const q = ease((c.t - at("key", 12) + 0.15) / 0.5); pose(me, lerp(14.9, 17.0, q), PY - 1.45, 16.3, Math.PI / 2 + 0.2, { hx: 0.3, lean: 0.85, face: "neutral" }); me.legs.forEach((l, i) => { l.rotation.x = i ? -1.6 : -0.3; l.userData.kn.rotation.x = i ? 1.6 : 1.9; }); reach(me, 1, lerp(17.2, 19.15, q), lerp(1.6, 0.02, q), lerp(15.6, 15.05, q)); c.focus = V(19.3, PY, 15.0); c.ap = 0.9; }]],
+  inside: () => [
+    [0, S(V(14.4, 3.4, 59.6), V(11.7, 3.2, 50), V(14.0, 3.5, 58.6), V(11.7, 3.3, 50), 58), c => { c.rig = "enter"; door.rotation.y = -1.75 * ease((c.st - 0.05) / 0.65); const q = clamp((c.st - 0.5) / 0.9); pose(me, 11.6, PY, lerp(48.2, 51.2, q), 0.1, { hy: 0.4 * q, face: "neutral" }); stride(me, c.t * WS, 0.7 * Math.sin(Math.PI * clamp(q, 0.02, 0.98))); c.focus = V(11.6, 4, 50); }],
+    [at("inside", 4) - 0.05, S(V(12.4, 5.2, 52.6), V(15.7, 3.5, 61), V(13.6, 4.9, 54.2), V(15.7, 3.6, 61), 62), c => { c.rig = "room"; door.rotation.y = -1.75; }],
+    [at("inside", 7) - 0.05, S(V(15.8, 4.7, 55.6), V(14.95, 3.7, 60.6), V(15.7, 4.6, 56.0), V(14.95, 3.7, 60.6), 58), c => { c.rig = "room"; c.on = clamp((c.t - at("inside", 9)) / 0.55); const q = ease((c.st) / 0.3) * (1 - ease((c.t - at("inside", 9) - 0.12) / 0.45)); pose(me, 12.6, PY, 58.6, 0.25); me.head.visible = me.torso.visible = true; reach(me, 1, lerp(14.2, 14.22, q), lerp(2.2, 3.62, q), lerp(58.9, 59.85, q)); c.tape = -3; c.focus = V(15.6, 4.2, 60.3); }],
+    [at("inside", 11) - 0.03, S(V(17.4, 4.5, 59.9), V(16.0, 3.75, 56.2), V(17.1, 4.5, 59.6), V(16.0, 3.8, 56.2), 60), c => { c.rig = "glow"; c.on = 1; c.tape = -2; pose(me, HOME.x, HOME.y, HOME.z, 0.0, { hx: 0.02, hy: -0.12, face: "neutral" }); door.rotation.y = -1.75; c.focus = V(16, 4.4, 56.9); }]],
+  normal: () => [
+    [0, S(V(16.25, 4.3, 55.4), V(16.25, 3.64, 60.3), V(16.25, 4.3, 56.1), V(16.25, 3.74, 60.3), 62), c => { c.rig = "glow"; c.on = 1; c.tape = c.t - at("normal", 8); }],
+    [at("normal", 5) - 0.05, S(V(17.5, 4.5, 59.9), V(16.0, 3.75, 56.2), V(17.2, 4.5, 59.6), V(16.0, 3.8, 56.2), 60), c => { c.rig = "glow"; c.on = 1; c.tape = c.t - at("normal", 8); const q = ease((c.st - 0.15) / 0.5); pose(me, HOME.x, HOME.y, HOME.z + 0.25 * q, 0, { hx: 0.03, hy: -0.12, lean: 0.14 * q, face: q > 0.5 ? "worry" : "neutral" }); door.rotation.y = -1.75; c.focus = V(16, 4.4, 56.9); }],
+    [at("normal", 8) - 0.05, S(V(16.25, 4.3, 56.0), V(16.25, 3.73, 60.3), V(16.25, 4.3, 56.5), V(16.25, 3.8, 60.3), 62), c => { c.rig = "glow"; c.on = 1; c.tape = c.t - at("normal", 8); }]],
+  you: () => [[0, S(V(16.25, 4.3, 56.5), V(16.25, 3.8, 60.3), V(16.25, 4.3, 56.9), V(16.25, 3.86, 60.3), 62), c => { c.rig = "glow"; c.on = 1; c.tape = c.t - at("normal", 8); c.zoom = lerp(1, 2.6, ease((c.t - at("you", 1) + 0.12) / 0.16)); }],
+    [end("you") + 0.12, S(V(16.9, 4.5, 59.9), V(16.0, 3.75, 56.2), V(16.6, 4.5, 59.6), V(16.0, 3.8, 56.2), 60), c => { c.rig = "glow"; c.on = 1; c.tape = 4; pose(me, HOME.x, HOME.y, HOME.z + 0.2, 0, { hx: 0.02, hy: -0.05, lean: 0.12, face: "scared" }); door.rotation.y = -1.75; c.focus = V(16, 4.4, 56.9); }]],
+  dated: () => [[0, S(V(16.25, 4.1, 56.9), V(16.25, 3.55, 60.3), V(16.25, 3.8, 58.1), V(16.25, 3.3, 60.3), 58), c => { c.rig = "glow"; c.on = 1; c.tape = 4; c.zoom = 1; c.date = 1; }]],
+  rewind: () => [
+    [0, S(V(13.6, 3.9, 57.0), V(12.6, 2.6, 60.4), V(13.3, 3.8, 57.4), V(12.6, 2.6, 60.4), 54), c => { c.rig = "reel"; c.on = 1; c.tape = 3; c.trk = 1; c.spin = -1; }],
+    [at("rewind", 2) + 0.05, S(V(16.25, 4.3, 56.2), V(16.25, 3.76, 60.3), V(16.25, 4.3, 56.4), V(16.25, 3.79, 60.3), 62), c => { c.rig = "glow"; c.on = 1; c.tape = lerp(3.4, -0.3, clamp(c.k * 1.05)); c.trk = 1; c.spin = -1; }],
+    [at("rewind", 5) - 0.05, S(V(17.2, 4.5, 59.9), V(16.0, 3.75, 56.2), V(16.9, 4.5, 59.6), V(16.0, 3.8, 56.2), 60), c => { c.rig = "glow"; c.on = 1; c.tape = 2; pose(me, HOME.x, HOME.y, HOME.z + 0.2, 0, { hx: 0.02, hy: -0.05 + 0.05 * Math.sin(c.t * 9) * (c.st > 0.5 ? 1 : 0), lean: 0.14, face: "worry" }); door.rotation.y = -1.75; c.focus = V(16, 4.4, 56.9); }],
+    [at("rewind", 8) - 0.05, S(V(16.8, 4.8, 52.6), V(16.5, 3.8, 59.6), V(16.6, 4.75, 53.2), V(16.5, 3.8, 59.6), 56), c => { c.rig = "glow"; c.on = 1; c.tape = 4; c.zoom = 1.5; c.ghost = 1; pose(me, 18.1, PY, 57.0, -0.35, { hy: -0.45, face: "worry" }); c.focus = SCR; }],
+    [at("rewind", 14) - 0.03, S(V(16.25, 4.3, 56.5), V(16.25, 3.8, 60.3), V(16.25, 4.3, 57.1), V(16.25, 3.89, 60.3), 62), c => { c.rig = "glow"; c.on = 1; c.tape = 4; c.zoom = lerp(1.5, 1.85, c.k); c.ghost = 1; }]],
+  sudden: () => [
+    [0, S(V(15.6, 6.2, 41.0), V(10.8, 8.0, 39.3), V(14.6, 6.6, 40.6), V(10.8, 8.1, 39.1), 60), c => { c.rig = "horn"; c.wz = 41; c.spk = c.t > at("sudden", 3) ? 1 : 0; }],
+    [at("sudden", 4) - 0.05, S(V(16.9, 3.9, 59.9), V(16.0, 3.9, 56.2), V(16.7, 3.9, 59.6), V(16.0, 3.95, 56.2), 60), c => { c.rig = "glow"; c.on = 1; c.tape = 4; c.zoom = 1.5; c.ghost = 1; const q = ease(c.st / 0.25); pose(me, HOME.x, HOME.y, HOME.z, 0, { hx: -0.3 * q, hy: 0.2 * q, face: "scared" }); door.rotation.y = -1.75; c.focus = V(16, 4.4, 56.9); }]],
+  pa2: () => [
+    [0, S(V(18.0, 5.6, 57.4), V(20.2, 7.0, 63.4), V(18.5, 5.9, 58.4), V(20.2, 7.0, 63.4), 54), c => { c.rig = "glow"; c.on = 1; c.tape = 4; }],
+    [at("pa2", 2) - 0.06, S(V(19.6, 5.2, 31.4), V(6.4, 3.2, 22.4), V(17.6, 4.7, 29.2), V(6.2, 3.3, 22.6), 60), c => { c.rig = "invite"; c.door = 1; c.focus = V(6.4, 3.5, DZ); c.ap = 0.7; }]],
+  turn: () => [[0, S(V(15.6, 4.5, 51.4), V(16.0, 3.9, 56.2), V(15.6, 4.5, 52.2), V(16.0, 3.9, 56.2), 54), c => { c.rig = "turn"; c.on = 1; c.tape = 4; const q = ease((c.t - at("turn", 1)) / 0.7); pose(me, HOME.x, HOME.y, HOME.z, Math.PI * lerp(0, 1, q), { hy: 0.5 * Math.sin(q * Math.PI), face: q > 0.45 ? "scared" : "neutral" }); door.rotation.y = -1.75; c.focus = V(16, 4.4, 55.5); }]],
+  end: () => [
+    [0, S(V(14.3, 5.0, 49.0), V(14.3, 3.4, 10), V(14.4, 4.9, 48.0), V(14.4, 3.4, 0), 58), c => { c.rig = "end"; door.rotation.y = -1.75; pose(me, 12.7, PY, 43.4, Math.PI - 0.05); c.fig = -40; c.focus = V(12.8, 4.4, lerp(48, 10, ease((c.st - 0.5) / 0.8))); c.ap = 0.8; }],
+    [at("end", 7) - 0.06, S(V(14.4, 3.0, 34), V(16.4, 3.0, -40), V(14.4, 3.0, 24), V(16.4, 3.0, -40), 18), c => { c.rig = "end"; c.fig = -40; c.ap = 0.6; }],
+    [end("end") + 0.2, S(V(14.2, 3.2, 47), V(14.8, 3.6, -10), V(14.2, 3.3, 45.5), V(14.8, 3.7, -10), 34), c => { c.rig = "out"; const n = c.t < T.o1 ? 0 : c.t < T.o2 ? 1 : c.t < T.o3 ? 2 : 3; c.fig = [-40, -20, 4, 27][n]; c.focus = V(14.8, 4, c.fig); c.ap = 0.7; c.shake = n === 3 ? 1.2 : 0; }]],
+};
+const WIDE = {};

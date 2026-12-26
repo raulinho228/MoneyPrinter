@@ -1,0 +1,98 @@
+[
+[
+"stop",
+"The train stops at an abandoned station.",
+"narr",
+0.25
+],
+[
+"doors",
+"The doors open, and a voice announces.",
+"narr",
+0.45
+],
+[
+"pa",
+"Welcome to Hollow Creek. Please mind the gap.",
+"pa",
+0.35
+],
+[
+"step",
+"You step outside. The station is covered in dust, and the walls are filled with old posters.",
+"narr",
+0.3
+],
+[
+"clocks",
+"Every clock displays the exact same time. Three seventeen.",
+"narr",
+0.5
+],
+[
+"room",
+"You notice a small control room at the end of the platform.",
+"narr",
+0.25
+],
+[
+"key",
+"Its door is locked, so you begin searching the station for a key.",
+"narr",
+0.7
+],
+[
+"inside",
+"Inside, you find an old security monitor. You turn it on and watch the last recording.",
+"narr",
+0.35
+],
+[
+"normal",
+"At first, everything looks normal. Then you notice someone walking across the platform.",
+"narr",
+0.55
+],
+[
+"you",
+"It's you.",
+"narr",
+0.7
+],
+[
+"dated",
+"The recording is dated several decades ago.",
+"narr",
+0.35
+],
+[
+"rewind",
+"You rewind it, hoping you've made a mistake. But the person on the screen looks exactly like you.",
+"narr",
+0.4
+],
+[
+"sudden",
+"Suddenly, the station speakers activate.",
+"narr",
+0.5
+],
+[
+"pa2",
+"Passenger identified. Please return to your designated carriage.",
+"pa",
+0.35
+],
+[
+"turn",
+"You turn around.",
+"narr",
+0.55
+],
+[
+"end",
+"At the other end of the platform, someone is standing in the darkness.",
+"narr",
+4.5
+]
+]
