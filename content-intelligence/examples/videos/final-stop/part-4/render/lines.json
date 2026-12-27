@@ -1,0 +1,17 @@
+[
+["back","You manage to return to the train.","narr",0.3],
+["doors","The doors close behind you, and the train starts moving.","narr",0.35],
+["feels","But something feels different.","narr",0.35],
+["rev","Instead of travelling forward, the train appears to be going backwards.","narr",0.4],
+["stops","After several minutes, it stops at another station.","narr",0.3],
+["older","This one looks much older. Plants have grown through the floor, and broken railway signs hang from the ceiling.","narr",0.3],
+["office","You discover an abandoned office belonging to the railway company.","narr",0.3],
+["news","Inside are newspaper articles about passengers who mysteriously disappeared over several decades.","narr",0.3],
+["diary","You also find an old diary belonging to a railway engineer.","narr",0.35],
+["machine","According to the diary, the company had been developing a machine capable of storing human memories.","narr",0.3],
+["exper","The experiment was supposed to preserve memories forever.","narr",0.35],
+["wrong","But something went wrong.","narr",0.45],
+["affect","The machine began affecting the railway itself, trapping passengers between different moments in time.","narr",0.4],
+["final","On the final page, the engineer has written.","narr",0.5],
+["quote","It remembers everyone who has ever boarded. And now it knows you're here.","eng",4.6]
+]

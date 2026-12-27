@@ -4,7 +4,7 @@ A second-person story about waking up on an empty train. Vertical, about one min
 
 **Style: a cinematic film set in a blocky Roblox-like world, not gameplay.** No game interface (no chat, player list, item bar or button prompts). Black bars, shallow focus, slow camera moves, warm lamp light against cold dark, light haze, film grain, sentence-case subtitles. Characters and sets are original; no Roblox logo, asset or sound is used.
 
-"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher.
+"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher, 4 The Forgotten Railway.
 
 ## Part 1: The Train
 
@@ -41,6 +41,20 @@ Added visually, not in the script:
 - After the door closes, a camera flash shows the figure right behind the player. A new photograph of that moment lies on the floor, marked 3:17.
 - End card: "Who took the photo? To be continued".
 
+## Part 4: The Forgotten Railway
+
+The narration is the author's script, unchanged. The engineer's final page is spoken by its own voice (older, British). `build.py` reuses Part 1's `scene.js`, Part 2's `world.js.txt` and `scene.html` and Part 3's `room.js.txt` (it reads them from `../g7`, `../g8` and `../g9`; point those at the earlier `render` folders) and adds `sets.js.txt`, `shots.js.txt` and `tail.js.txt`. Extra fonts from Fontsource: Homemade Apple, UnifrakturCook, Old Standard TT.
+
+Added visually, not in the script:
+
+- The opening shows the player running across Hollow Creek into the train with the figure behind them, and the figure stands outside as the doors close.
+- Newspapers dated 14 November 1951, 1962, 1974, 1983 and 1987. The photograph is torn out of the 1987 one; the light flickers and the player's photograph is there, with the figure behind them.
+- The machine is called the "Memory Engine": two round eyes, a glowing glass core and jars that each hold a photograph. The diary drawing matches it.
+- Another diary page reads: "The clocks stopped at 3:17. It is in the rails. They step aboard and never arrive. I cannot turn it off."
+- The words on the final page write themselves as they are spoken.
+- Every newspaper on the wall then shows the player, and the machine's two eyes light up behind them.
+- End card: "It remembers you. To be continued".
+
 ## Continuity for later parts
 
 - Player: brown hair, orange hoodie, blue jeans, white shoes. Has the phone (9% battery, no signal) and the note.
@@ -49,6 +63,9 @@ Added visually, not in the script:
 - Where Part 2 ends: the player is outside the control room, the train is still at the platform with its doors open, the lights are out, and the figure is right in front of them.
 - Maintenance room: door in the tiled platform wall marked "Maintenance, staff only"; cork board of photographs with red string, workbench with an old camera, metal cabinet, pipes.
 - Where Part 3 ends: the player is behind the cabinet, flashlight off, the door is shut and the figure is behind them. The player has a flashlight.
+
+- Old station: brick walls, broken glass roof, arched windows, plants and trees through the floor, fallen signs. No name shown. The office door reads "Night Line Railway Co. Office".
+- Where Part 4 ends: the player is in the railway office with the diary open on the desk and the machine's eyes glowing behind them. The train is at the platform with its doors open.
 
 ## Rebuild
 
