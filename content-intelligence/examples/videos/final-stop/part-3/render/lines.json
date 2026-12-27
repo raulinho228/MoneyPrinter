@@ -1,0 +1,116 @@
+[
+[
+"slow",
+"You slowly approach the figure.",
+"narr",
+0.5
+],
+[
+"still",
+"It doesn't move.",
+"narr",
+0.55
+],
+[
+"step",
+"You take another step, and the lights suddenly go out.",
+"narr",
+1.55
+],
+[
+"back",
+"When they come back on, the figure is gone.",
+"narr",
+0.6
+],
+[
+"search",
+"You decide to search the maintenance room for another way out.",
+"narr",
+0.4
+],
+[
+"inside",
+"Inside, you discover a collection of old photographs pinned to the walls.",
+"narr",
+0.3
+],
+[
+"every",
+"Every photograph shows a different passenger.",
+"narr",
+0.3
+],
+[
+"some",
+"Some look frightened. Others appear confused.",
+"narr",
+0.4
+],
+[
+"one",
+"But one photograph catches your attention.",
+"narr",
+0.4
+],
+[
+"you",
+"It's a picture of you.",
+"narr",
+0.6
+],
+[
+"under",
+"Underneath it is a handwritten date. Nineteen eighty seven.",
+"narr",
+0.75
+],
+[
+"hear",
+"You hear footsteps outside the room.",
+"narr",
+0.45
+],
+[
+"hide",
+"You turn off your flashlight and hide behind a cabinet.",
+"narr",
+1.25
+],
+[
+"enters",
+"Something enters.",
+"narr",
+1.15
+],
+[
+"walk",
+"You can hear it walking slowly across the room.",
+"narr",
+0.5
+],
+[
+"voice",
+"Then a familiar voice whispers.",
+"narr",
+0.7
+],
+[
+"whisper",
+"You're not supposed to be here.",
+"echo",
+1.0
+],
+[
+"stop",
+"The footsteps stop.",
+"narr",
+0.85
+],
+[
+"close",
+"The door slowly closes.",
+"narr",
+5.6
+]
+]

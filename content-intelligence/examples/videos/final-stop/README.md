@@ -4,7 +4,7 @@ A second-person story about waking up on an empty train. Vertical, about one min
 
 **Style: a cinematic film set in a blocky Roblox-like world, not gameplay.** No game interface (no chat, player list, item bar or button prompts). Black bars, shallow focus, slow camera moves, warm lamp light against cold dark, light haze, film grain, sentence-case subtitles. Characters and sets are original; no Roblox logo, asset or sound is used.
 
-"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek.
+"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher.
 
 ## Part 1: The Train
 
@@ -28,12 +28,27 @@ Added visually, not in the script:
 - After the last line the platform lights go out in three steps and the figure is closer each time.
 - End card: "Who is on the tape? To be continued".
 
+## Part 3: The Watcher
+
+The narration is the author's script, unchanged (the subtitle shows "1987."). `build.py` reuses Part 1's `scene.js` and Part 2's `world.js.txt` and `scene.html` (it reads them from `../g7` and `../g8`; point those at `part-1/render` and `part-2/render`) and adds `room.js.txt`, `shots.js.txt` and `tail.js.txt`.
+
+The "familiar voice" is the narrator's own voice turned into a whisper, so "you" are being whispered to by your own voice. The script does not say whose voice it is; change this if a later part reveals someone else.
+
+Added visually, not in the script:
+
+- When the lights come back on, two footprints are left in the dust where the figure stood.
+- In the 1987 photograph of the player, the tall figure stands behind them. Some other photographs carry dates from 1951 to 1983.
+- After the door closes, a camera flash shows the figure right behind the player. A new photograph of that moment lies on the floor, marked 3:17.
+- End card: "Who took the photo? To be continued".
+
 ## Continuity for later parts
 
 - Player: brown hair, orange hoodie, blue jeans, white shoes. Has the phone (9% battery, no signal) and the note.
 - Train: dark red outside with a cream stripe, red patterned seats, green and cream walls, wooden trim, amber destination sign.
 - Hollow Creek: tiled walls, green iron pillars and trim, hanging lamps, every clock stopped at 3:17, dust everywhere, platform on the window side of the player's seat. Control room at the front end of the platform; the player opened it with a brass key found on the floor by a bench.
 - Where Part 2 ends: the player is outside the control room, the train is still at the platform with its doors open, the lights are out, and the figure is right in front of them.
+- Maintenance room: door in the tiled platform wall marked "Maintenance, staff only"; cork board of photographs with red string, workbench with an old camera, metal cabinet, pipes.
+- Where Part 3 ends: the player is behind the cabinet, flashlight off, the door is shut and the figure is behind them. The player has a flashlight.
 
 ## Rebuild
 
