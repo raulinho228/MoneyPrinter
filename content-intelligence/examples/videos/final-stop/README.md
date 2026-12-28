@@ -4,7 +4,7 @@ A second-person story about waking up on an empty train. Vertical, about one min
 
 **Style: a cinematic film set in a blocky Roblox-like world, not gameplay.** No game interface (no chat, player list, item bar or button prompts). Black bars, shallow focus, slow camera moves, warm lamp light against cold dark, light haze, film grain, sentence-case subtitles. Characters and sets are original; no Roblox logo, asset or sound is used.
 
-"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher, 4 The Forgotten Railway.
+"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher, 4 The Forgotten Railway, 5 The Control Room.
 
 ## Part 1: The Train
 
@@ -55,6 +55,19 @@ Added visually, not in the script:
 - Every newspaper on the wall then shows the player, and the machine's two eyes light up behind them.
 - End card: "It remembers you. To be continued".
 
+## Part 5: The Control Room
+
+The narration is the author's script, unchanged. The engineer has the same voice as his final page in Part 4, and the speakers use the train announcer's voice from Part 1. `build.py` also reads Part 4's `sets.js.txt` from `../g10` (point that at `part-4/render`) and adds `sets5.js.txt`, `shots.js.txt` and `tail.js.txt`. The pictures on the monitors are real renders of the sets from Parts 1 to 4.
+
+Added visually, not in the script:
+
+- The diary page: "Lift the hatch under my desk. Go down. Watch the screens." The player climbs down a ladder from the office.
+- Made-up station names on some monitors (Ashen Vale, Greywater, Mothleigh, Pale Cross, Last Light, Winter End, Old Marrow, The Hollow, Blackford). The carriage monitor shows the player asleep in their seat.
+- The recording from the future is stamped 3:21 while the clock in the room says 3:17. What walks in wears a conductor's cap and carries a lantern.
+- During the engineer's tape: the dark figure takes shape from the memories in the jars, then appears in uniform, signals a train and walks through a carriage of trapped passengers.
+- During the last announcement the clock starts moving for the first time, from 3:17 to 3:21. The recording then comes true: the door opens and the Conductor walks in behind the player.
+- End card: "Tickets, please. To be continued".
+
 ## Continuity for later parts
 
 - Player: brown hair, orange hoodie, blue jeans, white shoes. Has the phone (9% battery, no signal) and the note.
@@ -66,6 +79,10 @@ Added visually, not in the script:
 
 - Old station: brick walls, broken glass roof, arched windows, plants and trees through the floor, fallen signs. No name shown. The office door reads "Night Line Railway Co. Office".
 - Where Part 4 ends: the player is in the railway office with the diary open on the desk and the machine's eyes glowing behind them. The train is at the platform with its doors open.
+
+- The Conductor: the tall dark figure in a navy uniform with two rows of brass buttons, gold cuffs and shoulders, a peaked cap with a gold badge, a lantern and white eyes.
+- Control room: under the railway office, brick walls, a curved wall of old screens with one large one in the middle, a desk with a flip clock and tape machine, a tall metal door in the back wall.
+- Where Part 5 ends: the time is 3:21, the screens are dark except the large one, and the Conductor has walked in behind the player.
 
 ## Rebuild
 

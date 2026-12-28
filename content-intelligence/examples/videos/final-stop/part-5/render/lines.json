@@ -1,0 +1,23 @@
+[
+["follow","Following the diary's instructions, you discover a hidden control room beneath the station.","narr",0.3],
+["dozens","There are dozens of monitors showing different train stations.","narr",0.3],
+["first","One monitor shows the first station you visited.","narr",0.25],
+["carr","Another shows the train carriage where you originally woke up.","narr",0.35],
+["strange","Then you notice something strange.","narr",0.35],
+["you","One of the monitors shows you standing inside the control room.","narr",0.35],
+["ahead","But the recording is several minutes ahead of the present.","narr",0.4],
+["behind","On the screen, something walks into the room behind you.","narr",0.4],
+["turn","You turn around.","narr",0.45],
+["nothing","Nothing is there.","narr",0.4],
+["search","You search the control room and find a recording left by the original engineer.","narr",0.3],
+["press","You press play.","narr",0.6],
+["e1","We thought we could preserve memories forever.","eng",0.3],
+["e2","But something learned how to use them.","eng",0.35],
+["e3","It has taken the form of a conductor.","eng",0.35],
+["e4","It controls the railway, and it won't allow anyone to leave.","eng",0.4],
+["ends","The recording ends.","narr",0.3],
+["off","The monitors switch off one by one.","narr",0.35],
+["spk","Then the speakers activate.","narr",0.7],
+["pa1","Thank you for your patience.","pa",0.35],
+["pa2","The Conductor will be arriving shortly.","pa",5.8]
+]
