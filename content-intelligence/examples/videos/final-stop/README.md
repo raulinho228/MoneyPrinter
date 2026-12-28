@@ -68,6 +68,8 @@ Added visually, not in the script:
 - During the last announcement the clock starts moving for the first time, from 3:17 to 3:21. The recording then comes true: the door opens and the Conductor walks in behind the player.
 - End card: "Tickets, please. To be continued".
 
+Part 5 needs one more audio step after `loudnorm`, because its peaks came out too high: `-af "volume=2.2dB,aresample=192000,alimiter=limit=0.70:level=false,aresample=48000"`.
+
 ## Continuity for later parts
 
 - Player: brown hair, orange hoodie, blue jeans, white shoes. Has the phone (9% battery, no signal) and the note.
