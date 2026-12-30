@@ -1,0 +1,152 @@
+[
+[
+"breath",
+"For the first time since waking up, you hear another person breathing.",
+"narr",
+0.45
+],
+[
+"turn",
+"You turn around.",
+"narr",
+0.4
+],
+[
+"some",
+"Someone is sitting at the end of the carriage.",
+"narr",
+0.4
+],
+[
+"its",
+"It's you.",
+"narr",
+0.7
+],
+[
+"exact",
+"The person looks exactly like you, wearing the same clothes and carrying the same belongings.",
+"narr",
+0.35
+],
+[
+"app",
+"You approach cautiously.",
+"narr",
+0.4
+],
+[
+"up",
+"The passenger looks up.",
+"narr",
+0.5
+],
+[
+"q1",
+"You finally made it,",
+"dbl",
+0.18
+],
+[
+"say",
+"they say.",
+"narr",
+0.35
+],
+[
+"ask",
+"You ask who they are.",
+"narr",
+0.3
+],
+[
+"expl",
+"They explain that they've been travelling on the train for longer than they can remember.",
+"narr",
+0.3
+],
+[
+"tell",
+"They tell you that the stations aren't real places.",
+"narr",
+0.25
+],
+[
+"mem",
+"They're memories.",
+"narr",
+0.45
+],
+[
+"every",
+"Every time the train stops, it takes something from its passengers.",
+"narr",
+0.4
+],
+[
+"why",
+"You ask why they look exactly like you.",
+"narr",
+0.3
+],
+[
+"sil",
+"They remain silent for a moment.",
+"narr",
+0.8
+],
+[
+"ans",
+"Then they answer:",
+"narr",
+0.4
+],
+[
+"q2",
+"Because I'm what happens when you forget.",
+"dbl",
+0.8
+],
+[
+"rem",
+"You suddenly remember something.",
+"narr",
+0.35
+],
+[
+"lab",
+"A railway laboratory.",
+"narr",
+0.35
+],
+[
+"flash",
+"A bright flash.",
+"narr",
+0.4
+],
+[
+"name",
+"Someone shouting your name.",
+"narr",
+0.45
+],
+[
+"ord",
+"You weren't an ordinary passenger.",
+"narr",
+0.35
+],
+[
+"exp",
+"You were involved in the original experiment.",
+"narr",
+0.35
+],
+[
+"first",
+"You were the first person to become trapped.",
+"narr",
+5.0
+]
+]

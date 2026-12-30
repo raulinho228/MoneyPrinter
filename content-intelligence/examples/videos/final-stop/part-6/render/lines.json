@@ -1,0 +1,104 @@
+[
+[
+"horn",
+"A loud train horn echoes through the station.",
+"narr",
+0.7
+],
+[
+"run",
+"You run towards the platform.",
+"narr",
+0.5
+],
+[
+"tall",
+"Standing at the opposite end is a tall figure wearing an old black conductor uniform.",
+"narr",
+0.55
+],
+[
+"face",
+"Its face is hidden beneath its hat.",
+"narr",
+0.7
+],
+[
+"still",
+"It doesn't move.",
+"narr",
+1.6
+],
+[
+"back",
+"You take a step backwards.",
+"narr",
+1.2
+],
+[
+"close",
+"The figure suddenly appears much closer.",
+"narr",
+0.95
+],
+[
+"need",
+"You realise you need to get back to the train.",
+"narr",
+0.3
+],
+[
+"route",
+"You run through the station, searching for an open route.",
+"narr",
+0.55
+],
+[
+"steps",
+"Behind you, footsteps become louder.",
+"narr",
+1.1
+],
+[
+"doors",
+"As you reach the platform, the train doors begin closing.",
+"narr",
+0.5
+],
+[
+"barely",
+"You barely make it inside.",
+"narr",
+1.75
+],
+[
+"window",
+"Through the window, you see the Conductor standing completely still.",
+"narr",
+1.05
+],
+[
+"raise",
+"It slowly raises its head.",
+"narr",
+1.9
+],
+[
+"voice",
+"Then, using your own voice, it says:",
+"narr",
+0.45
+],
+[
+"never",
+"You were never supposed to leave.",
+"cond",
+1.8
+],
+[
+"dark",
+"The train disappears into darkness.",
+"narr",
+6.0
+]
+]

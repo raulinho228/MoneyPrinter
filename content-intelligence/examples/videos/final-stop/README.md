@@ -4,7 +4,7 @@ A second-person story about waking up on an empty train. Vertical, about one min
 
 **Style: a cinematic film set in a blocky Roblox-like world, not gameplay.** No game interface (no chat, player list, item bar or button prompts). Black bars, shallow focus, slow camera moves, warm lamp light against cold dark, light haze, film grain, sentence-case subtitles. Characters and sets are original; no Roblox logo, asset or sound is used.
 
-"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher, 4 The Forgotten Railway, 5 The Control Room.
+"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher, 4 The Forgotten Railway, 5 The Control Room, 6 The Conductor, 7 The Other Passenger.
 
 ## Part 1: The Train
 
@@ -70,6 +70,35 @@ Added visually, not in the script:
 
 Part 5 needs one more audio step after `loudnorm`, because its peaks came out too high: `-af "volume=2.2dB,aresample=192000,alimiter=limit=0.70:level=false,aresample=48000"`.
 
+## Part 6: The Conductor
+
+The narration is the author's script, unchanged. "Using your own voice": the Conductor's line is the narrator's voice, lowered and doubled, the same idea as the whisper in Part 3. `build.py` also reads Part 5's `sets5.js.txt` from `../g11` (point that at `part-5/render`) and adds `sets6.js.txt`, `shots.js.txt` and `tail6.js.txt` (written by `mktail.py`). The audio limiter from Part 5 is now inside `render_all.sh`.
+
+Added visually, not in the script:
+
+- It starts where Part 5 ended: the lights flicker in the control room and the Conductor behind the player is gone when they come back. The horn sounds while the train's lamps light up.
+- The Conductor carries the lantern from Part 5 and moves closer in a short flicker.
+- The way through the station is a tiled passage. It ends at a closed shutter marked "NO WAY OUT", and the lamps go out one by one behind the player.
+- Its eyes light up when it raises its head, and a white mouth appears only while it speaks.
+- The train's red rear lamps fade out. On the black screen somebody is breathing.
+- End card: "You are not alone. To be continued".
+
+## Part 7: The Other Passenger
+
+The narration is the author's script, unchanged. The double's lines are the narrator's voice, slightly higher, with a small room echo. `build.py` reads the shared files `sets6.js.txt` and `tail6.js.txt` from `../g12` (point that at `part-6/render`).
+
+Added visually, not in the script:
+
+- The wall behind the double is covered in tally marks.
+- The double has the same diary, phone and flashlight.
+- Outside the windows there are no stations, only floating pictures of the places from Parts 2 to 5.
+- When the train stops, a small light leaves each passenger, and one passenger's face goes blank.
+- On "when you forget" the double's own face fades away.
+- In the memory, the person shouting is the engineer from Part 4, and the player sits in the Memory Engine's chair.
+- A ticket reads "Night Line Railway Co., Memory Engine, First Trial, Passenger No. 001, One way, 3:17" with the player's face on it.
+- In the last shot the player is alone, sitting in the double's seat, and the lights go out.
+- End card: "Passenger No. 001. To be continued".
+
 ## Continuity for later parts
 
 - Player: brown hair, orange hoodie, blue jeans, white shoes. Has the phone (9% battery, no signal) and the note.
@@ -82,9 +111,12 @@ Part 5 needs one more audio step after `loudnorm`, because its peaks came out to
 - Old station: brick walls, broken glass roof, arched windows, plants and trees through the floor, fallen signs. No name shown. The office door reads "Night Line Railway Co. Office".
 - Where Part 4 ends: the player is in the railway office with the diary open on the desk and the machine's eyes glowing behind them. The train is at the platform with its doors open.
 
-- The Conductor: the tall dark figure in a navy uniform with two rows of brass buttons, gold cuffs and shoulders, a peaked cap with a gold badge, a lantern and white eyes.
+- The Conductor: the tall dark figure in an old, dusty black uniform (the Part 6 script says black; it looked navy in Part 5) with two rows of brass buttons, gold cuffs and shoulders, a peaked cap with a gold badge, a lantern and white eyes.
 - Control room: under the railway office, brick walls, a curved wall of old screens with one large one in the middle, a desk with a flip clock and tape machine, a tall metal door in the back wall.
 - Where Part 5 ends: the time is 3:21, the screens are dark except the large one, and the Conductor has walked in behind the player.
+- Where Part 6 ends: the player is on the train, the doors are shut, the train has left the old station and the Conductor stayed on the platform.
+- The double: looks exactly like the player, with the same belongings, in the last seat of the carriage below the tally marks.
+- Where Part 7 ends: the player knows they were the first person trapped by the original experiment. The double is gone, the player is in its seat, and the train is still moving.
 
 ## Rebuild
 
