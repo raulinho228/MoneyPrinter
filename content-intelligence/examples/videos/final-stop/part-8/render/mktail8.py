@@ -1,0 +1,34 @@
+"""tail8.js.txt: the renderer of parts 6-7 plus the last station, the sunny platform, eyelids, ending titles and the rewind."""
+s=open('../g12/tail6.js.txt').read()
+def r(a,b,n=1):
+    global s
+    assert a in s,a[:100]; s=s.replace(a,b,n)
+r('"lidT", "lidB"]','"lidT", "lidB", "mk", "rw"]')
+r("TO BE CONTINUED</small>`;","${PT[3] ?? 'TO BE CONTINUED'}</small>`; const m = (T.marks ?? []).find(m => t >= m[0] && t < m[0] + 2.5); $.mk.style.display = m ? '' : 'none'; if (m) { const q = Math.min(clamp((t - m[0]) / 0.3), clamp((m[0] + 2.5 - t) / 0.45)); $.mk.style.opacity = q; $.mk.style.transform = `scale(${1 + 0.012 * (t - m[0])})`; $.mk.innerHTML = `${m[1]}<em>${m[2]}</em>`; }")
+r('c.set === "train" || c.set === "creek" || c.set === "old" ? c.tr ?? 1 : 0','c.set === "train" || c.set === "creek" || c.set === "old" || c.set === "last" || c.set === "day" ? c.tr ?? 1 : 0')
+r('inside = c.set === "train" && !c.ext;','inside = (c.set === "train" || c.set === "last" || c.set === "day") && !c.ext; spot.decay = c.sun ? 0 : 1.7; spot.distance = c.sun ? 0 : 40; spot.penumbra = c.sun ? 0.3 : 0.7; dustM.color.setHex(c.sun ? 0xfff6da : 0xffdca8);')
+r("if (c.moon) {","if (c.sun) { const f = c.sunAt ?? V(8, 0, 22); spot.color.setHex(0xffe9bd); spot.intensity = 5.2 * c.sun; spot.position.set(f.x + 62, 47, f.z + 34); spot.target.position.copy(f); spot.angle = 0.42; }\n  if (c.moon) {")
+r('room: [0x070d0d, 0.012] }[c.set];','room: [0x070d0d, 0.012], last: [0x070b12, 0.0062], day: [0xb9dcec, 0.0026] }[c.set];')
+r('c.set === "lab" ? 0xffdcae : 0x9fbfd0','c.set === "lab" ? 0xffdcae : c.set === "day" ? 0xe4f1ff : c.set === "last" ? 0xa9bdd8 : 0x9fbfd0'); r("old ? 0x34442c : 0x3a3228","old ? 0x34442c : c.set === 'day' ? 0xa8a084 : c.set === 'last' ? 0x3c3428 : 0x3a3228")
+r("scene.background.setHex(F[0]).multiplyScalar(0.7);","scene.background.setHex(F[0]).multiplyScalar(c.set === 'day' ? 1.15 : 0.7);\n  { const L8 = c.set === 'last', k = c.lamp ?? 0; lcM.emissiveIntensity = c.clk ?? 0.42; bcM.emissiveIntensity = c.set === 'day' ? 0.25 : (c.clk ?? 0.42) * 1.2; lsM.color.setHex(0xffe0a8).multiplyScalar(0.04 + k); lsH.opacity = 0.55 * k; if (L8) lsR.forEach((m, i) => m.color.setHex(0xffe8bc).multiplyScalar(0.03 + 1.3 * clamp((c.rows ?? 0) - Math.abs(i - 3.2) * 0.9))); bigC.forEach(([h, m]) => { const o = c.clock ?? 0; h.rotation.z = -(197 + o) / 720 * 2 * Math.PI; m.rotation.z = -(17 + o) / 60 * 2 * Math.PI; }); bulbs.forEach(([m, col, h], i) => { const b = c.bulb === undefined ? 0.75 : c.bulb === i ? 1.25 : 0.1; m.color.setHex(col).multiplyScalar(b); h.material.opacity = 0.5 * Math.min(1, b); }); }")
+r("function hideAll() {","function hideAll() { fade(con, 1); mecF.opacity = 1; mec.torso.visible = mec.head.visible = true;"); r("of [dbl.g,","of [ls, dy, ...hlS, mec.g, newp.g, note2, shard, dbl.g,")
+r('st.visible = S0 === "creek";','st.visible = S0 === "creek"; ls.visible = S0 === "last"; ls.position.z = c.lz ?? 0; dy.visible = S0 === "day"; dy.position.z = c.dz ?? 0; mecEyes.forEach(e => (e.visible = !!c.weye)); speakers.forEach(q => { q.userData.led.material.color.setHex(c.spk ? 0xff2a1a : 0x401010); q.scale.setScalar(c.spk ? 1 + 0.02 * Math.sin(t * 90) : 1); }); lv.forEach((l, i) => (l.rotation.z = (c.lev ?? [])[i] ?? LV0));\n  if (S0 === "last" && mc.parent !== ls) { ls.add(mc); mc.position.set(MX, FY, MZ); mc.rotation.y = Math.PI / 2; mc.scale.setScalar(1.6); } else if (S0 !== "last" && mc.parent !== lab) { lab.add(mc); mc.position.set(0, PY, 13.4); mc.rotation.y = 0; mc.scale.setScalar(1); }')
+r('trainG.visible = outside.visible = S0 === "train" || S0 === "creek" || S0 === "old";','trainG.visible = outside.visible = S0 === "train" || S0 === "creek" || S0 === "old" || S0 === "last" || S0 === "day"; if (c.notrain) trainG.visible = false; cars.forEach((g, i) => (g.visible = !(c.short && i < 2))); rearO.forEach(o => (o.visible = !c.short));')
+r('(S0 === "train" ? dd : 0)','(S0 === "train" ? dd : S0 === "day" ? (c.dz ?? 0) : S0 === "last" ? (c.lz ?? 0) : 0)')
+r("o.visible = !!c.rails;","if (c.wis) return; o.visible = !!c.rails;")
+r('led(c.led ?? S0 === "train" ? c.led ?? "<  <  <" : "HOLLOW CREEK", "#ffb02e");','led(c.led ?? { train: "<  <  <", last: "FINAL STOP", day: "" }[S0] ?? "HOLLOW CREEK", "#ffb02e");')
+# the picture itself becomes a function of (film time, real time, rewind strength)
+r("window.renderAt = t => { NOW = t;","""const rwC = document.createElement("canvas"); rwC.width = 27; rwC.height = 48; const rwG = rwC.getContext("2d", { willReadFrequently: true });
+window.renderAt = t => { const r = (T.rw ?? []).find(q => t >= q[0] && t < q[1]); if (!r) { $.rw.style.display = "none"; mOut.uniforms.rw.value = 0; mOut.uniforms.gn.value = 1; return draw(t, t, 0); }
+  // rewind: a short stall, then the ending runs backwards through its own shots, and slows into the moment of the choice
+  const [a, b, from, to] = r, s = t - a, d = b - a, k = Math.min(clamp(s / 0.12), clamp((b - t) / 0.22)), tt = rwMap(r, t);
+  mOut.uniforms.rt.value = t; mOut.uniforms.rw.value = k; mOut.uniforms.gn.value = 1; mOut.uniforms.roll.value = 0.10 * Math.exp(-s * 9) * Math.sin(s * 40) + 0.08 * Math.exp(-(b - t) * 10); const key = draw(tt, t, k);
+  rwG.drawImage(renderer.domElement, 0, 0, 27, 48); const px = rwG.getImageData(0, 0, 27, 48).data; let m = 0; for (let i = 0; i < px.length; i += 4) m += 0.3 * px[i] + 0.59 * px[i + 1] + 0.11 * px[i + 2]; m /= px.length / 4 * 255; mOut.uniforms.gn.value = lerp(1, clamp(0.33 / Math.max(0.02, m), 0.66, 3.4), k); pass(mOut, rt, null);
+  $.rw.style.display = ""; const cs = Math.max(0, tt - to), z = n => String(Math.floor(n)).padStart(2, "0"); $.rw.innerHTML = `<svg width="150" height="86" viewBox="0 0 150 86"><path d="M74 0 L6 43 L74 86 Z M146 0 L78 43 L146 86 Z" fill="#fff"/></svg><span>REWIND</span><b>00:${z(cs)}:${z((cs % 1) * 30)}</b>`; $.rw.style.transform = `translate(${6 * Math.sin(t * 71) * k}px, ${3 * Math.sin(t * 53) * k}px)`; return key; };
+const rwMap = ([a, b, from, to], t) => { const u = clamp((t - a - 0.16) / (b - a - 0.16)); return lerp(from, to, u < 0.5 ? 2.0 * u * u : 1 - Math.pow(1 - u, 2) * 2.0); };
+function draw(t, T1, rk) { NOW = t;""")
+r("film(foc, c.ap ?? 1, t); titles(t); caption(t); return cut.key; };","{ const l = c.lid ?? 1; $.lidT.style.display = $.lidB.style.display = l < 1 ? '' : 'none'; $.lidT.style.transform = `translateY(${-l * 112}%)`; $.lidB.style.transform = `translateY(${l * 112}%)`; } film(foc, c.ap ?? 1, T1); titles(T1); caption(T1); return cut.key; }")
+r("$.blk.style.opacity = t >= T.black","$.blk.style.opacity = T1 >= T.black"); r("clamp(1 - t / 0.25) * 0.4","clamp(1 - T1 / 0.25) * 0.4")
+r("const paper0 =","const rearO = trainG.children.filter(o => o.position.z < -140);\nconst paper0 =")
+r('Math.max(clamp(1 - T1 / 0.25) * 0.4, c.white ?? 0, c.dark ?? 0)','Math.max(clamp(1 - T1 / 0.25) * 0.4, (c.white ?? 0) * (1 - rk), (c.dark ?? 0) * (1 - rk))')
+open('tail8.js.txt','w').write(s)

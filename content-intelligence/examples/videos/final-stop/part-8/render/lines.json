@@ -1,0 +1,86 @@
+[
+[
+"slow",
+"The train begins slowing down.",
+"narr",
+0.7
+],
+[
+"spk",
+"The speakers activate one final time.",
+"narr",
+0.45
+],
+[
+"pa",
+"Final destination. Thank you for travelling with us.",
+"pa",
+0.7
+],
+[
+"open",
+"The doors open.",
+"narr",
+1.8
+],
+[
+"out",
+"Outside is an enormous underground station filled with thousands of clocks.",
+"narr",
+1.75
+],
+[
+"clk",
+"Every clock displays three seventeen.",
+"narr",
+1.5
+],
+[
+"mach",
+"At the centre of the station stands the original memory machine.",
+"narr",
+1.3
+],
+[
+"real",
+"You realise that this is where everything began.",
+"narr",
+1.3
+],
+[
+"con",
+"The Conductor appears at the other end of the platform.",
+"narr",
+1.5
+],
+[
+"first",
+"For the first time, it speaks without imitating anyone.",
+"narr",
+0.6
+],
+[
+"q",
+"You have been here before.",
+"own",
+1.9
+],
+[
+"app",
+"You approach the machine and discover three possible ways to end the journey.",
+"narr",
+0.55
+],
+[
+"opt",
+"You can destroy the machine, take control of it, or leave everything as it is.",
+"narr",
+1.1
+],
+[
+"dec",
+"You must make a decision.",
+"narr",
+5.0
+]
+]

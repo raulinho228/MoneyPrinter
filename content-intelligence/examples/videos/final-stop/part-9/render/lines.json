@@ -1,0 +1,194 @@
+[
+[
+"a1",
+"You destroy the machine.",
+"narr",
+1.7
+],
+[
+"a2",
+"The lights throughout the station turn on, and the Conductor disappears.",
+"narr",
+1.1
+],
+[
+"a3",
+"For the first time, the train stops moving.",
+"narr",
+0.8
+],
+[
+"a4",
+"You walk towards the doors.",
+"narr",
+0.8
+],
+[
+"a5",
+"Outside, sunlight shines across an ordinary railway platform.",
+"narr",
+0.8
+],
+[
+"a6",
+"You step out.",
+"narr",
+0.9
+],
+[
+"a7",
+"The doors close behind you.",
+"narr",
+0.9
+],
+[
+"a8",
+"The train slowly disappears.",
+"narr",
+1.8
+],
+[
+"a9",
+"A final announcement plays:",
+"narr",
+0.35
+],
+[
+"a10",
+"Thank you for travelling with us.",
+"pa",
+4.5
+],
+[
+"b1",
+"You decide to take control of the machine.",
+"narr",
+1.1
+],
+[
+"b2",
+"The Conductor disappears, and the railway becomes silent.",
+"narr",
+1.2
+],
+[
+"b3",
+"You look down and notice that your clothes have changed.",
+"narr",
+0.5
+],
+[
+"b4",
+"You're wearing the old black conductor uniform.",
+"narr",
+0.9
+],
+[
+"b5",
+"You enter the train and sit down.",
+"narr",
+0.9
+],
+[
+"b6",
+"A new passenger wakes up in the carriage.",
+"narr",
+0.7
+],
+[
+"b7",
+"You approach them.",
+"narr",
+1.0
+],
+[
+"b8",
+"Welcome aboard.",
+"mec",
+4.7
+],
+[
+"c1",
+"You make the wrong decision.",
+"narr",
+1.0
+],
+[
+"c2",
+"The station lights go out.",
+"narr",
+1.0
+],
+[
+"c3",
+"You hear the sound of a train approaching.",
+"narr",
+1.5
+],
+[
+"c4",
+"Suddenly, you open your eyes.",
+"narr",
+0.7
+],
+[
+"c5",
+"You're sitting inside the same passenger carriage where the story began.",
+"narr",
+0.45
+],
+[
+"c6",
+"The lights flicker.",
+"narr",
+0.6
+],
+[
+"c7",
+"Outside the window, there's nothing but darkness.",
+"narr",
+0.5
+],
+[
+"c8",
+"You look at the seat next to you.",
+"narr",
+0.45
+],
+[
+"c9",
+"The note is still there.",
+"narr",
+0.4
+],
+[
+"c10",
+"But the writing has changed.",
+"narr",
+0.6
+],
+[
+"c11",
+"You have done this before.",
+"whisper",
+0.9
+],
+[
+"c12",
+"The speakers crackle.",
+"narr",
+0.45
+],
+[
+"c13",
+"Welcome aboard. We apologize for the delay.",
+"pa",
+0.7
+],
+[
+"c14",
+"The journey begins again.",
+"narr",
+5.0
+]
+]

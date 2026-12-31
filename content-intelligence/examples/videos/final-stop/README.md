@@ -4,7 +4,7 @@ A second-person story about waking up on an empty train. Vertical, about one min
 
 **Style: a cinematic film set in a blocky Roblox-like world, not gameplay.** No game interface (no chat, player list, item bar or button prompts). Black bars, shallow focus, slow camera moves, warm lamp light against cold dark, light haze, film grain, sentence-case subtitles. Characters and sets are original; no Roblox logo, asset or sound is used.
 
-"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher, 4 The Forgotten Railway, 5 The Control Room, 6 The Conductor, 7 The Other Passenger.
+"THE FINAL STOP" is the name of the whole story (confirmed by the author). Parts: 1 The Train, 2 Hollow Creek, 3 The Watcher, 4 The Forgotten Railway, 5 The Control Room, 6 The Conductor, 7 The Other Passenger, 8 The Last Station, 9 The Ending (three endings in one video, about 1:42).
 
 ## Part 1: The Train
 
@@ -99,6 +99,30 @@ Added visually, not in the script:
 - In the last shot the player is alone, sitting in the double's seat, and the lights go out.
 - End card: "Passenger No. 001. To be continued".
 
+## Part 8: The Last Station
+
+The narration is the author's script, unchanged. The Conductor's one line has its own voice: a different speaker from the narrator, very low, with a long station echo. `build.py` reads the shared files `sets8.js.txt` and `tail8.js.txt` (written by `mktail8.py`) from `../g14` (point that at `part-8/render`).
+
+Added visually, not in the script:
+
+- It opens where Part 7 ended, in the last seat below the tally marks. The sign in the carriage changes to "FINAL STOP".
+- Behind "everything began": a short look back at the first experiment, with the player in the chair under the brass helmet.
+- The Conductor appears when the station lights dip, and its white mouth moves only while it speaks.
+- The three choices are three levers on the machine, marked DESTROY (red), CONTROL (yellow) and LEAVE (white).
+- End card: "What will you choose? To be continued".
+
+## Part 9: The Ending
+
+One video with all three endings. The narration is the author's script, unchanged. After endings A and B the film runs backwards through its own shots to the moment of the choice, with a video-tape look and a "REWIND" counter; the sound is that ending's own soundtrack, reversed and sped up. The picture brightness is evened out during the rewind so the fast shots do not flash.
+
+Added visually, not in the script:
+
+- Titles: "Ending A, Home", "Ending B, The Next Conductor", "Ending C, The Loop". Each ending is one lever; the "wrong decision" in ending C is the LEAVE lever.
+- Ending A: the Conductor breaks into small black blocks. The platform clock no longer shows 3:17 and is running, there are birds, and the player smiles and walks home.
+- Ending B: the Conductor's blocks fly to the player and become the uniform. The player's eyes turn white before "Welcome aboard."
+- Ending C: the shots repeat Part 1. The note lies face down until it is read. During the announcement the Conductor stands at the end of the carriage.
+- End card: "Which ending was real? The Final Stop".
+
 ## Continuity for later parts
 
 - Player: brown hair, orange hoodie, blue jeans, white shoes. Has the phone (9% battery, no signal) and the note.
@@ -117,6 +141,8 @@ Added visually, not in the script:
 - Where Part 6 ends: the player is on the train, the doors are shut, the train has left the old station and the Conductor stayed on the platform.
 - The double: looks exactly like the player, with the same belongings, in the last seat of the carriage below the tally marks.
 - Where Part 7 ends: the player knows they were the first person trapped by the original experiment. The double is gone, the player is in its seat, and the train is still moving.
+- The last station: a vaulted underground hall with thousands of clocks, all at 3:17, and the Memory Engine on a round stepped platform in line with the train's doors.
+- Part 9 closes the story with three endings and does not say which one is real.
 
 ## Rebuild
 
